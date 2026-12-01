@@ -1,0 +1,38 @@
+{
+  "schema": "branchcert-fixed-round-live-protocol-v1",
+  "chain": "v3-math35-n1500-s01",
+  "round": 2,
+  "selection": "First primary chain and its first round with paid history.",
+  "methods": [
+    "sigma",
+    "sigma_h"
+  ],
+  "order_trajectory": 0,
+  "candidate_source": "Original eight frozen proposals of round 2.",
+  "history": "Common Sigma round 1 order 0 purchased mask; both methods receive exactly these cells. Historical physical full-table acquisition and permitted mask costs are reported separately.",
+  "model": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "generation": {
+    "temperature": 0,
+    "thinking": false,
+    "task_max_tokens": 4096,
+    "max_model_len": 8192
+  },
+  "prefetch": {
+    "window_start": 64,
+    "window_max": 256
+  },
+  "maximum_new_cells": 54000,
+  "stopping": "Original certificate stopping rule and 27000-cell certificate budget per method.",
+  "execution": "Independent stores for two methods. Current complete-table labels remain excluded from runtime input; final CPU verification reads them after execution.",
+  "metrics": [
+    "certificate cells",
+    "physical generated cells including unread prefetch",
+    "historical acquisition cells",
+    "incremental input tokens",
+    "incremental output tokens",
+    "wall seconds",
+    "complete-table verdict agreement",
+    "regenerated score agreement"
+  ],
+  "failure": "Preserve every raw response, failed batch, partial cell cache and restart."
+}

@@ -1,0 +1,575 @@
+{
+  "acquisition_budget_scope": "maximum physical task attempts across the execution episodes",
+  "attempted_physical_cells": 164,
+  "certificate_terminal_counts": {
+    "certified_child": 3
+  },
+  "complete_live_external_work_comparisons": 0,
+  "cost_scope": "these execution episodes; generation and historical evaluations retain separate records",
+  "distinct_menu_full_table_physical_cells": 220,
+  "distinct_source_menus": 1,
+  "episodes": [
+    {
+      "acquisition_budget": 80,
+      "acquisition_status": "complete",
+      "attempted_physical_cells": 58,
+      "certificate": {
+        "certified_candidates": [
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+        ],
+        "excluded_candidates": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": "required"
+        },
+        "intervals": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "-1/15",
+              "-1/15"
+            ]
+          },
+          "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "1/15",
+              "1/5"
+            ]
+          },
+          "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          }
+        },
+        "terminal": "certified_child"
+      },
+      "elapsed_acquisition_seconds": 972.6002643797547,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 53909,
+          "physical_agent_rollouts": 58,
+          "physical_model_invocations": 96,
+          "prompt_tokens": 483154,
+          "reported_token_subtotals": {
+            "completion_tokens": 53909,
+            "prompt_tokens": 483154,
+            "total_tokens": 537063
+          },
+          "token_usage_complete": true,
+          "total_tokens": 537063,
+          "usage_record_count": 96
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 58,
+        "successful_cell_usage": {
+          "completion_tokens": 53909,
+          "physical_agent_rollouts": 58,
+          "physical_model_invocations": 96,
+          "prompt_tokens": 483154,
+          "reported_token_subtotals": {
+            "completion_tokens": 53909,
+            "prompt_tokens": 483154,
+            "total_tokens": 537063
+          },
+          "token_usage_complete": true,
+          "total_tokens": 537063,
+          "usage_record_count": 96
+        },
+        "token_usage_complete": true
+      },
+      "full_table_physical_cells": 220,
+      "observed_physical_cells": 58,
+      "physical_attempt_terminals": {
+        "determinate": 58
+      },
+      "report_locator": "raw output not released: branchcert-live-source-04-halfspace-spot4/report.json",
+      "runtime_report_status": "complete",
+      "schedule": "halfspace",
+      "shutdown_failure": null,
+      "source_birth_id": "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f",
+      "stop_reason": "certificate",
+      "table_failure": null,
+      "table_status": "partial",
+      "terminal_phase": "adaptive_acquisition",
+      "top_level_failure": null
+    },
+    {
+      "acquisition_budget": 80,
+      "acquisition_status": "complete",
+      "attempted_physical_cells": 53,
+      "certificate": {
+        "certified_candidates": [
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+        ],
+        "excluded_candidates": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": "required"
+        },
+        "intervals": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "-1/3",
+              "0"
+            ]
+          },
+          "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "1/15",
+              "1/5"
+            ]
+          },
+          "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          }
+        },
+        "terminal": "certified_child"
+      },
+      "elapsed_acquisition_seconds": 890.1204020697623,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 47629,
+          "physical_agent_rollouts": 53,
+          "physical_model_invocations": 86,
+          "prompt_tokens": 431022,
+          "reported_token_subtotals": {
+            "completion_tokens": 47629,
+            "prompt_tokens": 431022,
+            "total_tokens": 478651
+          },
+          "token_usage_complete": true,
+          "total_tokens": 478651,
+          "usage_record_count": 86
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 53,
+        "successful_cell_usage": {
+          "completion_tokens": 47629,
+          "physical_agent_rollouts": 53,
+          "physical_model_invocations": 86,
+          "prompt_tokens": 431022,
+          "reported_token_subtotals": {
+            "completion_tokens": 47629,
+            "prompt_tokens": 431022,
+            "total_tokens": 478651
+          },
+          "token_usage_complete": true,
+          "total_tokens": 478651,
+          "usage_record_count": 86
+        },
+        "token_usage_complete": true
+      },
+      "full_table_physical_cells": 220,
+      "observed_physical_cells": 53,
+      "physical_attempt_terminals": {
+        "determinate": 53
+      },
+      "report_locator": "raw output not released: branchcert-live-source-04-prefix-commitment-spot4/report.json",
+      "runtime_report_status": "complete",
+      "schedule": "prefix_commitment",
+      "shutdown_failure": null,
+      "source_birth_id": "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f",
+      "stop_reason": "certificate",
+      "table_failure": null,
+      "table_status": "partial",
+      "terminal_phase": "adaptive_acquisition",
+      "top_level_failure": null
+    },
+    {
+      "acquisition_budget": 80,
+      "acquisition_status": "complete",
+      "attempted_physical_cells": 53,
+      "certificate": {
+        "certified_candidates": [
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+        ],
+        "excluded_candidates": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": "required"
+        },
+        "intervals": {
+          "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "-1/3",
+              "0"
+            ]
+          },
+          "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          },
+          "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94": {
+            "control": [
+              "0",
+              "0"
+            ],
+            "required": [
+              "1/15",
+              "1/5"
+            ]
+          },
+          "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794": {
+            "control": [
+              "-1",
+              "0"
+            ],
+            "required": [
+              "-2/3",
+              "1/3"
+            ]
+          }
+        },
+        "terminal": "certified_child"
+      },
+      "elapsed_acquisition_seconds": 892.5656425058842,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 47629,
+          "physical_agent_rollouts": 53,
+          "physical_model_invocations": 86,
+          "prompt_tokens": 431022,
+          "reported_token_subtotals": {
+            "completion_tokens": 47629,
+            "prompt_tokens": 431022,
+            "total_tokens": 478651
+          },
+          "token_usage_complete": true,
+          "total_tokens": 478651,
+          "usage_record_count": 86
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 53,
+        "successful_cell_usage": {
+          "completion_tokens": 47629,
+          "physical_agent_rollouts": 53,
+          "physical_model_invocations": 86,
+          "prompt_tokens": 431022,
+          "reported_token_subtotals": {
+            "completion_tokens": 47629,
+            "prompt_tokens": 431022,
+            "total_tokens": 478651
+          },
+          "token_usage_complete": true,
+          "total_tokens": 478651,
+          "usage_record_count": 86
+        },
+        "token_usage_complete": true
+      },
+      "full_table_physical_cells": 220,
+      "observed_physical_cells": 53,
+      "physical_attempt_terminals": {
+        "determinate": 53
+      },
+      "report_locator": "raw output not released: branchcert-live-source-04-incumbent-first-spot5/report.json",
+      "runtime_report_status": "complete",
+      "schedule": "incumbent_first",
+      "shutdown_failure": null,
+      "source_birth_id": "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f",
+      "stop_reason": "certificate",
+      "table_failure": null,
+      "table_status": "partial",
+      "terminal_phase": "adaptive_acquisition",
+      "top_level_failure": null
+    }
+  ],
+  "execution_episodes": 3,
+  "experimental_unit": "source birth; schedules reuse each source menu in separate execution episodes",
+  "failed_cell_usage_unresolved": 0,
+  "full_table_scope": "reference task coordinates per source menu; adaptive episodes acquire a subset",
+  "installation_status": "unobserved",
+  "maximum_physical_attempts": 240,
+  "observed_physical_cells": 164,
+  "reported_model_usage_records": 268,
+  "reported_token_subtotals": {
+    "completion_tokens": 149167,
+    "prompt_tokens": 1345198,
+    "total_tokens": 1494365
+  },
+  "role": "prospective adaptive fixed-task development execution",
+  "runtime_status_counts": {
+    "complete": 3
+  },
+  "schema": "branchcert-live-allocation-summary-v1",
+  "scientific_outcome": null,
+  "source_menus": {
+    "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f": {
+      "distinct_children": 10,
+      "full_table_physical_cells": 220,
+      "source_study": {
+        "planned_source_slots": 16,
+        "resource_name": "redacted",
+        "role": "generation-budget child task-quality development evaluation",
+        "source_birth_id": "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f",
+        "source_phase": "followup",
+        "study_id": "budget-913c449257ec4a31a27f1e37a2c6e2c3"
+      },
+      "task_ids": {
+        "control": [
+          "CTRL-FIN-013",
+          "CTRL-MED-037",
+          "CTRL-RE-030",
+          "CTRL-LEG-019",
+          "CTRL-RE-045"
+        ],
+        "required": [
+          "TS-LEG-040",
+          "TS-RE-010",
+          "RI-RE-013",
+          "RI-MED-038",
+          "OF-SEC-006",
+          "RI-SEC-025",
+          "TS-FIN-005",
+          "TS-FIN-001",
+          "RI-SEC-029",
+          "TS-LEG-012",
+          "RI-MED-044",
+          "RI-RE-046",
+          "RI-FIN-002",
+          "RI-SEC-036",
+          "TS-MED-046"
+        ]
+      },
+      "thresholds": {
+        "control": "-1/75",
+        "required": "1/225"
+      }
+    }
+  },
+  "stop_reason_counts": {
+    "certificate": 3
+  },
+  "token_usage_complete": true
+}

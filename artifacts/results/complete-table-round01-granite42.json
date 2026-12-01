@@ -1,0 +1,1650 @@
+{
+ "candidate_ids": [
+  "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+  "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+  "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+  "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+  "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+  "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+  "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+  "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+  "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e"
+ ],
+ "cells": 200,
+ "parent_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+ "round": "1",
+ "rows": [
+  {
+   "coordinate": [
+    null,
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    8
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    9
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    12
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    null,
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    2
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    8
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    12
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    8
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    12
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "control",
+    0
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    8
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    12
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    8
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    12
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "control",
+    0
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    8
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    12
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    2
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    8
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    12
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    8
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    12
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    7
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    8
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    9
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    12
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    13
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+    "required",
+    14
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "control",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "control",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "control",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "control",
+    3
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "control",
+    4
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    0
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    1
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    2
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    3
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    4
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    5
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    6
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    7
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    8
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    9
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    10
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    11
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    12
+   ],
+   "value": 0
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    13
+   ],
+   "value": 1
+  },
+  {
+   "coordinate": [
+    "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+    "required",
+    14
+   ],
+   "value": 0
+  }
+ ],
+ "schema": "branchcert-complete-score-matrix-v1",
+ "task_ids": {
+  "control": [
+   "CTRL-SEC-018",
+   "CTRL-SEC-023",
+   "CTRL-RE-012",
+   "CTRL-FIN-044",
+   "CTRL-FIN-032"
+  ],
+  "required": [
+   "RI-RE-004",
+   "RI-FIN-030",
+   "TS-FIN-005",
+   "OF-SEC-010",
+   "TS-FIN-041",
+   "RI-SEC-012",
+   "TS-RE-001",
+   "OF-FIN-040",
+   "OF-RE-014",
+   "RI-RE-015",
+   "RI-SEC-029",
+   "TS-RE-012",
+   "OF-LEG-002",
+   "OF-LEG-026",
+   "TS-RE-006"
+  ]
+ },
+ "task_model": "Granite-4.2-8B",
+ "thresholds": {
+  "control": "-1/75",
+  "required": "1/225"
+ }
+}

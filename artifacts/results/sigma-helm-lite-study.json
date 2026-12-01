@@ -1,0 +1,3599 @@
+{
+ "schema": "branchcert-sigma-study-v1",
+ "alpha": 0.05,
+ "seeds": 16,
+ "rows": [
+  {
+   "round": "gsm-mmlu-q20",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 5,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "anthropic_claude-2.0",
+    "cells": 3000
+   },
+   "bayesian_stopping": {
+    "median_cells": 1588.0,
+    "decision_rate": 0.875,
+    "agreement_rate": 0.8571428571428571,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 9224.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 15400.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 2111.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 2635.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 6591.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 3010.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 2957.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 2213.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 2572.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 2162.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 2206.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 1959.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 2166.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 6549.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 2355.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 9404.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   }
+  },
+  {
+   "round": "gsm-mmlu-q40",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 2,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "anthropic_claude-instant-1.2",
+    "cells": 6775
+   },
+   "bayesian_stopping": {
+    "median_cells": 4263.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.25,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 9224.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 16686.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 6495.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6576.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 12795.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 7583.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 6784.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 6784.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 6495.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 6572.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 6233.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 6009.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 6489.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 6555.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.8125,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 16287.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 5957.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "gsm-mmlu-q60",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 10641
+   },
+   "bayesian_stopping": {
+    "median_cells": 4084.0,
+    "decision_rate": 0.4375,
+    "agreement_rate": 0.5714285714285714,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 9224.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 15865.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 9781.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 10606.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 13998.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 9781.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 10146.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 10095.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 10348.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 10038.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 9744.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 7938.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 9778.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 6551.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 15509.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 4547.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "gsm-mmlu-q80",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 4,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "google_gemini-1.5-pro-preview-0409",
+    "cells": 6609
+   },
+   "bayesian_stopping": {
+    "median_cells": 2846.0,
+    "decision_rate": 0.8125,
+    "agreement_rate": 0.7692307692307693,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 9224.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 15869.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5970.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6272.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 10041.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 4663.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 6843.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 6733.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5970.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 6338.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5487.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 5293.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 5999.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 6550.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.75,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 8735.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 5957.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.625,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "math-openbookqa-q20",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5940
+   },
+   "bayesian_stopping": {
+    "median_cells": 1243.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4398.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 7819.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 3834.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 5415.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 5668.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 4321.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 4975.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 4406.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5013.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 4179.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 3425.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 3325.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 3880.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3277.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 7715.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 1034.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "math-openbookqa-q40",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 6678
+   },
+   "bayesian_stopping": {
+    "median_cells": 2651.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4398.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 9771.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5906.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6777.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 8367.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 6061.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 6653.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 6451.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 6606.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 6180.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5931.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 5215.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 6063.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3276.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 9414.0,
+    "decision_rate": 0.25,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 3141.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "math-openbookqa-q60",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5494
+   },
+   "bayesian_stopping": {
+    "median_cells": 2272.0,
+    "decision_rate": 0.4375,
+    "agreement_rate": 0.8571428571428571,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4398.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 8403.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5114.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 5383.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 7165.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 5186.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 5530.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5345.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5329.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 5304.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5214.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4666.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 5240.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3276.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 8157.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 3141.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "math-openbookqa-q80",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 1,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "meta_llama-3.1-405b-instruct-turbo",
+    "cells": 3084
+   },
+   "bayesian_stopping": {
+    "median_cells": 4682.0,
+    "decision_rate": 0.1875,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4398.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 10295.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 2984.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 3016.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 8849.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 3771.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 3053.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 3053.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 2984.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 3006.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 1952.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 2893.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.875,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 2995.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3272.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.4375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 9836.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 4406.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.25,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "med_qa-legalbench-q20",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 5,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "google_gemma-7b",
+    "cells": 7726
+   },
+   "bayesian_stopping": {
+    "median_cells": 1531.0,
+    "decision_rate": 0.875,
+    "agreement_rate": 0.9285714285714286,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 10647.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 18575.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 4235.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 5930.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 11054.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 3706.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 7647.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5354.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5657.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 4509.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 3968.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 3426.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 4205.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 8489.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 8312.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 13562.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.875,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "med_qa-legalbench-q40",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 15761
+   },
+   "bayesian_stopping": {
+    "median_cells": 2480.0,
+    "decision_rate": 0.75,
+    "agreement_rate": 0.8333333333333334,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 10647.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 24470.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 12009.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 13202.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 18773.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 12009.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 20888.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 18137.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 12526.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 16156.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5112.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 9432.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 12032.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 8495.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 23206.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 6097.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "med_qa-legalbench-q60",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 14333
+   },
+   "bayesian_stopping": {
+    "median_cells": 4274.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.25,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 10647.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 16321.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 10578.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 12791.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 15437.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 10578.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 14280.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 11510.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 12195.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 11177.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 8620.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 9197.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 10559.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 8498.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 17291.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 5884.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "med_qa-legalbench-q80",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 1,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "openai_gpt-4-turbo-2024-04-09",
+    "cells": 14788
+   },
+   "bayesian_stopping": {
+    "median_cells": 6137.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.125,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 10647.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 20651.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 11469.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 11813.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 13798.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 10860.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 14849.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 12221.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 11469.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 11808.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 11768.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 10348.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 11476.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 8493.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.5625,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 14622.0,
+    "decision_rate": 0.8125,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 11581.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.6875,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "mmlu-med_qa-q20",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 2,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "cohere_command-r",
+    "cells": 4130
+   },
+   "bayesian_stopping": {
+    "median_cells": 6489.5,
+    "decision_rate": 0.3125,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 5971.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 16271.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 4137.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 4152.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 14298.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 6176.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 4201.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 4199.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 4137.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 4141.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 4080.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4096.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 4144.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 4666.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.3125,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 15771.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 6442.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.3125,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "mmlu-med_qa-q40",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 6345
+   },
+   "bayesian_stopping": {
+    "median_cells": 4152.5,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.625,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 5971.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 16264.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5799.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6907.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 13378.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 5799.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 5978.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5971.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 6799.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 5899.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5345.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 5193.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 5801.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 4661.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 15194.5,
+    "decision_rate": 0.0625,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 6662.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "mmlu-med_qa-q60",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5954
+   },
+   "bayesian_stopping": {
+    "median_cells": 2631.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.75,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 5971.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 15941.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5419.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6672.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 12794.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 5419.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 5822.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5808.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 6419.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 5669.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 4930.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4572.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 5401.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 4660.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 15347.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 4547.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "mmlu-med_qa-q80",
+   "cells": 17237,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5958
+   },
+   "bayesian_stopping": {
+    "median_cells": 4216.0,
+    "decision_rate": 0.4375,
+    "agreement_rate": 0.7142857142857143,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 5971.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 13008.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 5383.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 6626.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 11374.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 5383.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 5774.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5768.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 6383.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 5626.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 4954.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4445.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 5481.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 4662.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 12990.0,
+    "decision_rate": 0.8125,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 5957.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "legalbench-gsm-q20",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 2,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "ai21_jamba-instruct",
+    "cells": 12742
+   },
+   "bayesian_stopping": {
+    "median_cells": 1215.0,
+    "decision_rate": 0.6875,
+    "agreement_rate": 0.2727272727272727,
+    "terminals": [
+     "accept",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 18542.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 25091.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 9940.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 11484.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 19460.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 7479.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 13384.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 11285.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 10915.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 10492.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 92.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 8811.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 9912.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 13097.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.5625,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 23882.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 9775.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.75,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "legalbench-gsm-q40",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 1,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "snowflake_snowflake-arctic-instruct",
+    "cells": 23648
+   },
+   "bayesian_stopping": {
+    "median_cells": 1730.0,
+    "decision_rate": 0.875,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 18542.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 17716.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 19337.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 21190.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 13854.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 13831.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 24470.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 23346.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 19337.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 21199.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 4092.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 16169.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.875,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 19041.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 13095.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.4375,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 16952.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 8839.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.4375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "legalbench-gsm-q60",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 21740
+   },
+   "bayesian_stopping": {
+    "median_cells": 660.0,
+    "decision_rate": 0.9375,
+    "agreement_rate": 0.3333333333333333,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 18542.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 23050.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 19114.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 21003.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 20597.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 19114.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 21487.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 21483.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 20114.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 19975.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 4366.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 13065.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.9375,
+    "terminals": [
+     "accept",
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 19053.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 13080.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 22988.0,
+    "decision_rate": 0.125,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 9001.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "legalbench-gsm-q80",
+   "cells": 33517,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 21427
+   },
+   "bayesian_stopping": {
+    "median_cells": 941.0,
+    "decision_rate": 0.875,
+    "agreement_rate": 0.42857142857142855,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 18542.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 22843.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 16592.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 19622.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 19048.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 16592.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 21293.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 21218.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 17592.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 18443.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 3994.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 13233.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 16414.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 13088.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 22505.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 5551.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "openbookqa-math-q20",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5487
+   },
+   "bayesian_stopping": {
+    "median_cells": 1043.0,
+    "decision_rate": 0.5625,
+    "agreement_rate": 0.3333333333333333,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4861.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 8278.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 4984.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 5535.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 7610.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 4984.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 5157.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 5134.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5421.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 5098.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 5050.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4384.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 4987.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3550.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 8292.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 3409.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "openbookqa-math-q40",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 5093
+   },
+   "bayesian_stopping": {
+    "median_cells": 2173.0,
+    "decision_rate": 0.5,
+    "agreement_rate": 0.625,
+    "terminals": [
+     "accept",
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4861.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 7441.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 4759.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 5240.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 7147.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 4759.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 4850.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 4839.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 5196.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 4803.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 823.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 4344.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 4749.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3548.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 7871.5,
+    "decision_rate": 0.625,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 2720.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "openbookqa-math-q60",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 4588
+   },
+   "bayesian_stopping": {
+    "median_cells": 259.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4861.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 3707.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma": {
+    "median_cells": 4455.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 4932.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 2756.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 4455.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 4495.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 4495.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 4892.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 4495.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 3999.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 3888.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 4464.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3549.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 3530.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 1034.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "openbookqa-math-q80",
+   "cells": 10307,
+   "candidates": 10,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 4102
+   },
+   "bayesian_stopping": {
+    "median_cells": 3241.5,
+    "decision_rate": 0.5625,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better",
+     "unresolved"
+    ]
+   },
+   "hoeffding_race": {
+    "median_cells": 4861.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "paired_iid_betting": {
+    "median_cells": 9717.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "sigma": {
+    "median_cells": 3705.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 4419.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_paired_without_parent_row": {
+    "median_cells": 8377.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_with_adaptive_allocation": {
+    "median_cells": 3705.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 3982.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_finite_population": {
+    "median_cells": 3899.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 4142.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_one_sided_levels": {
+    "median_cells": 3851.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_row_shuffle": {
+    "median_cells": 3591.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_set_level_correction": {
+    "median_cells": 3173.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_wide_bets": {
+    "median_cells": 3884.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "successive_halving": {
+    "median_cells": 3548.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "discern": {
+    "median_cells": 9532.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 1034.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "schema": "branchcert-sigma-chain-variation-v1",
+ "generated_utc": "2026-09-24T03:49:05Z",
+ "git_revision": "6ac342d6137668a0b5aa7880bc880fa86d77df42",
+ "sources": {
+  "main": {
+   "file": "sigma-chain-history.json",
+   "generated_utc": "2026-09-24T03:28:18Z",
+   "git_revision": "",
+   "chains": {
+    "v3-math35-n1500-s01": 8,
+    "v3-math35-n1500-s02": 8,
+    "v3-math35-n1500-t8192-s03": 8,
+    "v3-math35-n1500-t8192-s04": 8,
+    "v3-math35-n1500-t8192-s05": 8,
+    "v3-math35-n1500-t8192-s06": 8
+   }
+  },
+  "paired": {
+   "file": "sigma-chain-history-paired.json",
+   "generated_utc": "2026-09-24T03:28:18Z",
+   "git_revision": "",
+   "chains": {
+    "v3-math35-n1500-s01": 8,
+    "v3-math35-n1500-s02": 8,
+    "v3-math35-n1500-t8192-s03": 8,
+    "v3-math35-n1500-t8192-s04": 8,
+    "v3-math35-n1500-t8192-s05": 8,
+    "v3-math35-n1500-t8192-s06": 8
+   }
+  },
+  "exact": {
+   "file": "sigma-ablations.json",
+   "method": "exact_on_sigma_policy",
+   "chains": {
+    "v3-math35-n1500-s01": 8,
+    "v3-math35-n1500-s02": 8,
+    "v3-math35-n1500-t8192-s03": 8,
+    "v3-math35-n1500-t8192-s04": 8,
+    "v3-math35-n1500-t8192-s05": 8,
+    "v3-math35-n1500-t8192-s06": 8
+   }
+  },
+  "parent_first_exact": "artifacts/results/sigma-chain/<chain>.json rounds[].parent_first_exact"
+ },
+ "definitions": {
+  "saving": "1 - mean share read by the method / mean share read by the reference, both over the chain's rounds times reading orders, as sigma_history.relative_saving",
+  "exact_on_sigma_policy": "the Sigma engine with every betting fraction zero, so only the exact complete-range interval decides (sigma_ablations.py)",
+  "parent_first_exact": "the chain runner's parent-first exact certificate, one run per round, over the rounds present in the replay",
+  "standard_deviation": "sample standard deviation across chains",
+  "appendix_bootstrap": "percentile interval of the mean per-chain saving over chains resampled with replacement"
+ },
+ "per_chain_mean_share": {
+  "v3-math35-n1500-s01": {
+   "sigma": 0.22334375,
+   "sigma_h_read_history": 0.18275173611111112,
+   "sigma_h_paired": 0.18288888888888888,
+   "paired_sigma": 0.22334375,
+   "exact_on_sigma_policy": 0.658355324074074,
+   "parent_first_exact": 0.4648101851851852
+  },
+  "v3-math35-n1500-s02": {
+   "sigma": 0.2389241898148148,
+   "sigma_h_read_history": 0.18224016203703702,
+   "sigma_h_paired": 0.18080150462962963,
+   "paired_sigma": 0.2389241898148148,
+   "exact_on_sigma_policy": 0.3794809027777778,
+   "parent_first_exact": 0.48456481481481484
+  },
+  "v3-math35-n1500-t8192-s03": {
+   "sigma": 0.23512962962962963,
+   "sigma_h_read_history": 0.17942881944444444,
+   "sigma_h_paired": 0.17896412037037038,
+   "paired_sigma": 0.23512962962962963,
+   "exact_on_sigma_policy": 0.36151967592592593,
+   "parent_first_exact": 0.45847685185185183
+  },
+  "v3-math35-n1500-t8192-s04": {
+   "sigma": 0.1874537037037037,
+   "sigma_h_read_history": 0.15453472222222223,
+   "sigma_h_paired": 0.15021412037037038,
+   "paired_sigma": 0.1874537037037037,
+   "exact_on_sigma_policy": 0.32992766203703705,
+   "parent_first_exact": 0.43050925925925926
+  },
+  "v3-math35-n1500-t8192-s05": {
+   "sigma": 0.22730902777777778,
+   "sigma_h_read_history": 0.2003449074074074,
+   "sigma_h_paired": 0.19271527777777778,
+   "paired_sigma": 0.22730902777777778,
+   "exact_on_sigma_policy": 0.3394230324074074,
+   "parent_first_exact": 0.4335833333333333
+  },
+  "v3-math35-n1500-t8192-s06": {
+   "sigma": 0.2777922453703704,
+   "sigma_h_read_history": 0.26327951388888887,
+   "sigma_h_paired": 0.26251273148148146,
+   "paired_sigma": 0.2777922453703704,
+   "exact_on_sigma_policy": 0.3235266203703704,
+   "parent_first_exact": 0.4189861111111111
+  }
+ },
+ "sigma_h_over_sigma": {
+  "method": "sigma_h_read_history",
+  "reference": "sigma",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.18174680907295993,
+   "v3-math35-n1500-s02": 0.23724691845439505,
+   "v3-math35-n1500-t8192-s03": 0.23689404977553752,
+   "v3-math35-n1500-t8192-s04": 0.17561126204000987,
+   "v3-math35-n1500-t8192-s05": 0.1186231828712544,
+   "v3-math35-n1500-t8192-s06": 0.052243112337899245
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.16706088909200933,
+   "standard_deviation": 0.07158333243797853,
+   "min": 0.052243112337899245,
+   "max": 0.23724691845439505,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.11385223626358826,
+    "percentile_97.5": 0.2173586729642524
+   }
+  }
+ },
+ "sigma_h_paired_over_sigma": {
+  "method": "sigma_h_paired",
+  "reference": "paired_sigma",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.181132720799714,
+   "v3-math35-n1500-s02": 0.24326831548632588,
+   "v3-math35-n1500-t8192-s03": 0.2388704024572733,
+   "v3-math35-n1500-t8192-s04": 0.19866016300321065,
+   "v3-math35-n1500-t8192-s05": 0.15218819216375168,
+   "v3-math35-n1500-t8192-s06": 0.0550033852403522
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.17818719652510462,
+   "standard_deviation": 0.0695643897228111,
+   "min": 0.0550033852403522,
+   "max": 0.24326831548632588,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.12286691185696592,
+    "percentile_97.5": 0.22401171994835387
+   }
+  }
+ },
+ "sigma_h_over_exact": {
+  "method": "sigma_h_read_history",
+  "reference": "exact_on_sigma_policy",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.7224116986246942,
+   "v3-math35-n1500-s02": 0.5197646029008316,
+   "v3-math35-n1500-t8192-s03": 0.5036817318866795,
+   "v3-math35-n1500-t8192-s04": 0.5316102891521886,
+   "v3-math35-n1500-t8192-s05": 0.4097486373083409,
+   "v3-math35-n1500-t8192-s06": 0.1862199358201534
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.478906149282148,
+   "standard_deviation": 0.17595675756201445,
+   "min": 0.1862199358201534,
+   "max": 0.7224116986246942,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.338604837178863,
+    "percentile_97.5": 0.602045959036882
+   }
+  }
+ },
+ "sigma_over_exact": {
+  "method": "sigma",
+  "reference": "exact_on_sigma_policy",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.660755002909537,
+   "v3-math35-n1500-s02": 0.370392059084123,
+   "v3-math35-n1500-t8192-s03": 0.3496076554411195,
+   "v3-math35-n1500-t8192-s04": 0.4318339282425476,
+   "v3-math35-n1500-t8192-s05": 0.3303075923706317,
+   "v3-math35-n1500-t8192-s06": 0.1413620151183964
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.3807097088610592,
+   "standard_deviation": 0.16848770637442212,
+   "min": 0.1413620151183964,
+   "max": 0.660755002909537,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.2594184426256257,
+    "percentile_97.5": 0.5156690307971515
+   }
+  }
+ },
+ "sigma_h_over_parent_first_exact": {
+  "method": "sigma_h_read_history",
+  "reference": "parent_first_exact",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.6068250181774719,
+   "v3-math35-n1500-s02": 0.6239096268129096,
+   "v3-math35-n1500-t8192-s03": 0.6086414859993335,
+   "v3-math35-n1500-t8192-s04": 0.6410420475319927,
+   "v3-math35-n1500-t8192-s05": 0.5379321758814359,
+   "v3-math35-n1500-t8192-s06": 0.37162710909271723
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.5649962439159769,
+   "standard_deviation": 0.10102711569234707,
+   "min": 0.37162710909271723,
+   "max": 0.6410420475319927,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.4805913580249948,
+    "percentile_97.5": 0.6239257633911399
+   }
+  }
+ },
+ "sigma_over_parent_first_exact": {
+  "method": "sigma",
+  "reference": "parent_first_exact",
+  "per_chain": {
+   "v3-math35-n1500-s01": 0.5194947160828295,
+   "v3-math35-n1500-s02": 0.5069303785374429,
+   "v3-math35-n1500-t8192-s03": 0.48715048823095797,
+   "v3-math35-n1500-t8192-s04": 0.5645768362189483,
+   "v3-math35-n1500-t8192-s05": 0.47574316099686076,
+   "v3-math35-n1500-t8192-s06": 0.3369893702832012
+  },
+  "summary": {
+   "chains": 6,
+   "mean": 0.4818141583917068,
+   "standard_deviation": 0.07738199074675442,
+   "min": 0.3369893702832012,
+   "max": 0.5645768362189483,
+   "appendix_bootstrap": {
+    "statistic": "mean of per-chain savings",
+    "resampling_unit": "chain",
+    "draws": 10000,
+    "seed": 20260924,
+    "percentile_2.5": 0.41746063389905824,
+    "percentile_97.5": 0.5293531456612489
+   }
+  }
+ },
+ "prediction_explanatory_power": {
+  "definition": "residual variance share of a round: summed over candidates and the two targets, the variance of the paired difference minus the Sigma+H prediction divided by the variance of the paired difference; one minus it is the share the history explains; rounds 2 to 8, since round 1 has no history; full_history predicts from every earlier-round cell and bought_history from the cells Sigma+H bought on reading order 0",
+  "per_chain": {
+   "v3-math35-n1500-s01": {
+    "saving_over_sigma": 0.18174680907295993,
+    "residual_variance_share_full_history": 0.5608532635590389,
+    "residual_variance_share_bought_history": 0.7111229970476443,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.5736265832467901,
+      "residual_variance_share_bought_history": 0.8085678692352369,
+      "saving_over_sigma": 0.11975433566630134
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.6067410778810163,
+      "residual_variance_share_bought_history": 0.7374641261328153,
+      "saving_over_sigma": 0.16229026845637584
+     },
+     "4": {
+      "residual_variance_share_full_history": 0.5983541488786281,
+      "residual_variance_share_bought_history": 0.7414435336522645,
+      "saving_over_sigma": 0.15652637364467614
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.5553892151587578,
+      "residual_variance_share_bought_history": 0.7088124750374402,
+      "saving_over_sigma": 0.3935515230071289
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.5459470828754849,
+      "residual_variance_share_bought_history": 0.69573991762828,
+      "saving_over_sigma": 0.149313998884551
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.5095588168242553,
+      "residual_variance_share_bought_history": 0.6336424691163356,
+      "saving_over_sigma": 0.3195836997947815
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.5363559200483395,
+      "residual_variance_share_bought_history": 0.6521905885311376,
+      "saving_over_sigma": 0.3727899875598447
+     }
+    }
+   },
+   "v3-math35-n1500-s02": {
+    "saving_over_sigma": 0.23724691845439505,
+    "residual_variance_share_full_history": 0.522838051009953,
+    "residual_variance_share_bought_history": 0.7593965732171518,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.5656235435093538,
+      "residual_variance_share_bought_history": 0.8468751671975014,
+      "saving_over_sigma": 0.21346695486998102
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.5341736161188985,
+      "residual_variance_share_bought_history": 0.7883287372453993,
+      "saving_over_sigma": 0.26417558248757134
+     },
+     "4": {
+      "residual_variance_share_full_history": 0.5290389840786964,
+      "residual_variance_share_bought_history": 0.7624041122810952,
+      "saving_over_sigma": 0.21239518625581733
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.5089720651307702,
+      "residual_variance_share_bought_history": 0.7343670327266834,
+      "saving_over_sigma": 0.3492297704066577
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.5135446178844408,
+      "residual_variance_share_bought_history": 0.7334222844036943,
+      "saving_over_sigma": 0.3050708609814041
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.48332875012510096,
+      "residual_variance_share_bought_history": 0.7209872827597273,
+      "saving_over_sigma": 0.39117059854133573
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.5251847802224102,
+      "residual_variance_share_bought_history": 0.7293913959059615,
+      "saving_over_sigma": 0.16107443112601705
+     }
+    }
+   },
+   "v3-math35-n1500-t8192-s03": {
+    "saving_over_sigma": 0.23689404977553752,
+    "residual_variance_share_full_history": 0.5498990204938679,
+    "residual_variance_share_bought_history": 0.7031925950689338,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.588709842324234,
+      "residual_variance_share_bought_history": 0.7398765038862322,
+      "saving_over_sigma": 0.3122689305764754
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.5800545960795903,
+      "residual_variance_share_bought_history": 0.7420463432224131,
+      "saving_over_sigma": 0.2722680860308495
+     },
+     "4": {
+      "residual_variance_share_full_history": 0.5639734903137495,
+      "residual_variance_share_bought_history": 0.7106594003092427,
+      "saving_over_sigma": 0.26366050330093305
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.5425779388045989,
+      "residual_variance_share_bought_history": 0.6939736233965431,
+      "saving_over_sigma": 0.3814634977425675
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.542776434917621,
+      "residual_variance_share_bought_history": 0.6961204300830427,
+      "saving_over_sigma": 0.23184967704051662
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.5066714914545992,
+      "residual_variance_share_bought_history": 0.6691336832532284,
+      "saving_over_sigma": 0.2857024037261915
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.5245293495626819,
+      "residual_variance_share_bought_history": 0.6705381813318343,
+      "saving_over_sigma": 0.28053287018218087
+     }
+    }
+   },
+   "v3-math35-n1500-t8192-s04": {
+    "saving_over_sigma": 0.17561126204000987,
+    "residual_variance_share_full_history": 0.5509976440026214,
+    "residual_variance_share_bought_history": 0.7087823150594709,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.602616330122843,
+      "residual_variance_share_bought_history": 0.845825061102505,
+      "saving_over_sigma": 0.11629571636282299
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.5694992148828857,
+      "residual_variance_share_bought_history": 0.7115621215782912,
+      "saving_over_sigma": 0.031747860908645675
+     },
+     "4": {
+      "residual_variance_share_full_history": 0.5590273715733471,
+      "residual_variance_share_bought_history": 0.6950881985573032,
+      "saving_over_sigma": 0.13650911584843117
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.517817135149894,
+      "residual_variance_share_bought_history": 0.670107411685266,
+      "saving_over_sigma": 0.26097275212545445
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.548954853011674,
+      "residual_variance_share_bought_history": 0.6949693555011144,
+      "saving_over_sigma": 0.31268465388841415
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.544158804628177,
+      "residual_variance_share_bought_history": 0.6840835019032788,
+      "saving_over_sigma": 0.25891954185187793
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.5149097986495289,
+      "residual_variance_share_bought_history": 0.659840555088537,
+      "saving_over_sigma": 0.3161596958174906
+     }
+    }
+   },
+   "v3-math35-n1500-t8192-s05": {
+    "saving_over_sigma": 0.1186231828712544,
+    "residual_variance_share_full_history": 0.5985702584434073,
+    "residual_variance_share_bought_history": 0.7354437805485394,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.6012533073285288,
+      "residual_variance_share_bought_history": 0.7980452699494582,
+      "saving_over_sigma": 0.09179949513162644
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.5927526812045544,
+      "residual_variance_share_bought_history": 0.7150953567228308,
+      "saving_over_sigma": 0.23059949885934405
+     },
+     "4": {
+      "residual_variance_share_full_history": 0.5361262717490072,
+      "residual_variance_share_bought_history": 0.6827324632463243,
+      "saving_over_sigma": 0.12779606180621406
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.6472292150273652,
+      "residual_variance_share_bought_history": 0.93515866238517,
+      "saving_over_sigma": -0.13122791837911874
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.6181223271949878,
+      "residual_variance_share_bought_history": 0.6787092806461541,
+      "saving_over_sigma": 0.23738102105566772
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.6156866763838592,
+      "residual_variance_share_bought_history": 0.6895043154430447,
+      "saving_over_sigma": 0.2521249766486082
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.578821330215548,
+      "residual_variance_share_bought_history": 0.6488611154467941,
+      "saving_over_sigma": 0.27908042649683984
+     }
+    }
+   },
+   "v3-math35-n1500-t8192-s06": {
+    "saving_over_sigma": 0.052243112337899245,
+    "residual_variance_share_full_history": 0.7280608320901243,
+    "residual_variance_share_bought_history": 0.8630134949655444,
+    "rounds": {
+     "2": {
+      "residual_variance_share_full_history": 0.5407107108843535,
+      "residual_variance_share_bought_history": 0.7585371994896021,
+      "saving_over_sigma": 0.18587117141321863
+     },
+     "3": {
+      "residual_variance_share_full_history": 0.5264292155667945,
+      "residual_variance_share_bought_history": 0.7261943441508066,
+      "saving_over_sigma": 0.1030293384264418
+     },
+     "4": {
+      "residual_variance_share_full_history": 1.1097921254879777,
+      "residual_variance_share_bought_history": 1.0457143359789733,
+      "saving_over_sigma": 0.007708784348762321
+     },
+     "5": {
+      "residual_variance_share_full_history": 0.863504137133744,
+      "residual_variance_share_bought_history": 1.0036090053673126,
+      "saving_over_sigma": -0.020209817199396296
+     },
+     "6": {
+      "residual_variance_share_full_history": 0.7307312415652943,
+      "residual_variance_share_bought_history": 0.8742959000682322,
+      "saving_over_sigma": 0.08878827676781642
+     },
+     "7": {
+      "residual_variance_share_full_history": 0.6821798627480976,
+      "residual_variance_share_bought_history": 0.8289777462327905,
+      "saving_over_sigma": 0.06731228020570112
+     },
+     "8": {
+      "residual_variance_share_full_history": 0.643078531244609,
+      "residual_variance_share_bought_history": 0.803765933471093,
+      "saving_over_sigma": 0.03444190397006852
+     }
+    }
+   }
+  },
+  "saving_vs_residual_share": {
+   "residual_variance_share_full_history": {
+    "chain_rounds": 42,
+    "spearman_over_chain_rounds": -0.6353618021230046,
+    "p_value_over_chain_rounds": 6.173417523679684e-06,
+    "spearman_over_chains": -0.942857142857143
+   },
+   "residual_variance_share_bought_history": {
+    "chain_rounds": 42,
+    "spearman_over_chain_rounds": -0.6225589498419902,
+    "p_value_over_chain_rounds": 1.071328275688673e-05,
+    "spearman_over_chains": -0.3714285714285715
+   }
+  }
+ }
+}

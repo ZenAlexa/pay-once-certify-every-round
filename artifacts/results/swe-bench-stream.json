@@ -1,0 +1,136 @@
+{
+ "schema": "branchcert-swe-bench-stream-v1",
+ "generated_utc": "2026-11-07T15:41:27Z",
+ "git_revision": "9b0e3aa6",
+ "source": {
+  "experiments_repo": "SWE-bench/experiments",
+  "experiments_commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "dataset_revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "fetched_utc": "2026-11-07T13:19:00Z"
+ },
+ "systems": 135,
+ "targets": {
+  "required": 306,
+  "control": 194
+ },
+ "candidates_per_round": 8,
+ "orders": 512,
+ "best_system": "20251205_sonar-foundation-agent_claude-opus-4-5",
+ "best_resolve_rate": 0.792,
+ "summary": {
+  "sigma": {
+   "runs": 8704,
+   "mean_share": 0.3324702344479458,
+   "cells_per_loop": 25136.927734375,
+   "accept": 6144,
+   "rounds_with_qualifying": 6144,
+   "wrong_accept": 0,
+   "wrong_none_better": 0,
+   "wrong_accept_upper": 0.0003441195770823683,
+   "wrong_none_better_upper": 0.0003441195770823683,
+   "final_resolve_rate_mean": 0.776,
+   "final_resolve_rate_min": 0.776,
+   "final_resolve_rate_max": 0.776
+  },
+  "sigma_h": {
+   "runs": 8704,
+   "mean_share": 0.3204520271650327,
+   "cells_per_loop": 24223.646484375,
+   "accept": 6144,
+   "rounds_with_qualifying": 6144,
+   "wrong_accept": 0,
+   "wrong_none_better": 0,
+   "wrong_accept_upper": 0.0003441195770823683,
+   "wrong_none_better_upper": 0.0003441195770823683,
+   "final_resolve_rate_mean": 0.776,
+   "final_resolve_rate_min": 0.776,
+   "final_resolve_rate_max": 0.776
+  },
+  "exact_bounds": {
+   "runs": 8704,
+   "mean_share": 0.3561732573237628,
+   "cells_per_loop": 26945.791015625,
+   "accept": 6144,
+   "rounds_with_qualifying": 6144,
+   "wrong_accept": 0,
+   "wrong_none_better": 0,
+   "wrong_accept_upper": 0.0003441195770823683,
+   "wrong_none_better_upper": 0.0003441195770823683,
+   "final_resolve_rate_mean": 0.776,
+   "final_resolve_rate_min": 0.776,
+   "final_resolve_rate_max": 0.776
+  },
+  "complete": {
+   "runs": 8704,
+   "mean_share": 0.8935574229691876,
+   "cells_per_loop": 67500.0,
+   "accept": 5632,
+   "rounds_with_qualifying": 5632,
+   "wrong_accept": 0,
+   "wrong_none_better": 0,
+   "wrong_accept_upper": 0.0003441195770823683,
+   "wrong_none_better_upper": 0.0003441195770823683,
+   "final_resolve_rate_mean": 0.788,
+   "final_resolve_rate_min": 0.788,
+   "final_resolve_rate_max": 0.788
+  },
+  "gepa_pipeline": {
+   "runs": 8704,
+   "mean_share": 0.25378722061741366,
+   "cells_per_loop": 19160.857421875,
+   "accept": 4244,
+   "rounds_with_qualifying": 6849,
+   "wrong_accept": 0,
+   "wrong_none_better": 2605,
+   "wrong_accept_upper": 0.0003441195770823683,
+   "wrong_none_better_upper": 0.30746794117663095,
+   "final_resolve_rate_mean": 0.77538671875,
+   "final_resolve_rate_min": 0.704,
+   "final_resolve_rate_max": 0.792
+  },
+  "gepa_minibatch": {
+   "runs": 8704,
+   "mean_share": 0.012570472980859011,
+   "cells_per_loop": 947.54296875,
+   "accept": 6580,
+   "rounds_with_qualifying": 7382,
+   "wrong_accept": 2297,
+   "wrong_none_better": 1497,
+   "wrong_accept_upper": 0.27178753348813617,
+   "wrong_none_better_upper": 0.17878161566767412,
+   "final_resolve_rate_mean": 0.76390234375,
+   "final_resolve_rate_min": 0.45,
+   "final_resolve_rate_max": 0.792
+  }
+ },
+ "final_parents": {
+  "sigma": {
+   "20251127_openhands_claude-opus-4-5": 512
+  },
+  "sigma_h": {
+   "20251127_openhands_claude-opus-4-5": 512
+  },
+  "exact_bounds": {
+   "20251127_openhands_claude-opus-4-5": 512
+  },
+  "complete": {
+   "20250928_trae_doubao_seed_code": 512
+  },
+  "gepa_pipeline": {
+   "20250928_trae_doubao_seed_code": 123,
+   "20251205_sonar-foundation-agent_claude-opus-4-5": 85,
+   "20251215_livesweagent_claude-opus-4-5": 60,
+   "20251127_openhands_claude-opus-4-5": 42,
+   "20250901_warp": 30
+  },
+  "gepa_minibatch": {
+   "20251120_livesweagent_gemini-3-pro-preview": 112,
+   "20251127_openhands_claude-opus-4-5": 86,
+   "20251205_sonar-foundation-agent_claude-opus-4-5": 79,
+   "20251215_livesweagent_claude-opus-4-5": 50,
+   "20260901_mini-v2.4.2_gemini-3-5-flash": 33
+  }
+ },
+ "records": "raw output not released: swe-bench-stream/records.jsonl.gz"
+}

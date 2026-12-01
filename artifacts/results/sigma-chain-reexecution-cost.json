@@ -1,0 +1,803 @@
+{
+ "schema": "branchcert-reexecution-cost-v1",
+ "generated_utc": "2026-11-06T18:56:34Z",
+ "git_revision": "5bf912d824ef1002ab8d3278418ebc40f522344d",
+ "chain": "v3-math35-n1500-s01",
+ "round": 2,
+ "table_cells": 27000,
+ "paid_history_cells": 8506,
+ "requirements": {
+  "required": 30,
+  "control": -30
+ },
+ "arms": {
+  "complete-1": {
+   "method": "complete",
+   "prefetch": {
+    "window_start": 64,
+    "window_max": 256,
+    "first_window": 0
+   },
+   "seconds": 3211.8742053154856,
+   "executed_cells": 25500,
+   "requests": 25500,
+   "input_tokens": 5866980,
+   "output_tokens": 25033725,
+   "batches": 1,
+   "fresh_qualifying": [
+    "c7"
+   ],
+   "recorded_qualifying": [
+    "c6",
+    "c7"
+   ],
+   "cells_differing_from_recorded": 1263,
+   "fresh_gains": {
+    "c0": {
+     "required": 18,
+     "control": 5
+    },
+    "c1": {
+     "required": -17,
+     "control": -27
+    },
+    "c2": {
+     "required": -29,
+     "control": 3
+    },
+    "c3": {
+     "required": 21,
+     "control": 7
+    },
+    "c4": {
+     "required": -22,
+     "control": 14
+    },
+    "c5": {
+     "required": -37,
+     "control": 12
+    },
+    "c6": {
+     "required": 28,
+     "control": 9
+    },
+    "c7": {
+     "required": 78,
+     "control": 7
+    }
+   },
+   "replays": [
+    {
+     "method": "sigma",
+     "order": 0,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11120,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 0,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9263,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 1,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11253,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 1,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9717,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 2,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11574,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 2,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10538,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 3,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11531,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 3,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9791,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 4,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 7636,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 4,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 7707,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 5,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10616,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 5,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9952,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 6,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11537,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 6,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10422,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 7,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10695,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 7,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9974,
+     "correct": true
+    }
+   ],
+   "replay_correct": {
+    "sigma": 8,
+    "sigma_h": 8
+   },
+   "replay_mean_cells": {
+    "sigma": 10745.25,
+    "sigma_h": 9670.5
+   }
+  },
+  "complete-2": {
+   "method": "complete",
+   "prefetch": {
+    "window_start": 64,
+    "window_max": 256,
+    "first_window": 0
+   },
+   "seconds": 2385.035876216367,
+   "executed_cells": 25500,
+   "requests": 25500,
+   "input_tokens": 5866980,
+   "output_tokens": 25073635,
+   "batches": 1,
+   "fresh_qualifying": [
+    "c7"
+   ],
+   "recorded_qualifying": [
+    "c6",
+    "c7"
+   ],
+   "cells_differing_from_recorded": 1309,
+   "fresh_gains": {
+    "c0": {
+     "required": -1,
+     "control": 1
+    },
+    "c1": {
+     "required": -23,
+     "control": -29
+    },
+    "c2": {
+     "required": -12,
+     "control": 6
+    },
+    "c3": {
+     "required": 20,
+     "control": 1
+    },
+    "c4": {
+     "required": -17,
+     "control": 9
+    },
+    "c5": {
+     "required": -32,
+     "control": 0
+    },
+    "c6": {
+     "required": 19,
+     "control": 12
+    },
+    "c7": {
+     "required": 78,
+     "control": 10
+    }
+   },
+   "replays": [
+    {
+     "method": "sigma",
+     "order": 0,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11427,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 0,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9851,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 1,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 8944,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 1,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 7118,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 2,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11711,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 2,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10317,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 3,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 11484,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 3,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9278,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 4,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 7260,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 4,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 7389,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 5,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10719,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 5,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9731,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 6,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10900,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 6,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9860,
+     "correct": true
+    },
+    {
+     "method": "sigma",
+     "order": 7,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 10189,
+     "correct": true
+    },
+    {
+     "method": "sigma_h",
+     "order": 7,
+     "terminal": "accept",
+     "accepted": "c7",
+     "cells": 9406,
+     "correct": true
+    }
+   ],
+   "replay_correct": {
+    "sigma": 8,
+    "sigma_h": 8
+   },
+   "replay_mean_cells": {
+    "sigma": 10329.25,
+    "sigma_h": 9118.75
+   }
+  },
+  "sigma-recorded-window": {
+   "method": "sigma",
+   "prefetch": {
+    "window_start": 64,
+    "window_max": 256,
+    "first_window": 0
+   },
+   "seconds": 2448.2129243742675,
+   "executed_cells": 10744,
+   "requests": 10744,
+   "input_tokens": 2031518,
+   "output_tokens": 12404192,
+   "batches": 48,
+   "terminal": "accept",
+   "accepted": "c6",
+   "cells_read": 9903,
+   "unread_prefetched": 841,
+   "realized_gains": {
+    "c0": {
+     "required": [
+      13,
+      28
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c1": {
+     "required": [
+      -11,
+      540
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c2": {
+     "required": [
+      -10,
+      540
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c3": {
+     "required": [
+      15,
+      28
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c4": {
+     "required": [
+      -8,
+      540
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c5": {
+     "required": [
+      -16,
+      796
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c6": {
+     "required": [
+      30,
+      0
+     ],
+     "control": [
+      -1,
+      284
+     ]
+    },
+    "c7": {
+     "required": [
+      0,
+      1500
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    }
+   }
+  },
+  "sigma-speculative": {
+   "method": "sigma",
+   "prefetch": {
+    "window_start": 256,
+    "window_max": 1024,
+    "first_window": 256
+   },
+   "seconds": 1734.9502937365323,
+   "executed_cells": 14120,
+   "requests": 14120,
+   "input_tokens": 2868335,
+   "output_tokens": 15443912,
+   "batches": 23,
+   "terminal": "accept",
+   "accepted": "c6",
+   "cells_read": 10292,
+   "unread_prefetched": 3828,
+   "realized_gains": {
+    "c0": {
+     "required": [
+      3,
+      0
+     ],
+     "control": [
+      4,
+      1244
+     ]
+    },
+    "c1": {
+     "required": [
+      -18,
+      0
+     ],
+     "control": [
+      -4,
+      1244
+     ]
+    },
+    "c2": {
+     "required": [
+      -11,
+      476
+     ],
+     "control": [
+      -5,
+      1244
+     ]
+    },
+    "c3": {
+     "required": [
+      14,
+      0
+     ],
+     "control": [
+      -1,
+      1244
+     ]
+    },
+    "c4": {
+     "required": [
+      -14,
+      476
+     ],
+     "control": [
+      3,
+      1244
+     ]
+    },
+    "c5": {
+     "required": [
+      -15,
+      476
+     ],
+     "control": [
+      0,
+      1244
+     ]
+    },
+    "c6": {
+     "required": [
+      30,
+      0
+     ],
+     "control": [
+      6,
+      0
+     ]
+    },
+    "c7": {
+     "required": [
+      19,
+      1244
+     ],
+     "control": [
+      -1,
+      1244
+     ]
+    }
+   }
+  },
+  "sigma_h-recorded-window": {
+   "method": "sigma_h",
+   "prefetch": {
+    "window_start": 64,
+    "window_max": 256,
+    "first_window": 0
+   },
+   "seconds": 2446.53399852477,
+   "executed_cells": 10260,
+   "requests": 10260,
+   "input_tokens": 1928117,
+   "output_tokens": 11935895,
+   "batches": 47,
+   "terminal": "accept",
+   "accepted": "c6",
+   "cells_read": 9359,
+   "unread_prefetched": 901,
+   "realized_gains": {
+    "c0": {
+     "required": [
+      7,
+      28
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c1": {
+     "required": [
+      -9,
+      796
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c2": {
+     "required": [
+      -7,
+      540
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c3": {
+     "required": [
+      29,
+      0
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c4": {
+     "required": [
+      -3,
+      540
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c5": {
+     "required": [
+      -12,
+      796
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    },
+    "c6": {
+     "required": [
+      38,
+      0
+     ],
+     "control": [
+      8,
+      540
+     ]
+    },
+    "c7": {
+     "required": [
+      0,
+      1500
+     ],
+     "control": [
+      0,
+      1500
+     ]
+    }
+   }
+  },
+  "sigma_h-speculative": {
+   "method": "sigma_h",
+   "prefetch": {
+    "window_start": 256,
+    "window_max": 1024,
+    "first_window": 256
+   },
+   "seconds": 2200.4265477880836,
+   "executed_cells": 12364,
+   "requests": 12364,
+   "input_tokens": 2774887,
+   "output_tokens": 13990013,
+   "batches": 19,
+   "terminal": "accept",
+   "accepted": "c7",
+   "cells_read": 9387,
+   "unread_prefetched": 2977,
+   "realized_gains": {
+    "c0": {
+     "required": [
+      15,
+      0
+     ],
+     "control": [
+      1,
+      1244
+     ]
+    },
+    "c1": {
+     "required": [
+      -7,
+      1244
+     ],
+     "control": [
+      -3,
+      1244
+     ]
+    },
+    "c2": {
+     "required": [
+      -9,
+      476
+     ],
+     "control": [
+      -2,
+      1244
+     ]
+    },
+    "c3": {
+     "required": [
+      24,
+      0
+     ],
+     "control": [
+      0,
+      1244
+     ]
+    },
+    "c4": {
+     "required": [
+      -8,
+      988
+     ],
+     "control": [
+      5,
+      1244
+     ]
+    },
+    "c5": {
+     "required": [
+      -4,
+      1244
+     ],
+     "control": [
+      2,
+      1244
+     ]
+    },
+    "c6": {
+     "required": [
+      15,
+      0
+     ],
+     "control": [
+      4,
+      1244
+     ]
+    },
+    "c7": {
+     "required": [
+      70,
+      476
+     ],
+     "control": [
+      -2,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

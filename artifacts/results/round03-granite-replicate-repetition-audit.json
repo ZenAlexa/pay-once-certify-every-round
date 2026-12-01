@@ -1,0 +1,78 @@
+{
+  "certificate_budget": 260,
+  "certificate_decision_sensitivity": {
+    "majority_vote": {
+      "certificate_schedules": [
+        {
+          "accepted": [],
+          "method": "prefix_commitment",
+          "rollouts": 174,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "incumbent_first",
+          "rollouts": 174,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "child_first",
+          "rollouts": 254,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "halfspace",
+          "rollouts": 260,
+          "terminal": "supply_absent"
+        }
+      ],
+      "qualifying_candidates": []
+    },
+    "single_read": {
+      "certificate_schedules": [
+        {
+          "accepted": [],
+          "method": "prefix_commitment",
+          "rollouts": 174,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "incumbent_first",
+          "rollouts": 174,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "child_first",
+          "rollouts": 254,
+          "terminal": "supply_absent"
+        },
+        {
+          "accepted": [],
+          "method": "halfspace",
+          "rollouts": 260,
+          "terminal": "supply_absent"
+        }
+      ],
+      "qualifying_candidates": []
+    }
+  },
+  "distinct_cells": 260,
+  "flip_cell_detail": {},
+  "flip_cells": 0,
+  "flip_rate": 0.0,
+  "matrix_locator": "artifacts/results/complete-table-round03-granite42.json",
+  "replicate_count": 5,
+  "replicate_report_locators": [
+    "raw output not released: branchcert-granite42-round03-replicate-01-a03/report.json",
+    "raw output not released: branchcert-granite42-round03-replicate-02-a03/report.json",
+    "raw output not released: branchcert-granite42-round03-replicate-03-a03/report.json",
+    "raw output not released: branchcert-granite42-round03-replicate-04-a03/report.json"
+  ],
+  "schema": "branchcert-round04-replicate-repetition-audit-v1",
+  "single_read_majority_disagreement_cells": 0,
+  "single_read_majority_disagreement_rate": 0.0
+}

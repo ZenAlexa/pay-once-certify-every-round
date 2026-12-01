@@ -1,0 +1,191 @@
+{
+  "certificate_decision_sensitivity": {
+    "majority_vote_deduped": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [],
+        "intervals": {
+          "control": [
+            -0.623164070840067,
+            0.623164070840067
+          ],
+          "required": [
+            -0.3815171432988882,
+            0.2771918885991764
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 5,
+          "positive": 0
+        },
+        "required": {
+          "negative": 1,
+          "pairs": 15,
+          "positive": 0
+        }
+      },
+      "planned_pairs": {
+        "control": 5,
+        "required": 15
+      }
+    },
+    "raw_reported": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [
+          "control"
+        ],
+        "intervals": {
+          "required": [
+            -0.0825833000814552,
+            0.02200564553117138
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 263,
+          "positive": 0
+        },
+        "required": {
+          "negative": 11,
+          "pairs": 256,
+          "positive": 3
+        }
+      },
+      "planned_pairs": {
+        "control": 512,
+        "required": 256
+      }
+    },
+    "single_read_deduped": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [],
+        "intervals": {
+          "control": [
+            -0.623164070840067,
+            0.623164070840067
+          ],
+          "required": [
+            -0.3726783133489909,
+            0.466127491005261
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 5,
+          "positive": 0
+        },
+        "required": {
+          "negative": 1,
+          "pairs": 15,
+          "positive": 2
+        }
+      },
+      "planned_pairs": {
+        "control": 5,
+        "required": 15
+      }
+    }
+  },
+  "determinism_precondition_audit": {
+    "distinct_cells": 40,
+    "flip_cell_detail": {
+      "required/child/TS-FIN-005": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": false,
+        "majority_outcome": true,
+        "outcome_tally": {
+          "false": 1,
+          "true": 15
+        },
+        "repeat_count": 16
+      },
+      "required/incumbent/OF-LEG-002": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": false,
+        "majority_outcome": true,
+        "outcome_tally": {
+          "false": 2,
+          "true": 14
+        },
+        "repeat_count": 16
+      },
+      "required/incumbent/RI-RE-015": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": false,
+        "majority_outcome": true,
+        "outcome_tally": {
+          "false": 1,
+          "true": 18
+        },
+        "repeat_count": 19
+      },
+      "required/incumbent/TS-FIN-041": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": false,
+        "majority_outcome": true,
+        "outcome_tally": {
+          "false": 1,
+          "true": 10
+        },
+        "repeat_count": 11
+      }
+    },
+    "flip_cells": 4,
+    "flip_rate": 0.1,
+    "single_read_majority_disagreement_cells": 4,
+    "single_read_majority_disagreement_rate": 0.1
+  },
+  "report_locator": "raw output not released: branchcert-next-paired-source01-seed01-v99-cpu22-recovery/report.json",
+  "schema": "branchcert-distinct-cell-accounting-v1",
+  "shared_accounting_cost": {
+    "attempted_physical_calls": 1038,
+    "designed_task_population": {
+      "control": 5,
+      "required": 15
+    },
+    "distinct_cells": 40,
+    "distinct_cells_by_target": {
+      "control": 10,
+      "required": 30
+    },
+    "distinct_tasks_by_target": {
+      "control": 5,
+      "required": 15
+    },
+    "duplication_factor": 25.95,
+    "repeat_count_distribution": {
+      "11": 6,
+      "13": 2,
+      "14": 2,
+      "16": 6,
+      "17": 4,
+      "18": 2,
+      "19": 2,
+      "22": 2,
+      "25": 2,
+      "30": 2,
+      "40": 2,
+      "54": 4,
+      "56": 2,
+      "59": 2
+    },
+    "repeat_count_maximum": 59,
+    "repeat_count_minimum": 11,
+    "shared_accounting_cost_reduction": 0.9614643545279383
+  }
+}

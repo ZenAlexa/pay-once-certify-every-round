@@ -1,0 +1,102 @@
+{
+  "certificate_budget": 220,
+  "certificate_decision_sensitivity": {
+    "majority_vote": {
+      "certificate_schedules": [
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "prefix_commitment",
+          "rollouts": 53,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "incumbent_first",
+          "rollouts": 53,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "child_first",
+          "rollouts": 215,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "halfspace",
+          "rollouts": 58,
+          "terminal": "certified_child"
+        }
+      ],
+      "qualifying_candidates": [
+        "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+        "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36",
+        "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794"
+      ]
+    },
+    "single_read": {
+      "certificate_schedules": [
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "prefix_commitment",
+          "rollouts": 53,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "incumbent_first",
+          "rollouts": 53,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "child_first",
+          "rollouts": 215,
+          "terminal": "certified_child"
+        },
+        {
+          "accepted": [
+            "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          ],
+          "method": "halfspace",
+          "rollouts": 58,
+          "terminal": "certified_child"
+        }
+      ],
+      "qualifying_candidates": [
+        "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+        "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36",
+        "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794"
+      ]
+    }
+  },
+  "distinct_cells": 220,
+  "flip_cell_detail": {},
+  "flip_cells": 0,
+  "flip_rate": 0.0,
+  "matrix_locator": "artifacts/results/complete-table-round04-granite42.json",
+  "replicate_count": 5,
+  "replicate_report_locators": [
+    "raw output not released: branchcert-granite42-round04-replicate-01/report.json",
+    "raw output not released: branchcert-granite42-round04-replicate-02-a02/report.json",
+    "raw output not released: branchcert-granite42-round04-replicate-03/report.json",
+    "raw output not released: branchcert-granite42-round04-replicate-04-a03/report.json"
+  ],
+  "schema": "branchcert-round04-replicate-repetition-audit-v1",
+  "single_read_majority_disagreement_cells": 0,
+  "single_read_majority_disagreement_rate": 0.0
+}

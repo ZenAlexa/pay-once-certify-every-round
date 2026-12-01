@@ -1,0 +1,33 @@
+{
+ "rows": [
+  {
+   "budget": 220,
+   "budget_share": 0.8864,
+   "candidates": 12,
+   "leader_qualifies": false,
+   "leader_required_successes": 13,
+   "parent_required_successes": 13,
+   "qualifying": 0,
+   "rollouts": 195,
+   "round": 3,
+   "terminal": "none_better",
+   "verdict": "correct"
+  },
+  {
+   "budget": 80,
+   "budget_share": 2.0625,
+   "candidates": 10,
+   "leader_qualifies": true,
+   "leader_required_successes": 12,
+   "parent_required_successes": 10,
+   "qualifying": 3,
+   "rollouts": 165,
+   "round": 4,
+   "terminal": "over_budget",
+   "verdict": "no_decision"
+  }
+ ],
+ "rule": "score every candidate and the parent on the required tasks, retain the highest scorer that beats the parent",
+ "schema": "branchcert-keep-better-granite-v1",
+ "task_model": "Granite-4.2-8B"
+}

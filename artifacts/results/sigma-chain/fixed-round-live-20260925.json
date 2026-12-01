@@ -1,0 +1,7497 @@
+{
+  "schema": "branchcert-fixed-round-live-verification-v1",
+  "chain": "v3-math35-n1500-s01",
+  "round": 2,
+  "methods": [
+    {
+      "method": "sigma",
+      "status": "complete",
+      "terminal": "accept",
+      "accepted": "c7",
+      "original_complete_table_qualifying": [
+        "c6",
+        "c7"
+      ],
+      "original_complete_table_verdict_agreement": true,
+      "regenerated_score_differences": [
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-55",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-45",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-795",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-574",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-106",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-260",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-382",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-5",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-74",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-665",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-635",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-285",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-223",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-792",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-551",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-310",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-394",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-55",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-1052",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-31",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-681",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-523",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-156",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-179",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-48",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-796",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-273",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-123",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-812",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-485",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-71",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-321",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-85",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-140",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-157",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-524",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-98",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-265",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-303",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-412",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-44",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-455",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-98",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-708",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-147",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-167",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-126",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-332",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-35",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-210",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-565",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-808",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-542",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-338",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-4",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-455",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-243",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-781",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-300",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-160",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-871",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-186",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-444",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-121",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-204",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-440",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-54",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-78",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-129",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-118",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-787",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-554",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-377",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-604",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-323",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-733",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-527",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-405",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-150",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-114",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-416",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-61",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-317",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-343",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-217",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-771",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-94",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-8",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-506",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-871",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-67",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-184",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-822",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-279",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-440",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-877",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-266",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-436",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-323",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-384",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-52",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-243",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-399",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-785",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-387",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-467",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-215",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-661",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-54",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-186",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-108",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-794",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-624",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-209",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-87",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-300",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-128",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-669",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-88",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-661",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-151",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-1129",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-596",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-1",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-5",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-180",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-260",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-551",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-42",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-598",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-1091",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-54",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-540",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-551",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-230",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-181",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-113",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-117",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-247",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-433",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-396",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-970",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-111",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-33",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-433",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-471",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-181",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-458",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-505",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-146",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-140",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-1138",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-884",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-767",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-210",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-183",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-292",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-869",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-521",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-459",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-1115",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-39",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-152",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-681",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-308",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-109",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-geometry-61",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-361",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-723",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-86",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-476",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-241",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-407",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-347",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-415",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-151",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-283",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-596",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-391",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-347",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-366",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-436",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-459",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-114",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-360",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-25",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-352",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-218",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-535",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-617",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-70",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-54",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-540",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-230",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-130",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-181",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-113",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-396",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-200",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-33",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-237",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-397",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-48",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-11",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-485",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-458",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-184",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-158",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-146",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-140",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-142",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-581",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-414",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-60",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-455",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-152",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-553",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-308",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-147",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-133",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-90",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-253",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-86",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-599",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-632",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-185",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-275",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-708",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-377",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-604",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-304",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-733",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-114",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-860",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-219",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-317",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-360",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-509",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-297",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-109",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-190",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-625",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-771",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-506",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-106",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-574",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-34",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-283",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-821",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-60",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-461",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-347",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-231",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-836",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-163",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-42",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-42",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-469",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-611",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-617",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-70",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-540",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-792",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-355",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-130",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-310",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-433",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-31",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-433",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-784",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-166",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-312",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-48",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-11",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-184",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-85",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-51",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-140",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-493",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-287",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-74",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-40",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-16",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-896",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-546",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-459",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-39",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-1125",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-147",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-90",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-249",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-367",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-3",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-407",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-632",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-173",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-455",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-418",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-472",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-517",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-871",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-174",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-33",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-129",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-415",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-166",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-154",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-323",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-24",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-304",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-733",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-576",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-208",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-86",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-528",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-509",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-109",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-201",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-94",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-574",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-822",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-557",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-436",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-570",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-384",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-52",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-849",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-12",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-484",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-531",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-186",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-624",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-52",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-492",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-172",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-34",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-283",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-prealgebra-17",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-453",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-391",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-347",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-836",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-180",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-459",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-432",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-731",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-614",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-223",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-70",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-463",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-289",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-54",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-487",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-230",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-181",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-310",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-83",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-117",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-396",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-408",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-277",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-541",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-397",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-630",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-prealgebra-626",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-240",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-48",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-756",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-71",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-340",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-algebra-1137",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-493",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-142",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-129",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-68",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-450",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-287",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-318",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-303",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-16",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-896",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-algebra-564",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-696",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-459",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-109",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-90",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-137",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-808",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-419",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-367",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-173",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-632",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-455",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-160",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-517",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-prealgebra-49",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-151",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-34",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-443",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-416",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-13",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-933",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-378",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-259",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-315",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-180",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-360",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-253",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-25",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-352",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-5",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-710",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-70",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-191",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-prealgebra-551",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-53",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-230",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-66",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-719",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-310",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-117",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-55",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-396",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-433",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-63",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-107",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-184",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-158",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-340",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-140",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-340",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-581",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-68",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-57",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-16",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-97",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-821",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-121",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-778",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-432",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-476",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-42",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-710",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-617",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-130",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-223",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-289",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-551",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-643",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-130",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-652",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-117",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-196",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-396",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-264",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-237",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-166",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-397",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-324",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-123",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-485",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-365",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-184",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-505",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-146",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-140",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-884",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-581",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-524",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-183",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-869",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-896",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-521",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-455",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-546",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-361",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-39",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-109",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-765",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-778",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-723",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-14",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-367",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-338",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-217",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-632",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-243",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-418",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-781",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-508",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-415",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-903",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-372",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-735",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-175",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-323",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-733",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-860",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-576",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-208",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-61",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-58",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-413",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-297",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-192",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-625",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-94",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-8",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-506",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-574",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-822",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-948",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-130",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-32",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-765",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-412",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-196",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-484",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-461",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-357",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-108",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-767",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-791",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-661",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-172",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-329",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-49",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-283",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-443",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-121",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-60",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-391",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-63",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-347",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-231",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-778",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-330",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-432",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-63",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-199",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-1091",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-540",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-152",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-264",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-719",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-652",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-22",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-412",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-532",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-516",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-515",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-153",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-237",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-541",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-240",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-48",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-123",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-146",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-142",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-68",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-16",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-242",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-143",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-521",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-60",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-308",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-109",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-780",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-723",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-476",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-241",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-632",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-415",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-871",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-143",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-7268",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13081",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-5740",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10007",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11446",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4375",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-13335",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8269",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12976",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-4640",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7634",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11777",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12416",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12416",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10920",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10872",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12710",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11932",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11932",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-2618",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10711",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1477",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4027",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1187",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11728",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2023",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11834",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11297",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3140",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-9554",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10657",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10657",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-7690",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-124",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12680",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1454",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-713",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12127",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12139",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11434",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11434",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11291",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11734",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7186",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-2643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11631",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12202",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-3235",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11403",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11929",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-6157",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-4372",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10185",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8728",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8784",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-6401",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1189",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1189",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11366",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11366",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10775",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-6512",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13514",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2040",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10348",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3308",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1163",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1047",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-8718",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13125",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1565",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11251",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11744",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9728",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4016",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-13819",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12330",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-731",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11324",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7461",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-7550",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11017",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11017",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-5423",
+          "observed": 1,
+          "original": 0
+        }
+      ],
+      "raw_rescored_cells": 11136,
+      "certificate_cells": 9595,
+      "physical_cells": 11136,
+      "unread_prefetch_cells": 1541,
+      "permitted_history_cells": 8506,
+      "historical_physical_acquisition_cells": 27000,
+      "execution_seconds": 6210.298290463164,
+      "input_tokens": 2448836,
+      "output_tokens": 14131628
+    },
+    {
+      "method": "sigma_h",
+      "status": "complete",
+      "terminal": "accept",
+      "accepted": "c7",
+      "original_complete_table_qualifying": [
+        "c6",
+        "c7"
+      ],
+      "original_complete_table_verdict_agreement": true,
+      "regenerated_score_differences": [
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-55",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-45",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-795",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-443",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-13",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-574",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-106",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-260",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-382",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-476",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-25",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-551",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-218",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-74",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-429",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-120",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-617",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-285",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-447",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-1091",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-643",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-394",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-55",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-196",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-396",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-681",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-136",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-532",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-516",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-784",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-156",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-179",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-237",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-796",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-107",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-273",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-812",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-140",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-157",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-number_theory-524",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-57",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-414",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-counting_and_probability-44",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-455",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-98",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-708",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-167",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-109",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-215",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-90",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-210",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-565",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-542",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-prealgebra-4",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-441",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-precalculus-243",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-algebra-781",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-300",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-intermediate_algebra-871",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "6b2454d6118d7918",
+          "task": "math-geometry-418",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-1129",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-prealgebra-596",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-5",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-intermediate_algebra-180",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-counting_and_probability-366",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-number_theory-260",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "ffd30544292593e3",
+          "task": "math-precalculus-360",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-151",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-60",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-391",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-836",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-366",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-114",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-360",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-432",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-25",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-352",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-218",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-540",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-230",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-643",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-117",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-396",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-111",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-200",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-33",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-237",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-397",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-626",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-240",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-11",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-number_theory-146",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-85",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-493",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-142",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-581",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-68",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-57",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-16",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-414",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-242",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-60",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-553",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-147",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-109",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-counting_and_probability-361",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-90",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-253",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-249",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-intermediate_algebra-542",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-prealgebra-86",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-algebra-599",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "a4cfcb797dc6e4c5",
+          "task": "math-precalculus-455",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-34",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-821",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-347",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-231",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-778",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-180",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-42",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-42",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-611",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-1091",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-540",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-551",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-83",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-31",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-213",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-101",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-153",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-166",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-312",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-48",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-184",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-number_theory-146",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-291",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-340",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-51",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-581",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-algebra-40",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-16",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-896",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-prealgebra-546",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-361",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-20",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-308",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-61",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-geometry-401",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-329",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-249",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-counting_and_probability-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-407",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-441",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-418",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-300",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-precalculus-472",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-871",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "663810859a7bf261",
+          "task": "math-intermediate_algebra-855",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-34",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-283",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-453",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-347",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-180",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-459",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-731",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-617",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-223",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-70",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-463",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-125",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-487",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-geometry-230",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-precalculus-445",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-130",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-number_theory-117",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-396",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-counting_and_probability-408",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "1a40c13b0d0ab721",
+          "task": "math-intermediate_algebra-277",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-prealgebra-49",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-151",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-34",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-594",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-443",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-416",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-13",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-378",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-prealgebra-231",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-836",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-315",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-366",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-360",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-253",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-25",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-352",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-5",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-710",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-49",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-617",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-algebra-1091",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-191",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-prealgebra-551",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-53",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-230",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-719",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-310",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-geometry-83",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-number_theory-113",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-intermediate_algebra-247",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "50515e530d50ac4f",
+          "task": "math-precalculus-433",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-34",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-283",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-793",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-596",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-594",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-145",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-121",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-453",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-935",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-163",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-42",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-476",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-535",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-710",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-525",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-617",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-130",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-285",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-223",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-540",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-26",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-551",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-19",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-117",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-247",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-433",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-516",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-264",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-237",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-166",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-240",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-11",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-324",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-485",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-365",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-505",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-146",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-419",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-524",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-68",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-183",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-98",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-414",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-521",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-546",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-361",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-564",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-61",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-501",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-401",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-723",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-534",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-373",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-367",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-542",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-476",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-338",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-632",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-781",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-508",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-415",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-378",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-372",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-323",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-733",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-150",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-317",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-252",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-500",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-509",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-297",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-192",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-506",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-822",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-52",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-130",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-514",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-32",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-765",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-number_theory-436",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-counting_and_probability-412",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-467",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-intermediate_algebra-218",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-precalculus-17",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-prealgebra-624",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-87",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-algebra-688",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-237",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "2963b45d94f8b1bc",
+          "task": "math-geometry-172",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-49",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-283",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-594",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-443",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-416",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-121",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-63",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-778",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-330",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-63",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-199",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-598",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-469",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-1091",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-289",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-375",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-643",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-264",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-719",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-77",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-652",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-181",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-22",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-196",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-prealgebra-412",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-31",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-532",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-516",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-545",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-153",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-237",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-166",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-240",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-51",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-142",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-285",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-419",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-379",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-581",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-68",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-183",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-geometry-16",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-521",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-365",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-109",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-723",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-137",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-249",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-algebra-896",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-counting_and_probability-241",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-intermediate_algebra-632",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-precalculus-243",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "math-number_theory-160",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12165",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12419",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-143",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-9977",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-7268",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13081",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10668",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-5740",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11446",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4375",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-13335",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10846",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11763",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10373",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12016",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12976",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-4640",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7634",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12416",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10920",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10872",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11932",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8729",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1538",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10711",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1477",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4027",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1187",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2023",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3140",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10657",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-7690",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-124",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12680",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1454",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-713",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12127",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3691",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11580",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12139",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11434",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11434",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-4485",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11291",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11734",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7186",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-8262",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8471",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3542",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-3235",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10670",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11403",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11403",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-4372",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10185",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11052",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-5387",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8728",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-8307",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8784",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-6401",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1906",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1189",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1189",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10775",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-6512",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13514",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8589",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-8232",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2040",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-3308",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13044",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1047",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1047",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-11396",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-9042",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-8718",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-13125",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-1565",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-10211",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11744",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9728",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-13819",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12330",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-6668",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-12756",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-7461",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11017",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "99d53f777512e924",
+          "task": "mmlu-5423",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1497",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12764",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-6057",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-5623",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-10979",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12408",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-2640",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1811",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-1908",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11257",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9564",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12964",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9852",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-4461",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12754",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9787",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-6094",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-12447",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11749",
+          "observed": 1,
+          "original": 0
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-11923",
+          "observed": 0,
+          "original": 1
+        },
+        {
+          "prompt": "7769bc6146d0f841",
+          "task": "mmlu-9168",
+          "observed": 1,
+          "original": 0
+        }
+      ],
+      "raw_rescored_cells": 8860,
+      "certificate_cells": 7856,
+      "physical_cells": 8860,
+      "unread_prefetch_cells": 1004,
+      "permitted_history_cells": 8506,
+      "historical_physical_acquisition_cells": 27000,
+      "execution_seconds": 4984.128749163821,
+      "input_tokens": 1930595,
+      "output_tokens": 10676710
+    }
+  ]
+}

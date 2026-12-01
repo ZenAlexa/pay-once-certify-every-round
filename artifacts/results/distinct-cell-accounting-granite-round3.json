@@ -1,0 +1,175 @@
+{
+  "certificate_decision_sensitivity": {
+    "majority_vote_deduped": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [],
+        "intervals": {
+          "control": [
+            -0.623164070840067,
+            0.623164070840067
+          ],
+          "required": [
+            -0.38100873198642604,
+            0.38100873198642604
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 5,
+          "positive": 0
+        },
+        "required": {
+          "negative": 1,
+          "pairs": 15,
+          "positive": 1
+        }
+      },
+      "planned_pairs": {
+        "control": 5,
+        "required": 15
+      }
+    },
+    "raw_reported": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [],
+        "intervals": {
+          "control": [
+            -0.009485443337225336,
+            0.009485443337225336
+          ],
+          "required": [
+            -0.07481787144361897,
+            0.08246845914709969
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 512,
+          "positive": 0
+        },
+        "required": {
+          "negative": 16,
+          "pairs": 256,
+          "positive": 17
+        }
+      },
+      "planned_pairs": {
+        "control": 512,
+        "required": 256
+      }
+    },
+    "single_read_deduped": {
+      "decision": {
+        "alpha": 0.06079271018540268,
+        "incomplete_targets": [],
+        "intervals": {
+          "control": [
+            -0.623164070840067,
+            0.623164070840067
+          ],
+          "required": [
+            -0.2777002999116385,
+            0.2777002999116385
+          ]
+        },
+        "tail_probability": 0.007599088773175335,
+        "terminal": "defer"
+      },
+      "observations": {
+        "control": {
+          "negative": 0,
+          "pairs": 5,
+          "positive": 0
+        },
+        "required": {
+          "negative": 0,
+          "pairs": 15,
+          "positive": 0
+        }
+      },
+      "planned_pairs": {
+        "control": 5,
+        "required": 15
+      }
+    }
+  },
+  "determinism_precondition_audit": {
+    "distinct_cells": 40,
+    "flip_cell_detail": {
+      "required/child/TS-LEG-027": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": true,
+        "majority_outcome": false,
+        "outcome_tally": {
+          "false": 16,
+          "true": 1
+        },
+        "repeat_count": 17
+      },
+      "required/incumbent/RI-SEC-003": {
+        "first_read_disagrees_with_majority": true,
+        "first_read_outcome": true,
+        "majority_outcome": false,
+        "outcome_tally": {
+          "false": 17,
+          "true": 1
+        },
+        "repeat_count": 18
+      }
+    },
+    "flip_cells": 2,
+    "flip_rate": 0.05,
+    "single_read_majority_disagreement_cells": 2,
+    "single_read_majority_disagreement_rate": 0.05
+  },
+  "report_locator": "raw output not released: branchcert-paired-source-03-01/report.json",
+  "schema": "branchcert-distinct-cell-accounting-v1",
+  "shared_accounting_cost": {
+    "attempted_physical_calls": 1536,
+    "designed_task_population": {
+      "control": 5,
+      "required": 15
+    },
+    "distinct_cells": 40,
+    "distinct_cells_by_target": {
+      "control": 10,
+      "required": 30
+    },
+    "distinct_tasks_by_target": {
+      "control": 5,
+      "required": 15
+    },
+    "duplication_factor": 38.4,
+    "repeat_count_distribution": {
+      "11": 2,
+      "13": 4,
+      "14": 4,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 4,
+      "19": 2,
+      "21": 2,
+      "22": 4,
+      "23": 2,
+      "92": 2,
+      "93": 2,
+      "99": 2,
+      "104": 2,
+      "124": 2
+    },
+    "repeat_count_maximum": 124,
+    "repeat_count_minimum": 11,
+    "shared_accounting_cost_reduction": 0.9739583333333334
+  }
+}

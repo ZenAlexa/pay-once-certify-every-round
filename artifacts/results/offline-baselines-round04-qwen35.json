@@ -1,0 +1,154 @@
+{
+ "accounting": "One charge per distinct agent-task cell, with shared parent caching.",
+ "budget": 80,
+ "candidates": 10,
+ "matrix_cells": 220,
+ "qualifying_on_complete_table": [
+  "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a",
+  "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+  "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb",
+  "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36",
+  "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56",
+  "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39",
+  "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794",
+  "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff",
+  "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6",
+  "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3"
+ ],
+ "results": [
+  {
+   "accepted": [
+    "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+   ],
+   "agreement_rate": 1.0,
+   "agrees_with_complete_table": true,
+   "budget_share": 0.4625,
+   "decision_rate": 1.0,
+   "method": "prefix_commitment",
+   "rollouts": 37,
+   "seeds": 1,
+   "terminal": "certified_child",
+   "verdict": "correct"
+  },
+  {
+   "accepted": [
+    "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+   ],
+   "agreement_rate": 1.0,
+   "agrees_with_complete_table": true,
+   "budget_share": 0.4625,
+   "decision_rate": 1.0,
+   "method": "incumbent_first",
+   "rollouts": 37,
+   "seeds": 1,
+   "terminal": "certified_child",
+   "verdict": "correct"
+  },
+  {
+   "accepted": [],
+   "agreement_rate": null,
+   "agrees_with_complete_table": false,
+   "budget_share": 1.0,
+   "decision_rate": 0.0,
+   "method": "child_first",
+   "rollouts": 80,
+   "seeds": 1,
+   "terminal": "unresolved",
+   "verdict": "no_decision"
+  },
+  {
+   "accepted": [
+    "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+   ],
+   "agreement_rate": 1.0,
+   "agrees_with_complete_table": true,
+   "budget_share": 0.475,
+   "decision_rate": 1.0,
+   "method": "halfspace",
+   "rollouts": 38,
+   "seeds": 1,
+   "terminal": "certified_child",
+   "verdict": "correct"
+  },
+  {
+   "accepted": [],
+   "agreement_rate": null,
+   "agrees_with_complete_table": false,
+   "batch_terminal": "over_budget",
+   "batch_verdict": "no_decision",
+   "budget_share": 2.0625,
+   "decision_rate": 0.0,
+   "method": "keep_better",
+   "rollouts": 165,
+   "seeds": 1,
+   "terminal": "over_budget",
+   "verdict": "no_decision"
+  },
+  {
+   "accepted": [],
+   "agreement_rate": null,
+   "agrees_with_complete_table": false,
+   "batch_terminal": "reject",
+   "batch_verdict": "no_decision",
+   "budget_share": 2.0625,
+   "decision_rate": 0.0,
+   "method": "two_gate",
+   "reason": "nonpositive_gain_bound",
+   "rollouts": 165,
+   "seeds": 1,
+   "terminal": "over_budget",
+   "verdict": "no_decision"
+  },
+  {
+   "accepted": [
+    "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6"
+   ],
+   "agreement_rate": 1.0,
+   "agrees_with_complete_table": true,
+   "budget_share": 0.6,
+   "decision_rate": 1.0,
+   "method": "successive_halving",
+   "representative_seed": 20260918,
+   "rollouts": 48.0,
+   "sample_draws": 38.0,
+   "seeds": 32,
+   "terminal": "leader_named",
+   "verdict": "correct"
+  },
+  {
+   "accepted": [],
+   "agreement_rate": null,
+   "agrees_with_complete_table": false,
+   "budget_share": 0.975,
+   "decision_rate": 0.0,
+   "method": "lucb_control",
+   "representative_seed": 20260918,
+   "rollouts": 78.0,
+   "sample_draws": 80.0,
+   "seeds": 32,
+   "terminal": "unresolved",
+   "verdict": "no_decision"
+  },
+  {
+   "accepted": [
+    "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+   ],
+   "agreement_rate": 1.0,
+   "agrees_with_complete_table": true,
+   "budget_share": 0.3125,
+   "decision_rate": 0.9375,
+   "method": "anytime_valid_gate",
+   "representative_seed": 20260918,
+   "rollouts": 25.0,
+   "sample_draws": 25.5,
+   "seeds": 32,
+   "terminal": "accept",
+   "verdict": "correct"
+  }
+ ],
+ "round": "4",
+ "sampling_draw_limit": 80,
+ "sampling_scope": "Required-target screening; control feasibility is scored after execution.",
+ "schema": "branchcert-offline-baseline-comparison-v1",
+ "task_model": "Qwen3.5-9B"
+}

@@ -1,0 +1,999 @@
+{
+ "schema": "branchcert-behaviour-checks-v1",
+ "generated_utc": "2026-09-23T18:43:45Z",
+ "git_revision": "9e426884b092a24c64ebd7209855173f52e91f35",
+ "holding": 15,
+ "scenarios": 15,
+ "checks": [
+  {
+   "scenario": "chain_mask_hides_unbought_cells",
+   "expected": "flipping every unbought cell of earlier rounds and every cell of the current and later rounds leaves the Sigma+H predictions and the certificate run unchanged",
+   "observed": {
+    "paid_cells": 6346,
+    "predictions_equal": true,
+    "terminal": [
+     "none_better",
+     "none_better"
+    ],
+    "cells": [
+     1473,
+     1473
+    ]
+   },
+   "holds": true
+  },
+  {
+   "scenario": "chain_mask_is_not_vacuous",
+   "expected": "the same corruption changes the predictions when the mask is dropped, and flipping bought parent cells changes them under the mask",
+   "observed": {
+    "unmasked_equal": false,
+    "bought_flip_equal": false
+   },
+   "holds": true
+  },
+  {
+   "scenario": "helm_predictor_fit_only_on_other_models",
+   "expected": "flipping every member cell on the round families leaves the predictions unchanged, and flipping the other models' cells changes them",
+   "observed": {
+    "member_flip_equal": true,
+    "other_flip_equal": false
+   },
+   "holds": true
+  },
+  {
+   "scenario": "empty_cache_matches_unbilled_run",
+   "expected": "an empty cache reproduces the run without a cache",
+   "observed": {
+    "cells": [
+     1990,
+     1990
+    ],
+    "terminal": [
+     "none_better",
+     "none_better"
+    ]
+   },
+   "holds": true
+  },
+  {
+   "scenario": "first_read_billing",
+   "expected": "rerunning the round on its own purchases pays nothing and returns the same verdict; a full cache pays nothing",
+   "observed": {
+    "repeat_cells": 0,
+    "full_cache_cells": 0,
+    "terminals": [
+     "none_better",
+     "none_better",
+     "none_better"
+    ]
+   },
+   "holds": true
+  },
+  {
+   "scenario": "candidate_gains_target_fails_control",
+   "expected": "a candidate far above the parent on the required family and far below it on the control family is never accepted",
+   "observed": [
+    {
+     "method": "sigma",
+     "seed": 0,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0571,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 0,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0571,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 1,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1714,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 1,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1714,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 2,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1671,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 2,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1671,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 3,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0457,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 3,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0457,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 4,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0657,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 4,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.0657,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 5,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1643,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 5,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1643,
+     "wrong": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "empty_qualifying_set",
+   "expected": "no candidate qualifies, so the verdict is NONE BETTER or UNDECIDED",
+   "observed": [
+    {
+     "method": "sigma",
+     "seed": 0,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.5686,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 0,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.4064,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 1,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.4621,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 1,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.3836,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 2,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.3521,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 2,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.3525,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 3,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.4029,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 3,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.3204,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 4,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.5671,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 4,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.4146,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 5,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.3329,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 5,
+     "qualifying": [],
+     "terminal": "none_better",
+     "accepted": null,
+     "share": 0.1682,
+     "wrong": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "multiple_qualifying_candidates",
+   "expected": "two candidates qualify, and every ACCEPT names one of them",
+   "observed": [
+    {
+     "method": "sigma",
+     "seed": 0,
+     "qualifying": [
+      "strong_one",
+      "strong_two",
+      "weak"
+     ],
+     "terminal": "accept",
+     "accepted": "weak",
+     "share": 0.4893,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 0,
+     "qualifying": [
+      "strong_one",
+      "strong_two",
+      "weak"
+     ],
+     "terminal": "accept",
+     "accepted": "weak",
+     "share": 0.4618,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 1,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.3779,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 1,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.2936,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 2,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.3771,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 2,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.1914,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 3,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.4364,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 3,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.4532,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 4,
+     "qualifying": [
+      "strong_one",
+      "strong_two",
+      "weak"
+     ],
+     "terminal": "accept",
+     "accepted": "weak",
+     "share": 0.4804,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 4,
+     "qualifying": [
+      "strong_one",
+      "strong_two",
+      "weak"
+     ],
+     "terminal": "accept",
+     "accepted": "weak",
+     "share": 0.4268,
+     "wrong": false
+    },
+    {
+     "method": "sigma",
+     "seed": 5,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.4779,
+     "wrong": false
+    },
+    {
+     "method": "sigma_h",
+     "seed": 5,
+     "qualifying": [
+      "strong_one",
+      "strong_two"
+     ],
+     "terminal": "accept",
+     "accepted": "strong_one",
+     "share": 0.3036,
+     "wrong": false
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "exhaustive_orders_error_within_half_alpha",
+   "expected": "over every reading order of seven-task tables at the qualification boundary, the share of wrong verdicts stays at or below alpha over two for Sigma and for Sigma+H with misleading and informed predictions",
+   "observed": [
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.2,
+     "method": "sigma",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3612,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_misleading",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_informed",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.5,
+     "method": "sigma",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3744,
+     "wrong": 108,
+     "wrong_rate": 0.02142857142857143,
+     "bound": 0.25
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_misleading",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3732,
+     "wrong": 108,
+     "wrong_rate": 0.02142857142857143,
+     "bound": 0.25
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_informed",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.25
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.9,
+     "method": "sigma",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 4284,
+     "wrong": 684,
+     "wrong_rate": 0.1357142857142857,
+     "bound": 0.45
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_misleading",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 4236,
+     "wrong": 684,
+     "wrong_rate": 0.1357142857142857,
+     "bound": 0.45
+    },
+    {
+     "table": "one_short_of_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_informed",
+     "qualifies": false,
+     "orders": 5040,
+     "decided": 3960,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.45
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.2,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1536,
+     "wrong": 72,
+     "wrong_rate": 0.014285714285714285,
+     "bound": 0.1
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1512,
+     "wrong": 72,
+     "wrong_rate": 0.014285714285714285,
+     "bound": 0.1
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1440,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.5,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1872,
+     "wrong": 252,
+     "wrong_rate": 0.05,
+     "bound": 0.25
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1752,
+     "wrong": 252,
+     "wrong_rate": 0.05,
+     "bound": 0.25
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1440,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.25
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.9,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 2724,
+     "wrong": 792,
+     "wrong_rate": 0.15714285714285714,
+     "bound": 0.45
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 2496,
+     "wrong": 792,
+     "wrong_rate": 0.15714285714285714,
+     "bound": 0.45
+    },
+    {
+     "table": "exactly_at_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 1512,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.45
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.2,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.2,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.1
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.5,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3840,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.25
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.25
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.5,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3600,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.25
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.9,
+     "method": "sigma",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 4080,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.45
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_misleading",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 3840,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.45
+    },
+    {
+     "table": "control_style_negative_threshold",
+     "alpha": 0.9,
+     "method": "sigma_h_informed",
+     "qualifies": true,
+     "orders": 5040,
+     "decided": 5040,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "bound": 0.45
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "early_reveal",
+   "expected": "a dominant candidate is accepted well before the full read, and revealing the parent row through the cache keeps the verdict correct and needs no more candidate reads",
+   "observed": [
+    {
+     "seed": 0,
+     "blind_share": 0.0906,
+     "revealed_parent_candidate_reads": 145,
+     "blind_candidate_reads": 145,
+     "terminals": [
+      "accept",
+      "accept"
+     ],
+     "correct": true
+    },
+    {
+     "seed": 1,
+     "blind_share": 0.1369,
+     "revealed_parent_candidate_reads": 219,
+     "blind_candidate_reads": 219,
+     "terminals": [
+      "accept",
+      "accept"
+     ],
+     "correct": true
+    },
+    {
+     "seed": 2,
+     "blind_share": 0.1631,
+     "revealed_parent_candidate_reads": 261,
+     "blind_candidate_reads": 261,
+     "terminals": [
+      "accept",
+      "accept"
+     ],
+     "correct": true
+    },
+    {
+     "seed": 3,
+     "blind_share": 0.175,
+     "revealed_parent_candidate_reads": 280,
+     "blind_candidate_reads": 280,
+     "terminals": [
+      "accept",
+      "accept"
+     ],
+     "correct": true
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "fallback_to_exact_interval",
+   "expected": "when the betting set misses the exact interval, the confidence set is the exact interval and the certificates read it",
+   "observed": {
+    "feasible": [
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "plausible": [
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "certifies_at_least_2": true,
+    "certifies_below_6": true,
+    "residual_joint_nonempty": true,
+    "residual_set": [
+     -3.0,
+     -2.0
+    ]
+   },
+   "holds": true
+  },
+  {
+   "scenario": "range_violation_raises",
+   "expected": "a declared taskwise range that misses a paired difference raises an error, and ranges that contain every difference run to a verdict",
+   "observed": {
+    "violating": "ValueError: paired difference 1 at task 16 lies outside the declared range [0.0, 0.0]",
+    "containing": "accept"
+   },
+   "holds": true
+  },
+  {
+   "scenario": "full_read_returns_exact_totals",
+   "expected": "after every cell of a HELM Lite round is read, the Sigma and Sigma+H confidence sets are the exact paired totals",
+   "observed": {
+    "pairs": 20,
+    "mismatches": []
+   },
+   "holds": true
+  },
+  {
+   "scenario": "exact_only_engine_matches_exact_certificate",
+   "expected": "with zero betting fractions the engine returns the exact certificate verdict",
+   "observed": [
+    {
+     "seed": 0,
+     "exact_only": "none_better",
+     "parent_first_exact": "none_better",
+     "qualifying": [],
+     "agree": true
+    },
+    {
+     "seed": 1,
+     "exact_only": "accept",
+     "parent_first_exact": "accept",
+     "qualifying": [
+      "near"
+     ],
+     "agree": true
+    },
+    {
+     "seed": 2,
+     "exact_only": "none_better",
+     "parent_first_exact": "none_better",
+     "qualifying": [],
+     "agree": true
+    },
+    {
+     "seed": 3,
+     "exact_only": "none_better",
+     "parent_first_exact": "none_better",
+     "qualifying": [],
+     "agree": true
+    },
+    {
+     "seed": 4,
+     "exact_only": "none_better",
+     "parent_first_exact": "none_better",
+     "qualifying": [],
+     "agree": true
+    },
+    {
+     "seed": 5,
+     "exact_only": "none_better",
+     "parent_first_exact": "none_better",
+     "qualifying": [],
+     "agree": true
+    },
+    {
+     "seed": 6,
+     "exact_only": "accept",
+     "parent_first_exact": "accept",
+     "qualifying": [
+      "near"
+     ],
+     "agree": true
+    },
+    {
+     "seed": 7,
+     "exact_only": "accept",
+     "parent_first_exact": "accept",
+     "qualifying": [
+      "near"
+     ],
+     "agree": true
+    }
+   ],
+   "holds": true
+  },
+  {
+   "scenario": "sigma_decides_whenever_exact_decides",
+   "expected": "on the cells Sigma read, the exact certificate never decides before Sigma stops",
+   "observed": [
+    {
+     "seed": 0,
+     "sigma": [
+      "accept",
+      1066
+     ],
+     "exact_on_trace": [
+      "unresolved",
+      1066
+     ]
+    },
+    {
+     "seed": 1,
+     "sigma": [
+      "none_better",
+      872
+     ],
+     "exact_on_trace": [
+      "none_better",
+      872
+     ]
+    },
+    {
+     "seed": 2,
+     "sigma": [
+      "none_better",
+      965
+     ],
+     "exact_on_trace": [
+      "unresolved",
+      965
+     ]
+    },
+    {
+     "seed": 3,
+     "sigma": [
+      "accept",
+      1145
+     ],
+     "exact_on_trace": [
+      "unresolved",
+      1145
+     ]
+    },
+    {
+     "seed": 4,
+     "sigma": [
+      "accept",
+      1140
+     ],
+     "exact_on_trace": [
+      "unresolved",
+      1140
+     ]
+    },
+    {
+     "seed": 5,
+     "sigma": [
+      "accept",
+      992
+     ],
+     "exact_on_trace": [
+      "unresolved",
+      992
+     ]
+    }
+   ],
+   "holds": true
+  }
+ ]
+}

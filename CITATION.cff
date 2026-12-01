@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or the recorded outcomes, please cite the paper."
+type: software
+title: "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs"
+authors:
+  - given-names: Ziming
+    family-names: Wang
+    affiliation: The Hong Kong University of Science and Technology
+  - given-names: Jingmin
+    family-names: Zhu
+    affiliation: Monash University
+  - given-names: Yuheng
+    family-names: He
+    affiliation: Sun Yat-sen University
+  - given-names: Qingyu
+    family-names: Yin
+    affiliation: National University of Singapore
+  - given-names: Xiuyu
+    family-names: Li
+    affiliation: Renmin University of China
+license: MIT
+repository-code: "https://github.com/ZenAlexa/pay-once-certify-every-round"
+url: "https://github.com/ZenAlexa/pay-once-certify-every-round"
+date-released: 2026-12-01
+preferred-citation:
+  type: article
+  title: "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs"
+  authors:
+    - given-names: Ziming
+      family-names: Wang
+    - given-names: Jingmin
+      family-names: Zhu
+    - given-names: Yuheng
+      family-names: He
+    - given-names: Qingyu
+      family-names: Yin
+    - given-names: Xiuyu
+      family-names: Li
+  journal: "arXiv preprint arXiv:2611.41181"
+  year: 2026
+  doi: "10.48550/arXiv.2611.41181"
+  url: "https://arxiv.org/abs/2611.41181"

@@ -1,0 +1,407 @@
+{
+  "schema": "branchcert-fresh-heldout-verified-v1",
+  "protocol": {
+    "schema": "branchcert-fresh-heldout-protocol-v1",
+    "execution_id": "branchcert-fresh-heldout-20260925",
+    "chains": [
+      "v3-math35-n1500-s01",
+      "v3-math35-n1500-s02",
+      "v3-math35-n1500-t8192-s03",
+      "v3-math35-n1500-t8192-s04",
+      "v3-math35-n1500-t8192-s05",
+      "v3-math35-n1500-t8192-s06"
+    ],
+    "fresh_tasks_per_target": 500,
+    "targets": [
+      "MATH levels 3 to 5",
+      "MMLU"
+    ],
+    "arms": [
+      "initial prompt no-op",
+      "final accepted prompt after round 8"
+    ],
+    "eligibility": "Exclude every task ID in each chain required, control, dev, heldout_required and heldout_control partitions.",
+    "ordering": "Ascending SHA256 of UTF-8 branchcert-fresh-holdout-20260925:{chain}:{task_id}.",
+    "selection_scope": "Fixed six-chain primary sample; include all chains.",
+    "generation": "Temperature zero, thinking disabled, original per-chain task_max_tokens 4096 or 8192, max_model_len 10240.",
+    "scoring": "Reuse run_sigma_chain.score_response and its math_verify implementation.",
+    "metrics": [
+      "paired success counts",
+      "paired wins and losses",
+      "truncation counts",
+      "input tokens",
+      "output tokens",
+      "physical generation count",
+      "generation wall seconds"
+    ],
+    "inference": "Per-chain paired changes and equally weighted descriptive macro changes. Cross-chain task overlap is reported.",
+    "stopping_rule": "Complete 500 fresh tasks per target for both prompts in every fixed chain. Cache unchanged program-task outcomes. Preserve failures and partial results.",
+    "runtime_limit_seconds": 64800,
+    "disk_start_limit_gib": 245,
+    "disk_pause_limit_gib": 255,
+    "model": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "study_role": "Independent confirmation group reported separately from historical held-out outcomes."
+  },
+  "source_revision": "f4e9901ffb4af165cace122f085394de77323a59",
+  "started_utc": "2026-09-25T15:24:50.781360+00:00",
+  "finished_utc": "2026-09-25T16:51:12.566030+00:00",
+  "status": "complete",
+  "validation": "All raw responses rescored with the original evaluator; exact frozen task sampling and paid-cell coverage verified.",
+  "chains": [
+    {
+      "chain": "v3-math35-n1500-s01",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "f713b181b7c1ef49",
+      "changed_program": true,
+      "task_max_tokens": 4096,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 383,
+          "candidate_successes": 397,
+          "success_delta_points": 2.8,
+          "candidate_wins": 42,
+          "candidate_losses": 28,
+          "parent_truncated": 47,
+          "candidate_truncated": 44
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 428,
+          "candidate_successes": 428,
+          "success_delta_points": 0.0,
+          "candidate_wins": 16,
+          "candidate_losses": 16,
+          "parent_truncated": 7,
+          "candidate_truncated": 5
+        }
+      },
+      "physical_cells": 2000,
+      "generation_cost_this_execution": {
+        "requests": 2000,
+        "input_tokens": 315226,
+        "output_tokens": 1903275,
+        "seconds": 681.6099919117987
+      },
+      "seconds": 713.6976280882955
+    },
+    {
+      "chain": "v3-math35-n1500-s02",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "7769bc6146d0f841",
+      "changed_program": false,
+      "task_max_tokens": 4096,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 389,
+          "candidate_successes": 389,
+          "success_delta_points": 0.0,
+          "candidate_wins": 0,
+          "candidate_losses": 0,
+          "parent_truncated": 43,
+          "candidate_truncated": 43
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 438,
+          "candidate_successes": 438,
+          "success_delta_points": 0.0,
+          "candidate_wins": 0,
+          "candidate_losses": 0,
+          "parent_truncated": 4,
+          "candidate_truncated": 4
+        }
+      },
+      "physical_cells": 1000,
+      "generation_cost_this_execution": {
+        "requests": 1000,
+        "input_tokens": 128770,
+        "output_tokens": 898563,
+        "seconds": 312.17540283314884
+      },
+      "seconds": 325.2067938391119
+    },
+    {
+      "chain": "v3-math35-n1500-t8192-s03",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "5e98e481efea834f",
+      "changed_program": true,
+      "task_max_tokens": 8192,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 395,
+          "candidate_successes": 411,
+          "success_delta_points": 3.2,
+          "candidate_wins": 40,
+          "candidate_losses": 24,
+          "parent_truncated": 19,
+          "candidate_truncated": 29
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 433,
+          "candidate_successes": 435,
+          "success_delta_points": 0.4,
+          "candidate_wins": 22,
+          "candidate_losses": 20,
+          "parent_truncated": 5,
+          "candidate_truncated": 5
+        }
+      },
+      "physical_cells": 2000,
+      "generation_cost_this_execution": {
+        "requests": 2000,
+        "input_tokens": 340392,
+        "output_tokens": 2260224,
+        "seconds": 876.1419323068112
+      },
+      "seconds": 910.6584841609001
+    },
+    {
+      "chain": "v3-math35-n1500-t8192-s04",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "39e9ee3d12ea4c19",
+      "changed_program": true,
+      "task_max_tokens": 8192,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 397,
+          "candidate_successes": 425,
+          "success_delta_points": 5.6,
+          "candidate_wins": 44,
+          "candidate_losses": 16,
+          "parent_truncated": 25,
+          "candidate_truncated": 28
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 428,
+          "candidate_successes": 429,
+          "success_delta_points": 0.2,
+          "candidate_wins": 21,
+          "candidate_losses": 20,
+          "parent_truncated": 1,
+          "candidate_truncated": 5
+        }
+      },
+      "physical_cells": 2000,
+      "generation_cost_this_execution": {
+        "requests": 2000,
+        "input_tokens": 306716,
+        "output_tokens": 2378044,
+        "seconds": 912.1355009395629
+      },
+      "seconds": 943.2237391639501
+    },
+    {
+      "chain": "v3-math35-n1500-t8192-s05",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "58faa1bb405a1a56",
+      "changed_program": true,
+      "task_max_tokens": 8192,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 410,
+          "candidate_successes": 429,
+          "success_delta_points": 3.8,
+          "candidate_wins": 38,
+          "candidate_losses": 19,
+          "parent_truncated": 26,
+          "candidate_truncated": 25
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 431,
+          "candidate_successes": 439,
+          "success_delta_points": 1.6,
+          "candidate_wins": 22,
+          "candidate_losses": 14,
+          "parent_truncated": 5,
+          "candidate_truncated": 3
+        }
+      },
+      "physical_cells": 2000,
+      "generation_cost_this_execution": {
+        "requests": 2000,
+        "input_tokens": 485544,
+        "output_tokens": 2127101,
+        "seconds": 849.1748969070613
+      },
+      "seconds": 873.6615630462766
+    },
+    {
+      "chain": "v3-math35-n1500-t8192-s06",
+      "initial_prompt_hash": "7769bc6146d0f841",
+      "final_prompt_hash": "8b50d02ab7eeb85f",
+      "changed_program": true,
+      "task_max_tokens": 8192,
+      "final_against_noop": {
+        "required": {
+          "paired_tasks": 500,
+          "parent_successes": 394,
+          "candidate_successes": 463,
+          "success_delta_points": 13.8,
+          "candidate_wins": 78,
+          "candidate_losses": 9,
+          "parent_truncated": 19,
+          "candidate_truncated": 21
+        },
+        "control": {
+          "paired_tasks": 500,
+          "parent_successes": 431,
+          "candidate_successes": 432,
+          "success_delta_points": 0.2,
+          "candidate_wins": 23,
+          "candidate_losses": 22,
+          "parent_truncated": 4,
+          "candidate_truncated": 0
+        }
+      },
+      "physical_cells": 2000,
+      "generation_cost_this_execution": {
+        "requests": 2000,
+        "input_tokens": 327064,
+        "output_tokens": 2185851,
+        "seconds": 875.3707404155284
+      },
+      "seconds": 898.5625896789134
+    }
+  ],
+  "cross_chain_overlap": [
+    {
+      "first": "v3-math35-n1500-s01",
+      "second": "v3-math35-n1500-s02",
+      "shared_tasks": {
+        "required": 73,
+        "control": 18
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s01",
+      "second": "v3-math35-n1500-t8192-s03",
+      "shared_tasks": {
+        "required": 79,
+        "control": 27
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s01",
+      "second": "v3-math35-n1500-t8192-s04",
+      "shared_tasks": {
+        "required": 67,
+        "control": 32
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s01",
+      "second": "v3-math35-n1500-t8192-s05",
+      "shared_tasks": {
+        "required": 76,
+        "control": 14
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s01",
+      "second": "v3-math35-n1500-t8192-s06",
+      "shared_tasks": {
+        "required": 62,
+        "control": 18
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s02",
+      "second": "v3-math35-n1500-t8192-s03",
+      "shared_tasks": {
+        "required": 68,
+        "control": 17
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s02",
+      "second": "v3-math35-n1500-t8192-s04",
+      "shared_tasks": {
+        "required": 72,
+        "control": 18
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s02",
+      "second": "v3-math35-n1500-t8192-s05",
+      "shared_tasks": {
+        "required": 64,
+        "control": 30
+      }
+    },
+    {
+      "first": "v3-math35-n1500-s02",
+      "second": "v3-math35-n1500-t8192-s06",
+      "shared_tasks": {
+        "required": 68,
+        "control": 11
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s03",
+      "second": "v3-math35-n1500-t8192-s04",
+      "shared_tasks": {
+        "required": 75,
+        "control": 20
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s03",
+      "second": "v3-math35-n1500-t8192-s05",
+      "shared_tasks": {
+        "required": 65,
+        "control": 21
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s03",
+      "second": "v3-math35-n1500-t8192-s06",
+      "shared_tasks": {
+        "required": 71,
+        "control": 19
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s04",
+      "second": "v3-math35-n1500-t8192-s05",
+      "shared_tasks": {
+        "required": 65,
+        "control": 22
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s04",
+      "second": "v3-math35-n1500-t8192-s06",
+      "shared_tasks": {
+        "required": 60,
+        "control": 17
+      }
+    },
+    {
+      "first": "v3-math35-n1500-t8192-s05",
+      "second": "v3-math35-n1500-t8192-s06",
+      "shared_tasks": {
+        "required": 66,
+        "control": 17
+      }
+    }
+  ],
+  "macro_success_delta_points": {
+    "required": 4.866666666666666,
+    "control": 0.4000000000000001
+  },
+  "physical_cells": 11000,
+  "generation_cost_this_execution": {
+    "requests": 11000,
+    "input_tokens": 1903712,
+    "output_tokens": 11753058,
+    "seconds": 4506.608465313911
+  }
+}

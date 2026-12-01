@@ -1,0 +1,42 @@
+{
+  "schema": "branchcert-fresh-heldout-protocol-v1",
+  "execution_id": "branchcert-fresh-heldout-20260925",
+  "chains": [
+    "v3-math35-n1500-s01",
+    "v3-math35-n1500-s02",
+    "v3-math35-n1500-t8192-s03",
+    "v3-math35-n1500-t8192-s04",
+    "v3-math35-n1500-t8192-s05",
+    "v3-math35-n1500-t8192-s06"
+  ],
+  "fresh_tasks_per_target": 500,
+  "targets": [
+    "MATH levels 3 to 5",
+    "MMLU"
+  ],
+  "arms": [
+    "initial prompt no-op",
+    "final accepted prompt after round 8"
+  ],
+  "eligibility": "Exclude every task ID in each chain required, control, dev, heldout_required and heldout_control partitions.",
+  "ordering": "Ascending SHA256 of UTF-8 branchcert-fresh-holdout-20260925:{chain}:{task_id}.",
+  "selection_scope": "Fixed six-chain primary sample; include all chains.",
+  "generation": "Temperature zero, thinking disabled, original per-chain task_max_tokens 4096 or 8192, max_model_len 10240.",
+  "scoring": "Reuse run_sigma_chain.score_response and its math_verify implementation.",
+  "metrics": [
+    "paired success counts",
+    "paired wins and losses",
+    "truncation counts",
+    "input tokens",
+    "output tokens",
+    "physical generation count",
+    "generation wall seconds"
+  ],
+  "inference": "Per-chain paired changes and equally weighted descriptive macro changes. Cross-chain task overlap is reported.",
+  "stopping_rule": "Complete 500 fresh tasks per target for both prompts in every fixed chain. Cache unchanged program-task outcomes. Preserve failures and partial results.",
+  "runtime_limit_seconds": 64800,
+  "disk_start_limit_gib": 245,
+  "disk_pause_limit_gib": 255,
+  "model": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "study_role": "Independent confirmation group reported separately from historical held-out outcomes."
+}

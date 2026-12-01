@@ -1,0 +1,1262 @@
+{
+ "schema": "branchcert-sigma-chain-summary-v1",
+ "total": {
+  "chains": 2,
+  "rounds": 16,
+  "accepted_rounds": 2,
+  "wrong_acceptances": 0,
+  "wrong_acceptances_across_orders": 0,
+  "sigma_cells_order0": 117365,
+  "first_version_cells_order0": 150527,
+  "wrong_acceptances_first_version": 0,
+  "exact_cells": 205065,
+  "complete_cells": 432000,
+  "decision_agreement_order0": 16
+ },
+ "chains": [
+  {
+   "chain": "v3-math35-n1500-s01",
+   "chain_seed": 1,
+   "rounds": [
+    {
+     "round": 1,
+     "alpha": 0.03039635509270134,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 6935,
+     "sigma_cells_orders": [
+      6935,
+      7791,
+      7359,
+      6410,
+      6626,
+      4267,
+      7018,
+      6826
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9232,
+     "first_version_cells_orders": [
+      9232,
+      10324,
+      10189,
+      8929,
+      8867,
+      7792,
+      9260,
+      9151
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13840,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7573333333333333,
+      "control": 0.8566666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c6",
+     "parent_truncation": {
+      "required": 0.082,
+      "control": 0.009333333333333334
+     },
+     "heldout_parent": {
+      "required": 0.7833333333333333,
+      "control": 0.85
+     },
+     "heldout_next_parent": {
+      "required": 0.7833333333333333,
+      "control": 0.85
+     }
+    },
+    {
+     "round": 2,
+     "alpha": 0.007599088773175335,
+     "qualifying": [
+      "c6",
+      "c7"
+     ],
+     "sigma_terminal": "accept",
+     "accepted": "c6",
+     "exact_terminal": "accept",
+     "exact_accepted": "c6",
+     "sigma_cells_order0": 10515,
+     "sigma_cells_orders": [
+      10515,
+      11049,
+      10477,
+      9081,
+      9732,
+      9072,
+      8867,
+      10157
+     ],
+     "sigma_terminals_orders": [
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept"
+     ],
+     "first_version_cells_order0": 11017,
+     "first_version_cells_orders": [
+      11017,
+      11545,
+      11969,
+      10639,
+      11116,
+      9608,
+      10599,
+      11841
+     ],
+     "first_version_terminals_orders": [
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 14122,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7573333333333333,
+      "control": 0.8566666666666667
+     },
+     "accepted_accuracy": {
+      "required": 0.7793333333333333,
+      "control": 0.8653333333333333
+     },
+     "best_required_candidate": "c7",
+     "parent_truncation": {
+      "required": 0.082,
+      "control": 0.009333333333333334
+     },
+     "heldout_parent": {
+      "required": 0.7833333333333333,
+      "control": 0.85
+     },
+     "heldout_next_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     }
+    },
+    {
+     "round": 3,
+     "alpha": 0.0033773727880779263,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 7054,
+     "sigma_cells_orders": [
+      7054,
+      7400,
+      8240,
+      6800,
+      7887,
+      7056,
+      7975,
+      7600
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9319,
+     "first_version_cells_orders": [
+      9319,
+      9790,
+      10211,
+      9089,
+      9912,
+      9451,
+      9916,
+      9559
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13113,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7793333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c5",
+     "parent_truncation": {
+      "required": 0.08,
+      "control": 0.012666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     },
+     "heldout_next_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     }
+    },
+    {
+     "round": 4,
+     "alpha": 0.0018997721932938337,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 9091,
+     "sigma_cells_orders": [
+      9091,
+      9243,
+      9282,
+      8355,
+      9793,
+      9417,
+      9200,
+      9107
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 11160,
+     "first_version_cells_orders": [
+      11160,
+      11140,
+      11534,
+      10727,
+      11811,
+      11320,
+      11224,
+      11041
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13546,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7793333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c6",
+     "parent_truncation": {
+      "required": 0.08,
+      "control": 0.012666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     },
+     "heldout_next_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     }
+    },
+    {
+     "round": 5,
+     "alpha": 0.0012158542037080534,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 5614,
+     "sigma_cells_orders": [
+      5614,
+      7402,
+      6957,
+      5435,
+      7619,
+      6670,
+      7012,
+      6806
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 8179,
+     "first_version_cells_orders": [
+      8179,
+      9460,
+      8938,
+      7669,
+      9751,
+      8919,
+      9133,
+      8932
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 12876,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7793333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c2",
+     "parent_truncation": {
+      "required": 0.08,
+      "control": 0.012666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     },
+     "heldout_next_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     }
+    },
+    {
+     "round": 6,
+     "alpha": 0.0008443431970194816,
+     "qualifying": [
+      "c3"
+     ],
+     "sigma_terminal": "accept",
+     "accepted": "c3",
+     "exact_terminal": "accept",
+     "exact_accepted": "c3",
+     "sigma_cells_order0": 7413,
+     "sigma_cells_orders": [
+      7413,
+      8145,
+      7674,
+      7405,
+      7853,
+      7412,
+      8109,
+      7557
+     ],
+     "sigma_terminals_orders": [
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept"
+     ],
+     "first_version_cells_order0": 7845,
+     "first_version_cells_orders": [
+      7845,
+      8337,
+      7961,
+      7898,
+      8090,
+      8013,
+      8243,
+      7942
+     ],
+     "first_version_terminals_orders": [
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept",
+      "accept"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 9747,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7793333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": {
+      "required": 0.8033333333333333,
+      "control": 0.8653333333333333
+     },
+     "best_required_candidate": "c3",
+     "parent_truncation": {
+      "required": 0.08,
+      "control": 0.012666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.8033333333333333,
+      "control": 0.84
+     },
+     "heldout_next_parent": {
+      "required": 0.7966666666666666,
+      "control": 0.8566666666666667
+     }
+    },
+    {
+     "round": 7,
+     "alpha": 0.0006203337774020681,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 4712,
+     "sigma_cells_orders": [
+      4712,
+      6284,
+      5814,
+      4974,
+      6173,
+      5349,
+      5834,
+      6154
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 7141,
+     "first_version_cells_orders": [
+      7141,
+      8516,
+      8355,
+      7360,
+      8243,
+      7573,
+      7827,
+      8186
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 11888,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.8033333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c6",
+     "parent_truncation": {
+      "required": 0.07533333333333334,
+      "control": 0.012
+     },
+     "heldout_parent": {
+      "required": 0.7966666666666666,
+      "control": 0.8566666666666667
+     },
+     "heldout_next_parent": {
+      "required": 0.7966666666666666,
+      "control": 0.8566666666666667
+     }
+    },
+    {
+     "round": 8,
+     "alpha": 0.00047494304832345843,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 2776,
+     "sigma_cells_orders": [
+      2776,
+      5004,
+      5547,
+      4280,
+      5151,
+      3550,
+      3770,
+      5322
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 5984,
+     "first_version_cells_orders": [
+      5984,
+      7384,
+      7692,
+      6748,
+      7297,
+      6466,
+      6913,
+      7359
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 11267,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.8033333333333333,
+      "control": 0.8653333333333333
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c4",
+     "parent_truncation": {
+      "required": 0.07533333333333334,
+      "control": 0.012
+     },
+     "heldout_parent": {
+      "required": 0.7966666666666666,
+      "control": 0.8566666666666667
+     },
+     "heldout_next_parent": {
+      "required": 0.7966666666666666,
+      "control": 0.8566666666666667
+     }
+    }
+   ],
+   "accepted_rounds": [
+    2,
+    6
+   ],
+   "wrong_acceptances": 0,
+   "wrong_acceptances_across_orders": 0,
+   "orders_per_round": 8,
+   "alpha_spent": 0.046428063073701495,
+   "sigma_cells_order0": 54110,
+   "sigma_first_version_cells_order0": 69877,
+   "exact_cells": 100399,
+   "complete_cells": 216000,
+   "initial_heldout": {
+    "required": 0.7833333333333333,
+    "control": 0.85
+   },
+   "final_heldout": {
+    "required": 0.7966666666666666,
+    "control": 0.8566666666666667
+   }
+  },
+  {
+   "chain": "v3-math35-n1500-s02",
+   "chain_seed": 2,
+   "rounds": [
+    {
+     "round": 1,
+     "alpha": 0.03039635509270134,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 6770,
+     "sigma_cells_orders": [
+      6770,
+      7592,
+      6089,
+      7431,
+      7500,
+      5091,
+      6414,
+      6285
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9100,
+     "first_version_cells_orders": [
+      9100,
+      9441,
+      8409,
+      9705,
+      9514,
+      7606,
+      8828,
+      8790
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13054,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c0",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 2,
+     "alpha": 0.007599088773175335,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 7259,
+     "sigma_cells_orders": [
+      7259,
+      8058,
+      8160,
+      8996,
+      8804,
+      5624,
+      7818,
+      8099
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9531,
+     "first_version_cells_orders": [
+      9531,
+      10063,
+      10173,
+      10829,
+      10722,
+      8052,
+      10088,
+      10043
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13218,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c5",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 3,
+     "alpha": 0.0033773727880779263,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 8176,
+     "sigma_cells_orders": [
+      8176,
+      8250,
+      7877,
+      8574,
+      8894,
+      5704,
+      7458,
+      7367
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 10311,
+     "first_version_cells_orders": [
+      10311,
+      10294,
+      9903,
+      10488,
+      10990,
+      8384,
+      9513,
+      9369
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 12975,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c3",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 4,
+     "alpha": 0.0018997721932938337,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 7098,
+     "sigma_cells_orders": [
+      7098,
+      8307,
+      7894,
+      8859,
+      8541,
+      6870,
+      7622,
+      7721
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9295,
+     "first_version_cells_orders": [
+      9295,
+      10293,
+      10023,
+      10742,
+      10412,
+      9067,
+      9593,
+      9754
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 12982,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c5",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 5,
+     "alpha": 0.0012158542037080534,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 7585,
+     "sigma_cells_orders": [
+      7585,
+      8209,
+      8285,
+      8778,
+      8125,
+      6750,
+      7076,
+      7623
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9732,
+     "first_version_cells_orders": [
+      9732,
+      10213,
+      10172,
+      10572,
+      10239,
+      8877,
+      9125,
+      9575
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 12933,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c1",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 6,
+     "alpha": 0.0008443431970194816,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 8644,
+     "sigma_cells_orders": [
+      8644,
+      9677,
+      8818,
+      9433,
+      9416,
+      7079,
+      8853,
+      7975
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 10705,
+     "first_version_cells_orders": [
+      10705,
+      11657,
+      10766,
+      11224,
+      11369,
+      9499,
+      10735,
+      10014
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13252,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c6",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 7,
+     "alpha": 0.0006203337774020681,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 7217,
+     "sigma_cells_orders": [
+      7217,
+      8134,
+      7240,
+      8020,
+      8650,
+      6102,
+      7020,
+      6926
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 9568,
+     "first_version_cells_orders": [
+      9568,
+      9913,
+      9209,
+      9971,
+      10590,
+      8360,
+      9157,
+      9268
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 12760,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c3",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    },
+    {
+     "round": 8,
+     "alpha": 0.00047494304832345843,
+     "qualifying": [],
+     "sigma_terminal": "none_better",
+     "accepted": null,
+     "exact_terminal": "none_better",
+     "exact_accepted": null,
+     "sigma_cells_order0": 10506,
+     "sigma_cells_orders": [
+      10506,
+      10379,
+      10211,
+      10681,
+      10997,
+      9142,
+      10039,
+      9989
+     ],
+     "sigma_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "first_version_cells_order0": 12408,
+     "first_version_cells_orders": [
+      12408,
+      12131,
+      11934,
+      12524,
+      12633,
+      11260,
+      11986,
+      11851
+     ],
+     "first_version_terminals_orders": [
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better",
+      "none_better"
+     ],
+     "wrong_acceptances_first_version": 0,
+     "exact_cells": 13492,
+     "complete_cells": 27000,
+     "wrong_acceptance": false,
+     "wrong_acceptances_across_orders": 0,
+     "parent_accuracy": {
+      "required": 0.7813333333333333,
+      "control": 0.8466666666666667
+     },
+     "accepted_accuracy": null,
+     "best_required_candidate": "c0",
+     "parent_truncation": {
+      "required": 0.07466666666666667,
+      "control": 0.014666666666666666
+     },
+     "heldout_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     },
+     "heldout_next_parent": {
+      "required": 0.7866666666666666,
+      "control": 0.8433333333333334
+     }
+    }
+   ],
+   "accepted_rounds": [],
+   "wrong_acceptances": 0,
+   "wrong_acceptances_across_orders": 0,
+   "orders_per_round": 8,
+   "alpha_spent": 0.046428063073701495,
+   "sigma_cells_order0": 63255,
+   "sigma_first_version_cells_order0": 80650,
+   "exact_cells": 104666,
+   "complete_cells": 216000,
+   "initial_heldout": {
+    "required": 0.7866666666666666,
+    "control": 0.8433333333333334
+   },
+   "final_heldout": {
+    "required": 0.7866666666666666,
+    "control": 0.8433333333333334
+   }
+  }
+ ]
+}

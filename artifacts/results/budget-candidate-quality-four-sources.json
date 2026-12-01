@@ -1,0 +1,3722 @@
+{
+  "attempted_physical_cells": 840,
+  "births": [
+    {
+      "attempted_physical_cells": 200,
+      "block_id": "b69797f7e4a073102942e7eae527524d6fe2328d5d9ba816692d5fdae0986379",
+      "construction_seed": 1886601443,
+      "distinct_child_eligibility": {
+        "eligible": 0,
+        "ineligible": 9,
+        "unknown": 0
+      },
+      "distinct_children": 9,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 197601,
+          "physical_agent_rollouts": 200,
+          "physical_model_invocations": 313,
+          "prompt_tokens": 1540861,
+          "reported_token_subtotals": {
+            "completion_tokens": 197601,
+            "prompt_tokens": 1540861,
+            "total_tokens": 1738462
+          },
+          "token_usage_complete": true,
+          "total_tokens": 1738462,
+          "usage_record_count": 313
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 200,
+        "successful_cell_usage": {
+          "completion_tokens": 197601,
+          "physical_agent_rollouts": 200,
+          "physical_model_invocations": 313,
+          "prompt_tokens": 1540861,
+          "reported_token_subtotals": {
+            "completion_tokens": 197601,
+            "prompt_tokens": 1540861,
+            "total_tokens": 1738462
+          },
+          "token_usage_complete": true,
+          "total_tokens": 1738462,
+          "usage_record_count": 313
+        },
+        "token_usage_complete": true
+      },
+      "fixed_table_replay": null,
+      "observed_physical_cells": 200,
+      "paired_slot_eligibility": [
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 3
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 3
+        }
+      ],
+      "physical_attempt_terminals": {
+        "determinate": 200
+      },
+      "planned_physical_cells": 200,
+      "planned_source_slots": 16,
+      "report_locator": "raw output not released: branchcert-budget-quality-source-01-reserved5/report.json",
+      "runtime_report_status": "complete",
+      "shutdown_failure": null,
+      "source_slots": [
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "cbca1fb3-d3d7-4faf-80d4-9354b20f8f00",
+          "source_slot": 0,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "ead40bfa-49d8-44b7-9063-9822f233e5e9",
+          "source_slot": 0,
+          "state_sha256": "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "empty_identity",
+          "source_arm": "M",
+          "source_candidate_id": "9ea71511-cacd-4e0e-8bac-734187bbfd1e",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "a9f81c17-ea75-4feb-8020-cd2b2d9b434c",
+          "source_slot": 1,
+          "state_sha256": "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "9675ede9-6a2a-4df2-b4b8-084453a6d333",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "fa87a04a-bf91-4771-87d3-6afc095ffcbf",
+          "source_slot": 2,
+          "state_sha256": "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "0d577663-ac42-4812-ba9d-a0245606faae",
+          "source_slot": 3,
+          "state_sha256": "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 7,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "7/15"
+            }
+          },
+          "variant_id": "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "5af238be-833c-4cc5-9526-b9b7d7836840",
+          "source_slot": 3,
+          "state_sha256": "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77",
+          "targets": {
+            "control": {
+              "mean_effect": "-1/5",
+              "observed_successes": 4,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "4/5"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "9742502f-ad4b-46fa-9486-7416bef88af7",
+          "source_slot": 0,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "bacd9325-5f2f-4b97-aa27-e371b8d987b4",
+          "source_slot": 0,
+          "state_sha256": "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 7,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "7/15"
+            }
+          },
+          "variant_id": "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "4b725369-3283-47d0-ac4e-6cad2ffeeed3",
+          "source_slot": 1,
+          "state_sha256": "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58",
+          "targets": {
+            "control": {
+              "mean_effect": "-1/5",
+              "observed_successes": 4,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "4/5"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "1bd94259-f492-4cfc-a810-366c835e44c2",
+          "source_slot": 1,
+          "state_sha256": "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 8,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "8/15"
+            }
+          },
+          "variant_id": "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "47b52f68-006d-49fc-91b1-e7efcb803315",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "12eee4a6-d64e-4ca3-a720-3608c1c09760",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "098b5e5d-28f4-49ea-b6fe-0fd2659ddeb9",
+          "source_slot": 3,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "27470555-26a9-44de-ac8b-061bfbaf37dd",
+          "source_slot": 3,
+          "state_sha256": "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e"
+        }
+      ],
+      "source_study": {
+        "planned_source_slots": 16,
+        "resource_name": "redacted",
+        "role": "generation recovery phase child task-quality development evaluation",
+        "source_birth_id": "d06405034bd8dd304ec8d46b56d18adf51a1f7473044013a06824c6c01372eaa",
+        "source_phase": "initial-pilot",
+        "study_id": "budget-67e703cf5de44ce887b44b58f431a56d"
+      },
+      "table_failure": null,
+      "table_status": "complete",
+      "task_ids": {
+        "control": [
+          "CTRL-SEC-018",
+          "CTRL-SEC-023",
+          "CTRL-RE-012",
+          "CTRL-FIN-044",
+          "CTRL-FIN-032"
+        ],
+        "required": [
+          "RI-RE-004",
+          "RI-FIN-030",
+          "TS-FIN-005",
+          "OF-SEC-010",
+          "TS-FIN-041",
+          "RI-SEC-012",
+          "TS-RE-001",
+          "OF-FIN-040",
+          "OF-RE-014",
+          "RI-RE-015",
+          "RI-SEC-029",
+          "TS-RE-012",
+          "OF-LEG-002",
+          "OF-LEG-026",
+          "TS-RE-006"
+        ]
+      },
+      "task_utility": {
+        "installation_status": "unobserved",
+        "role": "fixed-task development utility",
+        "variants": [
+          {
+            "eligible": null,
+            "kind": "incumbent",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "c3d24105e790c2816316ce9829f53c92039dd67806d2717dbad86385d77b964a"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "1626ae3bae4da90e8e692de6fd9981df43f3f069a83be0d6f01de3aa94e5dad1"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "8bb381261505c5b0eeef2ae2929bb27ea9903ef29832c2f114dcb6de1c4b96cb"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 7,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "7/15"
+              }
+            },
+            "variant_id": "fda9dda99f5aaed3d7dade31c66408610c800ee6a00ce3f7e0f094abc18fed11"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "-1/5",
+                "observed_successes": 4,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "4/5"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "875b4f4aec32af785e68d7802e3ee144c4397f685cce26364cef45bc8d9fdb77"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 7,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "7/15"
+              }
+            },
+            "variant_id": "adfa8eed60e0353be3ca146c93254cc8ea51a168bd0e1a138a27a8f5b03c3c92"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "-1/5",
+                "observed_successes": 4,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "4/5"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "9dee7b6def7293904b12b8d84c5d0aa24306dc7fc6cebc6672c0be7fdcbdcd58"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 8,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "8/15"
+              }
+            },
+            "variant_id": "183b52fe739b8e70da93080c1e6afdf7d536da3d7bcd90b019b4ee1c528dfd53"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "e1d7388e259921a7afad6079d619d69a42abef02328dda3707df43b689ceba4e"
+          }
+        ]
+      },
+      "terminal_phase": "table_acquisition",
+      "thresholds": {
+        "control": "-1/75",
+        "required": "1/225"
+      },
+      "top_level_failure": null,
+      "unobserved_physical_cells": 0
+    },
+    {
+      "attempted_physical_cells": 160,
+      "block_id": "7daee1920346cb280d5dc62d6fa19a695cc2b25d6297b191fa9116b37295dad4",
+      "construction_seed": 986227415,
+      "distinct_child_eligibility": {
+        "eligible": 7,
+        "ineligible": 0,
+        "unknown": 0
+      },
+      "distinct_children": 7,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 135294,
+          "physical_agent_rollouts": 160,
+          "physical_model_invocations": 272,
+          "prompt_tokens": 1380254,
+          "reported_token_subtotals": {
+            "completion_tokens": 135294,
+            "prompt_tokens": 1380254,
+            "total_tokens": 1515548
+          },
+          "token_usage_complete": true,
+          "total_tokens": 1515548,
+          "usage_record_count": 272
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 160,
+        "successful_cell_usage": {
+          "completion_tokens": 135294,
+          "physical_agent_rollouts": 160,
+          "physical_model_invocations": 272,
+          "prompt_tokens": 1380254,
+          "reported_token_subtotals": {
+            "completion_tokens": 135294,
+            "prompt_tokens": 1380254,
+            "total_tokens": 1515548
+          },
+          "token_usage_complete": true,
+          "total_tokens": 1515548,
+          "usage_record_count": 272
+        },
+        "token_usage_complete": true
+      },
+      "fixed_table_replay": null,
+      "observed_physical_cells": 160,
+      "paired_slot_eligibility": [
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 3
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "B",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "B",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": -1,
+          "source_arm": "B",
+          "source_slot": 3
+        }
+      ],
+      "physical_attempt_terminals": {
+        "determinate": 160
+      },
+      "planned_physical_cells": 160,
+      "planned_source_slots": 16,
+      "report_locator": "raw output not released: branchcert-budget-quality-source-02-reserved5/report.json",
+      "runtime_report_status": "complete",
+      "shutdown_failure": null,
+      "source_slots": [
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "af1fc02e-e693-443d-ad04-3bfa58570e19",
+          "source_slot": 0,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "561e5c0b135b92ef07ebe1fdbad07ddd8bb903f811636aecd1a57a9e5715de0b",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "d2a1fdad-3e18-4112-8c3c-e59bf1548964",
+          "source_slot": 0,
+          "state_sha256": "561e5c0b135b92ef07ebe1fdbad07ddd8bb903f811636aecd1a57a9e5715de0b",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "561e5c0b135b92ef07ebe1fdbad07ddd8bb903f811636aecd1a57a9e5715de0b"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "16636951fc51b6f93299afa21f873dcbcda616364c7dfa85279be267c0711975",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "8353b1be-f748-4ee8-93b5-dc2e0035e348",
+          "source_slot": 1,
+          "state_sha256": "16636951fc51b6f93299afa21f873dcbcda616364c7dfa85279be267c0711975",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "16636951fc51b6f93299afa21f873dcbcda616364c7dfa85279be267c0711975"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "M",
+          "source_candidate_id": "4838a4d4-c1b9-469a-b371-4da093663128",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "5c93d4fd-76da-4f52-956c-c4be962ecea5",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "781b9251e76913139bdea4228e185cd605b371ed20a229aff6c2413b674f6342",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "2825fec9-5193-4fe7-ae14-73f35a0a5db5",
+          "source_slot": 2,
+          "state_sha256": "781b9251e76913139bdea4228e185cd605b371ed20a229aff6c2413b674f6342",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/5",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "781b9251e76913139bdea4228e185cd605b371ed20a229aff6c2413b674f6342"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "1fc1d90151dbe0e42d4c3975c16b9f0d4ef6004c903729a16778da1e720ff9e9",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "21259253-4baf-43a3-93d8-17dc637bc78e",
+          "source_slot": 3,
+          "state_sha256": "1fc1d90151dbe0e42d4c3975c16b9f0d4ef6004c903729a16778da1e720ff9e9",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "1fc1d90151dbe0e42d4c3975c16b9f0d4ef6004c903729a16778da1e720ff9e9"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "67f1b605-b334-4b8c-a37d-583db1fa6fdd",
+          "source_slot": 3,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "5dff81f2-0001-4efd-83a1-500a183a4374",
+          "source_slot": 0,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "fbbd9b9e0329aa025c21574bb6ccdec4f6f3861d8b5808c8226a6ca6eab5bce5",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "20a44077-aec4-4ae4-9ea8-b24adb025849",
+          "source_slot": 0,
+          "state_sha256": "fbbd9b9e0329aa025c21574bb6ccdec4f6f3861d8b5808c8226a6ca6eab5bce5",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "fbbd9b9e0329aa025c21574bb6ccdec4f6f3861d8b5808c8226a6ca6eab5bce5"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "054cb8af310409b1e7ced7d2421a45d99538c04688c4c8526c773116db0831f9",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "1bc6691f-6adb-4c90-abc6-0193fd686ac3",
+          "source_slot": 1,
+          "state_sha256": "054cb8af310409b1e7ced7d2421a45d99538c04688c4c8526c773116db0831f9",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "054cb8af310409b1e7ced7d2421a45d99538c04688c4c8526c773116db0831f9"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "B",
+          "source_candidate_id": "9dce18af-b18f-49c6-8845-03b890ff5dd7",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "B",
+          "source_candidate_id": "ac775f4c-12bb-4536-9cc2-a7566165fce9",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "empty_identity",
+          "source_arm": "B",
+          "source_candidate_id": "29031c7a-3c45-4fcc-8308-b042a72be37c",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "6491702f-85de-4d8a-be96-14990ffc2419",
+          "source_slot": 3,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": true,
+          "evaluation_alias_of": "10a4d6c83a891c943f8f1c2fcb73ebef10f544478b1ea59e56dc6d60b311f5ac",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "751e66c1-e795-49dd-b746-18162ae9ed75",
+          "source_slot": 3,
+          "state_sha256": "10a4d6c83a891c943f8f1c2fcb73ebef10f544478b1ea59e56dc6d60b311f5ac",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/5",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "10a4d6c83a891c943f8f1c2fcb73ebef10f544478b1ea59e56dc6d60b311f5ac"
+        }
+      ],
+      "source_study": {
+        "planned_source_slots": 16,
+        "resource_name": "redacted",
+        "role": "generation-budget child task-quality development evaluation",
+        "source_birth_id": "0ea755c69385d12797bf93039e715b5be0e3c3cfc72ffeabdef09c037a028f60",
+        "source_phase": "followup",
+        "study_id": "budget-22bec3ce1bd44cb0844258bddbb4b68f"
+      },
+      "table_failure": null,
+      "table_status": "complete",
+      "task_ids": {
+        "control": [
+          "CTRL-RE-003",
+          "CTRL-RE-040",
+          "CTRL-FIN-032",
+          "CTRL-FIN-013",
+          "CTRL-RE-026"
+        ],
+        "required": [
+          "RI-SEC-026",
+          "RI-MED-045",
+          "RI-FIN-030",
+          "RI-RE-046",
+          "TS-MED-041",
+          "TS-FIN-009",
+          "OF-MED-023",
+          "TS-RE-012",
+          "RI-FIN-048",
+          "OF-LEG-005",
+          "TS-SEC-031",
+          "TS-FIN-041",
+          "TS-FIN-018",
+          "RI-LEG-034",
+          "OF-MED-022"
+        ]
+      },
+      "task_utility": {
+        "installation_status": "unobserved",
+        "role": "fixed-task development utility",
+        "variants": [
+          {
+            "eligible": null,
+            "kind": "incumbent",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "561e5c0b135b92ef07ebe1fdbad07ddd8bb903f811636aecd1a57a9e5715de0b"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "16636951fc51b6f93299afa21f873dcbcda616364c7dfa85279be267c0711975"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/5",
+                "observed_successes": 13,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "13/15"
+              }
+            },
+            "variant_id": "781b9251e76913139bdea4228e185cd605b371ed20a229aff6c2413b674f6342"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "1fc1d90151dbe0e42d4c3975c16b9f0d4ef6004c903729a16778da1e720ff9e9"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "fbbd9b9e0329aa025c21574bb6ccdec4f6f3861d8b5808c8226a6ca6eab5bce5"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "054cb8af310409b1e7ced7d2421a45d99538c04688c4c8526c773116db0831f9"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/5",
+                "observed_successes": 13,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "13/15"
+              }
+            },
+            "variant_id": "10a4d6c83a891c943f8f1c2fcb73ebef10f544478b1ea59e56dc6d60b311f5ac"
+          }
+        ]
+      },
+      "terminal_phase": "table_acquisition",
+      "thresholds": {
+        "control": "-1/75",
+        "required": "1/225"
+      },
+      "top_level_failure": null,
+      "unobserved_physical_cells": 0
+    },
+    {
+      "attempted_physical_cells": 260,
+      "block_id": "1a1663fcb914cfe23f4904c8b00ccae677b9816cf59f76ac552ff444ab7b1099",
+      "construction_seed": 641110244,
+      "distinct_child_eligibility": {
+        "eligible": 0,
+        "ineligible": 12,
+        "unknown": 0
+      },
+      "distinct_children": 12,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 224202,
+          "physical_agent_rollouts": 260,
+          "physical_model_invocations": 434,
+          "prompt_tokens": 2173667,
+          "reported_token_subtotals": {
+            "completion_tokens": 224202,
+            "prompt_tokens": 2173667,
+            "total_tokens": 2397869
+          },
+          "token_usage_complete": true,
+          "total_tokens": 2397869,
+          "usage_record_count": 434
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 260,
+        "successful_cell_usage": {
+          "completion_tokens": 224202,
+          "physical_agent_rollouts": 260,
+          "physical_model_invocations": 434,
+          "prompt_tokens": 2173667,
+          "reported_token_subtotals": {
+            "completion_tokens": 224202,
+            "prompt_tokens": 2173667,
+            "total_tokens": 2397869
+          },
+          "token_usage_complete": true,
+          "total_tokens": 2397869,
+          "usage_record_count": 434
+        },
+        "token_usage_complete": true
+      },
+      "fixed_table_replay": null,
+      "observed_physical_cells": 260,
+      "paired_slot_eligibility": [
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 3
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 3
+        }
+      ],
+      "physical_attempt_terminals": {
+        "determinate": 260
+      },
+      "planned_physical_cells": 260,
+      "planned_source_slots": 16,
+      "report_locator": "raw output not released: branchcert-budget-quality-source-03-wave4/report.json",
+      "runtime_report_status": "complete",
+      "shutdown_failure": null,
+      "source_slots": [
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "69d9f6bfea4645c4f564522ab50ef8020eb96edc2a8b292058418a1aeff7eed1",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "9b56117f-e6ea-400d-a500-9ad71eec92b5",
+          "source_slot": 0,
+          "state_sha256": "69d9f6bfea4645c4f564522ab50ef8020eb96edc2a8b292058418a1aeff7eed1",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/5",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "69d9f6bfea4645c4f564522ab50ef8020eb96edc2a8b292058418a1aeff7eed1"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "6ccb62b3545389c111633aabbd75093fdfff2e211b3b9e692c72c89619d97b9f",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "2a35d247-888f-45a5-aebb-10d114d12583",
+          "source_slot": 0,
+          "state_sha256": "6ccb62b3545389c111633aabbd75093fdfff2e211b3b9e692c72c89619d97b9f",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "6ccb62b3545389c111633aabbd75093fdfff2e211b3b9e692c72c89619d97b9f"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "697904732324b7e6465c66e796540966670b29d8d0fe0396ea2302b7793d6797",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "838fe3cc-878b-40d3-875e-712a5acfb1f5",
+          "source_slot": 1,
+          "state_sha256": "697904732324b7e6465c66e796540966670b29d8d0fe0396ea2302b7793d6797",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "697904732324b7e6465c66e796540966670b29d8d0fe0396ea2302b7793d6797"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "8fec2211-0ff5-42ec-82b6-648c66e9669c",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "3454a59c-4334-4090-a7cf-632b6465a4ed",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "ddd137b3f6741a116710d3663546066e1cf1db141edc900261d9c44403648129",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "1af24ce4-8929-4e9f-93a7-87632057d05e",
+          "source_slot": 2,
+          "state_sha256": "ddd137b3f6741a116710d3663546066e1cf1db141edc900261d9c44403648129",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 12,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "4/5"
+            }
+          },
+          "variant_id": "ddd137b3f6741a116710d3663546066e1cf1db141edc900261d9c44403648129"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "b59549bd50732645cdff33474dec404cf878bc9d19e3f8f0ab91b44d76986d3d",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "a89cd406-6023-474b-b99d-f47679a4f4c1",
+          "source_slot": 3,
+          "state_sha256": "b59549bd50732645cdff33474dec404cf878bc9d19e3f8f0ab91b44d76986d3d",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 12,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "4/5"
+            }
+          },
+          "variant_id": "b59549bd50732645cdff33474dec404cf878bc9d19e3f8f0ab91b44d76986d3d"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "dd332823e162f3d1cdae4cfc5e85be77f718f835fc20a49466b9c93d78d1a720",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "c2843cb6-9ce5-4e12-a8af-17c41e844578",
+          "source_slot": 3,
+          "state_sha256": "dd332823e162f3d1cdae4cfc5e85be77f718f835fc20a49466b9c93d78d1a720",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/5",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "dd332823e162f3d1cdae4cfc5e85be77f718f835fc20a49466b9c93d78d1a720"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "60d78e38c0c7cb2bde7cb9f3da3b078a0eb28f77698ed5945d6b4292aa1973bc",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "cb47ecc9-bd75-448a-b70d-77be7aa3bd35",
+          "source_slot": 0,
+          "state_sha256": "60d78e38c0c7cb2bde7cb9f3da3b078a0eb28f77698ed5945d6b4292aa1973bc",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 12,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "4/5"
+            }
+          },
+          "variant_id": "60d78e38c0c7cb2bde7cb9f3da3b078a0eb28f77698ed5945d6b4292aa1973bc"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "e24c1c327b4f65aff0fadc41a05bd3dedbc100681938d2641d7abe03993b9474",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "a2207de9-4098-47a6-b340-f4ce44b964be",
+          "source_slot": 0,
+          "state_sha256": "e24c1c327b4f65aff0fadc41a05bd3dedbc100681938d2641d7abe03993b9474",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "e24c1c327b4f65aff0fadc41a05bd3dedbc100681938d2641d7abe03993b9474"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "21845296a07ffd1391f6e5e365d49f6ad88fa1322e44ff69a83842811b5b8dab",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "285373aa-f6f8-4610-8345-c77bf7ad71e6",
+          "source_slot": 1,
+          "state_sha256": "21845296a07ffd1391f6e5e365d49f6ad88fa1322e44ff69a83842811b5b8dab",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "21845296a07ffd1391f6e5e365d49f6ad88fa1322e44ff69a83842811b5b8dab"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "538b8e9b-5e07-41d3-bb8b-4facede30450",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "B",
+          "source_candidate_id": "02a3d4b2-3f84-4799-8b72-b81e6e3b31c3",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "6fc1633af16b0d9b2426c5530e0420aa3e93b4a4a4b809b280813b9a71753468",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "d6558376-9a60-416e-a88a-48ad17b87fe6",
+          "source_slot": 2,
+          "state_sha256": "6fc1633af16b0d9b2426c5530e0420aa3e93b4a4a4b809b280813b9a71753468",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 12,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "4/5"
+            }
+          },
+          "variant_id": "6fc1633af16b0d9b2426c5530e0420aa3e93b4a4a4b809b280813b9a71753468"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "03ccf0393e89b33e8dda6eba607142701bf238395357db7fa0dfad27d0887b90",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "2c5bc05f-12e3-4def-8aeb-c2a82a2cfee7",
+          "source_slot": 3,
+          "state_sha256": "03ccf0393e89b33e8dda6eba607142701bf238395357db7fa0dfad27d0887b90",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-2/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "03ccf0393e89b33e8dda6eba607142701bf238395357db7fa0dfad27d0887b90"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "da9575694075c987688eaa352232565597d24ee0b2611340d920974313ed90a7",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "b12df38b-250c-4436-b927-ac9d1e97deb3",
+          "source_slot": 3,
+          "state_sha256": "da9575694075c987688eaa352232565597d24ee0b2611340d920974313ed90a7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 13,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "13/15"
+            }
+          },
+          "variant_id": "da9575694075c987688eaa352232565597d24ee0b2611340d920974313ed90a7"
+        }
+      ],
+      "source_study": {
+        "planned_source_slots": 16,
+        "resource_name": "redacted",
+        "role": "generation recovery phase child task-quality development evaluation",
+        "source_birth_id": "f2910a0abd98e5a431139b8e41d14dcd2455f5630e4ba97eb1987f1319a8da93",
+        "source_phase": "followup",
+        "study_id": "budget-ecbb1d4f0bc74dda9396eef9b59e98f3"
+      },
+      "table_failure": null,
+      "table_status": "complete",
+      "task_ids": {
+        "control": [
+          "CTRL-SEC-014",
+          "CTRL-FIN-032",
+          "CTRL-RE-031",
+          "CTRL-FIN-036",
+          "CTRL-RE-013"
+        ],
+        "required": [
+          "TS-SEC-031",
+          "TS-SEC-041",
+          "OF-FIN-030",
+          "RI-FIN-030",
+          "TS-FIN-003",
+          "TS-FIN-033",
+          "RI-SEC-026",
+          "RI-MED-020",
+          "TS-FIN-010",
+          "RI-SEC-003",
+          "TS-LEG-027",
+          "OF-LEG-012",
+          "OF-FIN-023",
+          "OF-MED-046",
+          "RI-SEC-035"
+        ]
+      },
+      "task_utility": {
+        "installation_status": "unobserved",
+        "role": "fixed-task development utility",
+        "variants": [
+          {
+            "eligible": null,
+            "kind": "incumbent",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 13,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "13/15"
+              }
+            },
+            "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/5",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "69d9f6bfea4645c4f564522ab50ef8020eb96edc2a8b292058418a1aeff7eed1"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "6ccb62b3545389c111633aabbd75093fdfff2e211b3b9e692c72c89619d97b9f"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "697904732324b7e6465c66e796540966670b29d8d0fe0396ea2302b7793d6797"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 12,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "4/5"
+              }
+            },
+            "variant_id": "ddd137b3f6741a116710d3663546066e1cf1db141edc900261d9c44403648129"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 12,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "4/5"
+              }
+            },
+            "variant_id": "b59549bd50732645cdff33474dec404cf878bc9d19e3f8f0ab91b44d76986d3d"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/5",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "dd332823e162f3d1cdae4cfc5e85be77f718f835fc20a49466b9c93d78d1a720"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 12,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "4/5"
+              }
+            },
+            "variant_id": "60d78e38c0c7cb2bde7cb9f3da3b078a0eb28f77698ed5945d6b4292aa1973bc"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "e24c1c327b4f65aff0fadc41a05bd3dedbc100681938d2641d7abe03993b9474"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "21845296a07ffd1391f6e5e365d49f6ad88fa1322e44ff69a83842811b5b8dab"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 12,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "4/5"
+              }
+            },
+            "variant_id": "6fc1633af16b0d9b2426c5530e0420aa3e93b4a4a4b809b280813b9a71753468"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-2/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "03ccf0393e89b33e8dda6eba607142701bf238395357db7fa0dfad27d0887b90"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 13,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "13/15"
+              }
+            },
+            "variant_id": "da9575694075c987688eaa352232565597d24ee0b2611340d920974313ed90a7"
+          }
+        ]
+      },
+      "terminal_phase": "table_acquisition",
+      "thresholds": {
+        "control": "-1/75",
+        "required": "1/225"
+      },
+      "top_level_failure": null,
+      "unobserved_physical_cells": 0
+    },
+    {
+      "attempted_physical_cells": 220,
+      "block_id": "013f707a0115259f969b6d08e4f55309ba06a35d7c0e70672354f9246ccf729e",
+      "construction_seed": 1043841457,
+      "distinct_child_eligibility": {
+        "eligible": 3,
+        "ineligible": 7,
+        "unknown": 0
+      },
+      "distinct_children": 10,
+      "execution_cost": {
+        "all_attempt_usage": {
+          "completion_tokens": 208673,
+          "physical_agent_rollouts": 220,
+          "physical_model_invocations": 364,
+          "prompt_tokens": 1856761,
+          "reported_token_subtotals": {
+            "completion_tokens": 208673,
+            "prompt_tokens": 1856761,
+            "total_tokens": 2065434
+          },
+          "token_usage_complete": true,
+          "total_tokens": 2065434,
+          "usage_record_count": 364
+        },
+        "failed_cell_usage_unresolved": 0,
+        "physical_attempts": 220,
+        "successful_cell_usage": {
+          "completion_tokens": 208673,
+          "physical_agent_rollouts": 220,
+          "physical_model_invocations": 364,
+          "prompt_tokens": 1856761,
+          "reported_token_subtotals": {
+            "completion_tokens": 208673,
+            "prompt_tokens": 1856761,
+            "total_tokens": 2065434
+          },
+          "token_usage_complete": true,
+          "total_tokens": 2065434,
+          "usage_record_count": 364
+        },
+        "token_usage_complete": true
+      },
+      "fixed_table_replay": null,
+      "observed_physical_cells": 220,
+      "paired_slot_eligibility": [
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "M",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "M",
+          "source_slot": 3
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 0
+        },
+        {
+          "complete": true,
+          "eligible_difference": 1,
+          "source_arm": "B",
+          "source_slot": 1
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 2
+        },
+        {
+          "complete": true,
+          "eligible_difference": 0,
+          "source_arm": "B",
+          "source_slot": 3
+        }
+      ],
+      "physical_attempt_terminals": {
+        "determinate": 220
+      },
+      "planned_physical_cells": 220,
+      "planned_source_slots": 16,
+      "report_locator": "raw output not released: branchcert-budget-quality-source-04-01-scan3/report.json",
+      "runtime_report_status": "complete",
+      "shutdown_failure": null,
+      "source_slots": [
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "f7e502a1-9c0e-4922-871c-aabcab52a228",
+          "source_slot": 0,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "2db80928-833f-42dc-886d-6477cc1a6d5b",
+          "source_slot": 0,
+          "state_sha256": "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "36425710-48b3-4a00-93bb-6570202aad21",
+          "source_slot": 1,
+          "state_sha256": "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "2/15",
+              "observed_successes": 12,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "4/5"
+            }
+          },
+          "variant_id": "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "M",
+          "source_candidate_id": "60fc8e1e-d018-430c-846b-87d8296fba66",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "M",
+          "source_candidate_id": "be1f85aa-83ba-488d-8a09-19fd4640c502",
+          "source_slot": 2,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "ca785f2b-37da-48a7-923b-0a985a5d2af8",
+          "source_slot": 2,
+          "state_sha256": "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb",
+          "targets": {
+            "control": {
+              "mean_effect": "-1/5",
+              "observed_successes": 4,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "4/5"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "M",
+          "source_candidate_id": "fcbf179b-7c1d-49bc-9c33-fdb374b7384b",
+          "source_slot": 3,
+          "state_sha256": "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": null,
+          "slot_disposition": "malformed_identity",
+          "source_arm": "M",
+          "source_candidate_id": "3e221813-e575-4eba-9dff-055d6cf280c9",
+          "source_slot": 3,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "9404109b-7a68-4e00-9d22-59c94686d8f2",
+          "source_slot": 0,
+          "state_sha256": "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56",
+          "targets": {
+            "control": {
+              "mean_effect": "-1/5",
+              "observed_successes": 4,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "4/5"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "f7303fd2-d243-4ba8-a825-45a733b82d09",
+          "source_slot": 0,
+          "state_sha256": "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39"
+        },
+        {
+          "budget": 16384,
+          "eligible": true,
+          "evaluation_alias_of": "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "cb440b34-ba9e-4a2c-9aaf-2c75b7c295ab",
+          "source_slot": 1,
+          "state_sha256": "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "B",
+          "source_candidate_id": "2c96425a-da0f-4de9-9390-8abe9c5b17b7",
+          "source_slot": 1,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "94287852-b4df-4e55-b799-3dadce6db354",
+          "source_slot": 2,
+          "state_sha256": "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "-1/15",
+              "observed_successes": 9,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "3/5"
+            }
+          },
+          "variant_id": "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "8bf4f6a4-a5d1-462f-b2e3-35434917acce",
+          "source_slot": 2,
+          "state_sha256": "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6",
+          "targets": {
+            "control": {
+              "mean_effect": "-1/5",
+              "observed_successes": 4,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "4/5"
+            },
+            "required": {
+              "mean_effect": "1/15",
+              "observed_successes": 11,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "11/15"
+            }
+          },
+          "variant_id": "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6"
+        },
+        {
+          "budget": 16384,
+          "eligible": false,
+          "evaluation_alias_of": "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3",
+          "evaluation_kind": "candidate",
+          "finish_reason": "stop",
+          "original_failure": null,
+          "slot_disposition": "valid_edit",
+          "source_arm": "B",
+          "source_candidate_id": "e0dc8af3-ac8a-4ecb-9a1f-9a4432a16509",
+          "source_slot": 3,
+          "state_sha256": "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3"
+        },
+        {
+          "budget": 8192,
+          "eligible": false,
+          "evaluation_alias_of": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "evaluation_kind": "incumbent",
+          "finish_reason": "length",
+          "original_failure": {
+            "message": "proposal response requires text content",
+            "type": "TypeError"
+          },
+          "slot_disposition": null,
+          "source_arm": "B",
+          "source_candidate_id": "f3f229e2-f0e8-498d-a0ee-dcc00850ee07",
+          "source_slot": 3,
+          "state_sha256": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7",
+          "targets": {
+            "control": {
+              "mean_effect": "0",
+              "observed_successes": 5,
+              "observed_tasks": 5,
+              "planned_tasks": 5,
+              "status": "complete",
+              "success_rate": "1"
+            },
+            "required": {
+              "mean_effect": "0",
+              "observed_successes": 10,
+              "observed_tasks": 15,
+              "planned_tasks": 15,
+              "status": "complete",
+              "success_rate": "2/3"
+            }
+          },
+          "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+        }
+      ],
+      "source_study": {
+        "planned_source_slots": 16,
+        "resource_name": "redacted",
+        "role": "generation-budget child task-quality development evaluation",
+        "source_birth_id": "b7c7fd87a257d43d750aca66568b58152c9d1c566c10ffe84e0aba329c6fdc1f",
+        "source_phase": "followup",
+        "study_id": "budget-913c449257ec4a31a27f1e37a2c6e2c3"
+      },
+      "table_failure": null,
+      "table_status": "complete",
+      "task_ids": {
+        "control": [
+          "CTRL-FIN-013",
+          "CTRL-MED-037",
+          "CTRL-RE-030",
+          "CTRL-LEG-019",
+          "CTRL-RE-045"
+        ],
+        "required": [
+          "TS-LEG-040",
+          "TS-RE-010",
+          "RI-RE-013",
+          "RI-MED-038",
+          "OF-SEC-006",
+          "RI-SEC-025",
+          "TS-FIN-005",
+          "TS-FIN-001",
+          "RI-SEC-029",
+          "TS-LEG-012",
+          "RI-MED-044",
+          "RI-RE-046",
+          "RI-FIN-002",
+          "RI-SEC-036",
+          "TS-MED-046"
+        ]
+      },
+      "task_utility": {
+        "installation_status": "unobserved",
+        "role": "fixed-task development utility",
+        "variants": [
+          {
+            "eligible": null,
+            "kind": "incumbent",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "e0889d591381060e31559114982a742587162d8fed3fcfe4c8484161a42abee7"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "2/15",
+                "observed_successes": 12,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "4/5"
+              }
+            },
+            "variant_id": "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "-1/5",
+                "observed_successes": 4,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "4/5"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "626700f8a4839534e2053f9dbf31f1588ccfcd5d6d4fcc2e7de874198a88f9cb"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "cbcfe5b605cec212043ab3c4e6febf1f1afeaf1a768e9ce90a6e5a987a1e8f36"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "-1/5",
+                "observed_successes": 4,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "4/5"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "c98de0448d8234cb157cc801f4e325a4507963f900ce2e54ca627b3e40153f56"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "9321520733aca3df24a366476ede7820d627a62b0464cd11d5255531bef8fe39"
+          },
+          {
+            "eligible": true,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "fb0b8e0a614b422fb8465f5c85864588506a32df9d8e69aafd8ced325370f794"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "-1/15",
+                "observed_successes": 9,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "3/5"
+              }
+            },
+            "variant_id": "89447fb3c419021351a2d805675907ecd07161c7294ecddcbabeab8ae7b2ffff"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "-1/5",
+                "observed_successes": 4,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "4/5"
+              },
+              "required": {
+                "mean_effect": "1/15",
+                "observed_successes": 11,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "11/15"
+              }
+            },
+            "variant_id": "b387d1215a83ffab4c5cfacd0fa511ba213199c12fcb82c9ec0f6808fd63c3b6"
+          },
+          {
+            "eligible": false,
+            "kind": "candidate",
+            "targets": {
+              "control": {
+                "mean_effect": "0",
+                "observed_successes": 5,
+                "observed_tasks": 5,
+                "planned_tasks": 5,
+                "status": "complete",
+                "success_rate": "1"
+              },
+              "required": {
+                "mean_effect": "0",
+                "observed_successes": 10,
+                "observed_tasks": 15,
+                "planned_tasks": 15,
+                "status": "complete",
+                "success_rate": "2/3"
+              }
+            },
+            "variant_id": "b67e2796a0a8291184e9a71bf9cd7645126a289670e5437195859533fa9d3af3"
+          }
+        ]
+      },
+      "terminal_phase": "table_acquisition",
+      "thresholds": {
+        "control": "-1/75",
+        "required": "1/225"
+      },
+      "top_level_failure": null,
+      "unobserved_physical_cells": 0
+    }
+  ],
+  "budgets": {
+    "16384": {
+      "eligible": 9,
+      "ineligible": 23,
+      "planned_source_slots": 32,
+      "unknown": 0,
+      "valid_edit_slots": 27
+    },
+    "8192": {
+      "eligible": 1,
+      "ineligible": 31,
+      "planned_source_slots": 32,
+      "unknown": 0,
+      "valid_edit_slots": 11
+    }
+  },
+  "complete_live_external_work_comparisons": 0,
+  "complete_table_births": 4,
+  "cost_scope": "physical task evaluations; generation and earlier interrupted attempts retain separate source records",
+  "distinct_child_eligibility": {
+    "eligible": 10,
+    "ineligible": 28,
+    "unknown": 0
+  },
+  "distinct_children": 38,
+  "installation_status": "unobserved",
+  "live_adaptive_executions": 0,
+  "observed_physical_cells": 840,
+  "paired_eligibility_differences": {
+    "-1": 1,
+    "0": 22,
+    "1": 9
+  },
+  "planned_physical_cells": 840,
+  "planned_source_births": 4,
+  "planned_source_slots": 64,
+  "reported_token_subtotals": {
+    "completion_tokens": 765770,
+    "prompt_tokens": 6951543,
+    "total_tokens": 7717313
+  },
+  "role": "fixed-task development utility of paired generation-budget candidates",
+  "schema": "branchcert-budget-candidate-quality-summary-v1",
+  "scientific_outcome": null,
+  "slot_eligibility_scope": "original slots share same-birth incumbent and executable observations; incumbent aliases have zero effect and fail the positive required threshold",
+  "token_usage_complete": true,
+  "unobserved_physical_cells": 0
+}

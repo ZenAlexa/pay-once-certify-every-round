@@ -1,0 +1,476 @@
+{
+ "schema": "branchcert-sigma-study-v1",
+ "alpha": 0.05,
+ "seeds": 16,
+ "rows": [
+  {
+   "round": "complete-table-round01-granite42",
+   "cells": 200,
+   "candidates": 9,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 154
+   },
+   "sigma": {
+    "median_cells": 130.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 135.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 130.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 135.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 170.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 200.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 30.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "complete-table-round02-granite42",
+   "cells": 160,
+   "candidates": 7,
+   "qualifying": 7,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "561e5c0b135b92ef07ebe1fdbad07ddd8bb903f811636aecd1a57a9e5715de0b",
+    "cells": 40
+   },
+   "sigma": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 136.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 24.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "complete-table-round03-granite42",
+   "cells": 260,
+   "candidates": 12,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 174
+   },
+   "sigma": {
+    "median_cells": 106.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 107.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 106.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 107.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 232.5,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 260.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 39.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "complete-table-round04-granite42",
+   "cells": 220,
+   "candidates": 10,
+   "qualifying": 3,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "eb0df48e8ee0df0cf0d6f20e7e88e0044601e41543a795bfb82eebb3b5497b94",
+    "cells": 53
+   },
+   "sigma": {
+    "median_cells": 50.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 50.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 50.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 50.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 187.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 60.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 33.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "complete-table-round04-qwen35",
+   "cells": 220,
+   "candidates": 10,
+   "qualifying": 10,
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "4beec62c29af2adf9dc4e25b5d7a9dde193994502ce6d0ec230aa7581845a14a",
+    "cells": 37
+   },
+   "sigma": {
+    "median_cells": 36.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 36.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 36.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 36.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 187.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "accept"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 33.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 0.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "branchcert-granite42-e3-round-06-a04",
+   "cells": 40,
+   "candidates": 1,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 36
+   },
+   "sigma": {
+    "median_cells": 29.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 34.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 29.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 34.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 38.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 40.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 6.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  },
+  {
+   "round": "branchcert-granite42-e3-round-08-a02",
+   "cells": 60,
+   "candidates": 2,
+   "qualifying": 0,
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 54
+   },
+   "sigma": {
+    "median_cells": 39.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_first_version": {
+    "median_cells": 44.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_confidence_sequence": {
+    "median_cells": 39.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "sigma_without_lazy_parent": {
+    "median_cells": 44.5,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "bayesian_stopping": {
+    "median_cells": 54.0,
+    "decision_rate": 0.0,
+    "agreement_rate": null,
+    "terminals": [
+     "unresolved"
+    ]
+   },
+   "discern": {
+    "median_cells": 60.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   },
+   "slice_wise": {
+    "median_cells": 9.0,
+    "decision_rate": 1.0,
+    "agreement_rate": 1.0,
+    "terminals": [
+     "none_better"
+    ]
+   }
+  }
+ ]
+}

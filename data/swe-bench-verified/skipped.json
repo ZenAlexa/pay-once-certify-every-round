@@ -1,0 +1,190 @@
+[
+ {
+  "name": "20250720_mini-v0.0.0-Llama-4-Maverick-17B-Instruct",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250720_mini-v0.0.0-Llama-4-Scout-17B-Instruct",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250720_mini-v0.0.0-claude-3-7-sonnet-20250219",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250720_mini-v0.0.0-gpt-4o-2024-11-20",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250720_mini-v0.0.0_gpt-4.1-mini-2025-04-14",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_claude-sonnet-4-20250514",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_gemini-2.0-flash",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_gemini-2.5-flash",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_gemini-2.5-pro",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_gpt-4.1-2025-04-14",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_o3-2025-04-16",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250726_mini-v1.0.0_o4-mini-2025-04-16",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250802_mini-v1.0.0_claude-4-opus-20250514",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250802_mini-v1.0.0_qwen3-coder-480b-a35b-instruct",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250803_mini-v1.0.0_qwen2-5-coder-32b-instruct",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250807_mini-v1.7.0_gpt-5",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250807_mini-v1.7.0_gpt-5-mini",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250807_mini-v1.7.0_gpt-5-nano",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250807_mini-v1.7.0_gpt-oss-120b",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250807_mini-v1.7.0_kimi-k2-instruct",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250822_mini-v1.9.1_glm-4.5",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20250929_mini-v1.13.3_sonnet-4-5-20250929",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251118_mini-v1.15.0_gemini-3-pro-preview-20251118",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251120_mini-v1.15.0_gpt-5.1-2025-11-13",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251124_mini-v1.16.0_claude-opus-4-5-20251101",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251124_mini-v1.16.0_gpt-5.1-codex",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251124_mini-v1.17.0_minimax-m2",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251201_mini-v1.17.1_deepseek-v3.2-reasoner",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251201_mini-v1.17.1_glm-4.6",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251209_mini-v1.17.2_devstral-2512",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251209_mini-v1.17.2_devstral-small-2512",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251210_mini-v1.17.2_kimi-k2-thinking",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251211_mini-v1.17.2_gpt-5.2-2025-12-11",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_claude-4-5-haiku-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_claude-4-5-opus-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_claude-4-5-sonnet-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_claude-4-6-opus",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_deepseek-3-2-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_gemini-3-flash-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_glm-5-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_gpt-5-2-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_gpt-5-mini",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_kimi-k2-5-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260217_mini-v2.0.0_minimax-2-5-high",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260219_mini-v2.0.0_gpt-5-2-codex",
+  "reason": "no results/results.json"
+ },
+ {
+  "name": "20260226_mini-v2.0.0_gemini-3-pro-high",
+  "reason": "no results/results.json"
+ }
+]

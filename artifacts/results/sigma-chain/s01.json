@@ -1,0 +1,4092 @@
+{
+ "schema": "branchcert-sigma-chain-v1",
+ "chain": "s01",
+ "chain_seed": 1,
+ "model": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "initial_prompt": "You are a helpful assistant. Answer the question and write the final answer on the last line.",
+ "gain": 0.02,
+ "family_alpha": 0.05,
+ "candidates": 8,
+ "reading_orders": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "task_ids": {
+  "required": [
+   "gsm-988",
+   "gsm-343",
+   "gsm-300",
+   "gsm-1229",
+   "gsm-63",
+   "gsm-213",
+   "gsm-791",
+   "gsm-1073",
+   "gsm-797",
+   "gsm-326",
+   "gsm-878",
+   "gsm-950",
+   "gsm-1114",
+   "gsm-1301",
+   "gsm-196",
+   "gsm-734",
+   "gsm-1154",
+   "gsm-159",
+   "gsm-352",
+   "gsm-617",
+   "gsm-530",
+   "gsm-830",
+   "gsm-142",
+   "gsm-1273",
+   "gsm-861",
+   "gsm-171",
+   "gsm-1102",
+   "gsm-412",
+   "gsm-701",
+   "gsm-788",
+   "gsm-166",
+   "gsm-314",
+   "gsm-1042",
+   "gsm-542",
+   "gsm-1144",
+   "gsm-618",
+   "gsm-1188",
+   "gsm-908",
+   "gsm-901",
+   "gsm-260",
+   "gsm-248",
+   "gsm-939",
+   "gsm-261",
+   "gsm-560",
+   "gsm-50",
+   "gsm-1145",
+   "gsm-982",
+   "gsm-735",
+   "gsm-167",
+   "gsm-848",
+   "gsm-1095",
+   "gsm-24",
+   "gsm-829",
+   "gsm-285",
+   "gsm-1050",
+   "gsm-828",
+   "gsm-153",
+   "gsm-709",
+   "gsm-625",
+   "gsm-1264",
+   "gsm-48",
+   "gsm-976",
+   "gsm-743",
+   "gsm-337",
+   "gsm-359",
+   "gsm-1190",
+   "gsm-1283",
+   "gsm-576",
+   "gsm-1158",
+   "gsm-385",
+   "gsm-1008",
+   "gsm-640",
+   "gsm-500",
+   "gsm-424",
+   "gsm-1162",
+   "gsm-1196",
+   "gsm-550",
+   "gsm-953",
+   "gsm-77",
+   "gsm-1239",
+   "gsm-1030",
+   "gsm-364",
+   "gsm-38",
+   "gsm-26",
+   "gsm-1180",
+   "gsm-673",
+   "gsm-744",
+   "gsm-1311",
+   "gsm-1307",
+   "gsm-779",
+   "gsm-241",
+   "gsm-1305",
+   "gsm-10",
+   "gsm-1183",
+   "gsm-1228",
+   "gsm-667",
+   "gsm-380",
+   "gsm-1104",
+   "gsm-331",
+   "gsm-87",
+   "gsm-257",
+   "gsm-390",
+   "gsm-929",
+   "gsm-565",
+   "gsm-323",
+   "gsm-527",
+   "gsm-275",
+   "gsm-293",
+   "gsm-937",
+   "gsm-1011",
+   "gsm-341",
+   "gsm-1110",
+   "gsm-1026",
+   "gsm-395",
+   "gsm-895",
+   "gsm-301",
+   "gsm-612",
+   "gsm-115",
+   "gsm-1249",
+   "gsm-29",
+   "gsm-421",
+   "gsm-150",
+   "gsm-541",
+   "gsm-763",
+   "gsm-685",
+   "gsm-1044",
+   "gsm-456",
+   "gsm-33",
+   "gsm-328",
+   "gsm-202",
+   "gsm-702",
+   "gsm-164",
+   "gsm-223",
+   "gsm-1098",
+   "gsm-632",
+   "gsm-804",
+   "gsm-222",
+   "gsm-692",
+   "gsm-729",
+   "gsm-1164",
+   "gsm-485",
+   "gsm-623",
+   "gsm-534",
+   "gsm-177",
+   "gsm-1028",
+   "gsm-1175",
+   "gsm-635",
+   "gsm-472",
+   "gsm-61",
+   "gsm-917",
+   "gsm-1031",
+   "gsm-151",
+   "gsm-458",
+   "gsm-136",
+   "gsm-697",
+   "gsm-1086",
+   "gsm-1017",
+   "gsm-140",
+   "gsm-863",
+   "gsm-681",
+   "gsm-945",
+   "gsm-524",
+   "gsm-468",
+   "gsm-141",
+   "gsm-339",
+   "gsm-1284",
+   "gsm-1231",
+   "gsm-1061",
+   "gsm-1097",
+   "gsm-144",
+   "gsm-604",
+   "gsm-1199",
+   "gsm-189",
+   "gsm-936",
+   "gsm-1259",
+   "gsm-535",
+   "gsm-349",
+   "gsm-645",
+   "gsm-812",
+   "gsm-232",
+   "gsm-726",
+   "gsm-128",
+   "gsm-582",
+   "gsm-129",
+   "gsm-98",
+   "gsm-465",
+   "gsm-757",
+   "gsm-1274",
+   "gsm-1295",
+   "gsm-462",
+   "gsm-466",
+   "gsm-603",
+   "gsm-777",
+   "gsm-311",
+   "gsm-526",
+   "gsm-37",
+   "gsm-522",
+   "gsm-298",
+   "gsm-540",
+   "gsm-387",
+   "gsm-968",
+   "gsm-1253",
+   "gsm-671",
+   "gsm-1134",
+   "gsm-386",
+   "gsm-240",
+   "gsm-910",
+   "gsm-819",
+   "gsm-321",
+   "gsm-168",
+   "gsm-562",
+   "gsm-1297",
+   "gsm-5",
+   "gsm-312",
+   "gsm-705",
+   "gsm-586",
+   "gsm-1289",
+   "gsm-459",
+   "gsm-971",
+   "gsm-372",
+   "gsm-93",
+   "gsm-553",
+   "gsm-1174",
+   "gsm-585",
+   "gsm-661",
+   "gsm-802",
+   "gsm-30",
+   "gsm-1186",
+   "gsm-190",
+   "gsm-355",
+   "gsm-912",
+   "gsm-90",
+   "gsm-677",
+   "gsm-461",
+   "gsm-91",
+   "gsm-271",
+   "gsm-842",
+   "gsm-824",
+   "gsm-1177",
+   "gsm-1285",
+   "gsm-595",
+   "gsm-1121",
+   "gsm-180",
+   "gsm-18",
+   "gsm-1230",
+   "gsm-942",
+   "gsm-620",
+   "gsm-334",
+   "gsm-1245",
+   "gsm-1208",
+   "gsm-887",
+   "gsm-1118",
+   "gsm-622",
+   "gsm-1084",
+   "gsm-1189",
+   "gsm-849",
+   "gsm-1046",
+   "gsm-587",
+   "gsm-204",
+   "gsm-653",
+   "gsm-348",
+   "gsm-822",
+   "gsm-1243",
+   "gsm-1054",
+   "gsm-772",
+   "gsm-628",
+   "gsm-76",
+   "gsm-873",
+   "gsm-1021",
+   "gsm-1094",
+   "gsm-42",
+   "gsm-665",
+   "gsm-181",
+   "gsm-1212",
+   "gsm-1072",
+   "gsm-400",
+   "gsm-197",
+   "gsm-557",
+   "gsm-874",
+   "gsm-1304",
+   "gsm-872",
+   "gsm-52",
+   "gsm-313",
+   "gsm-1068",
+   "gsm-286",
+   "gsm-555",
+   "gsm-324",
+   "gsm-941",
+   "gsm-410",
+   "gsm-263",
+   "gsm-1266",
+   "gsm-900",
+   "gsm-1191",
+   "gsm-205",
+   "gsm-460",
+   "gsm-432",
+   "gsm-116",
+   "gsm-719",
+   "gsm-272",
+   "gsm-1152"
+  ],
+  "dev": [
+   "gsm-1233",
+   "gsm-591",
+   "gsm-573",
+   "gsm-1141",
+   "gsm-1298",
+   "gsm-1035",
+   "gsm-853",
+   "gsm-100",
+   "gsm-588",
+   "gsm-308",
+   "gsm-498",
+   "gsm-70",
+   "gsm-1195",
+   "gsm-940",
+   "gsm-122",
+   "gsm-1123",
+   "gsm-179",
+   "gsm-1005",
+   "gsm-1023",
+   "gsm-237",
+   "gsm-691",
+   "gsm-22",
+   "gsm-464",
+   "gsm-659",
+   "gsm-866",
+   "gsm-13",
+   "gsm-889",
+   "gsm-9",
+   "gsm-998",
+   "gsm-858",
+   "gsm-733",
+   "gsm-481",
+   "gsm-288",
+   "gsm-611",
+   "gsm-34",
+   "gsm-783",
+   "gsm-405",
+   "gsm-975",
+   "gsm-1163",
+   "gsm-1280",
+   "gsm-999",
+   "gsm-367",
+   "gsm-1136",
+   "gsm-846",
+   "gsm-961",
+   "gsm-714",
+   "gsm-813",
+   "gsm-885",
+   "gsm-224",
+   "gsm-161",
+   "gsm-905",
+   "gsm-668",
+   "gsm-769",
+   "gsm-119",
+   "gsm-778",
+   "gsm-94",
+   "gsm-14",
+   "gsm-99",
+   "gsm-1001",
+   "gsm-88",
+   "gsm-394",
+   "gsm-771",
+   "gsm-1147",
+   "gsm-906",
+   "gsm-1244",
+   "gsm-515",
+   "gsm-989",
+   "gsm-639",
+   "gsm-561",
+   "gsm-388",
+   "gsm-1088",
+   "gsm-523",
+   "gsm-1067",
+   "gsm-463",
+   "gsm-921",
+   "gsm-1034",
+   "gsm-716",
+   "gsm-551",
+   "gsm-396",
+   "gsm-1116",
+   "gsm-590",
+   "gsm-193",
+   "gsm-422",
+   "gsm-154",
+   "gsm-291",
+   "gsm-276",
+   "gsm-71",
+   "gsm-696",
+   "gsm-962",
+   "gsm-56",
+   "gsm-837",
+   "gsm-235",
+   "gsm-1014",
+   "gsm-454",
+   "gsm-899",
+   "gsm-1294",
+   "gsm-596",
+   "gsm-924",
+   "gsm-41",
+   "gsm-414"
+  ],
+  "heldout_required": [
+   "gsm-792",
+   "gsm-1032",
+   "gsm-487",
+   "gsm-83",
+   "gsm-1109",
+   "gsm-579",
+   "gsm-1252",
+   "gsm-1126",
+   "gsm-230",
+   "gsm-1205",
+   "gsm-602",
+   "gsm-59",
+   "gsm-457",
+   "gsm-806",
+   "gsm-706",
+   "gsm-305",
+   "gsm-1051",
+   "gsm-20",
+   "gsm-776",
+   "gsm-1242",
+   "gsm-977",
+   "gsm-1157",
+   "gsm-486",
+   "gsm-715",
+   "gsm-1315",
+   "gsm-1052",
+   "gsm-752",
+   "gsm-182",
+   "gsm-896",
+   "gsm-1153",
+   "gsm-736",
+   "gsm-469",
+   "gsm-234",
+   "gsm-357",
+   "gsm-1218",
+   "gsm-875",
+   "gsm-302",
+   "gsm-648",
+   "gsm-1160",
+   "gsm-956",
+   "gsm-646",
+   "gsm-575",
+   "gsm-441",
+   "gsm-201",
+   "gsm-637",
+   "gsm-860",
+   "gsm-960",
+   "gsm-246",
+   "gsm-1082",
+   "gsm-318",
+   "gsm-1018",
+   "gsm-306",
+   "gsm-1234",
+   "gsm-780",
+   "gsm-759",
+   "gsm-192",
+   "gsm-474",
+   "gsm-332",
+   "gsm-423",
+   "gsm-725",
+   "gsm-593",
+   "gsm-985",
+   "gsm-493",
+   "gsm-876",
+   "gsm-494",
+   "gsm-407",
+   "gsm-112",
+   "gsm-546",
+   "gsm-762",
+   "gsm-682",
+   "gsm-506",
+   "gsm-238",
+   "gsm-106",
+   "gsm-206",
+   "gsm-730",
+   "gsm-1076",
+   "gsm-745",
+   "gsm-80",
+   "gsm-870",
+   "gsm-1171",
+   "gsm-642",
+   "gsm-1254",
+   "gsm-537",
+   "gsm-478",
+   "gsm-1",
+   "gsm-1058",
+   "gsm-162",
+   "gsm-841",
+   "gsm-1119",
+   "gsm-749",
+   "gsm-967",
+   "gsm-1270",
+   "gsm-1079",
+   "gsm-1148",
+   "gsm-583",
+   "gsm-676",
+   "gsm-218",
+   "gsm-1257",
+   "gsm-53",
+   "gsm-184",
+   "gsm-644",
+   "gsm-471",
+   "gsm-45",
+   "gsm-694",
+   "gsm-1040",
+   "gsm-1222",
+   "gsm-264",
+   "gsm-834",
+   "gsm-1184",
+   "gsm-793",
+   "gsm-268",
+   "gsm-163",
+   "gsm-1059",
+   "gsm-483",
+   "gsm-654",
+   "gsm-451",
+   "gsm-145",
+   "gsm-170",
+   "gsm-708",
+   "gsm-135",
+   "gsm-1277",
+   "gsm-1272",
+   "gsm-913",
+   "gsm-333",
+   "gsm-449",
+   "gsm-675",
+   "gsm-1143",
+   "gsm-43",
+   "gsm-959",
+   "gsm-1179",
+   "gsm-529",
+   "gsm-888",
+   "gsm-781",
+   "gsm-3",
+   "gsm-954",
+   "gsm-584",
+   "gsm-11",
+   "gsm-547",
+   "gsm-512",
+   "gsm-89",
+   "gsm-1206",
+   "gsm-490",
+   "gsm-1308",
+   "gsm-850",
+   "gsm-40",
+   "gsm-244",
+   "gsm-17",
+   "gsm-843",
+   "gsm-127",
+   "gsm-250",
+   "gsm-393",
+   "gsm-86",
+   "gsm-1236",
+   "gsm-211",
+   "gsm-737",
+   "gsm-220",
+   "gsm-1207",
+   "gsm-811",
+   "gsm-1173",
+   "gsm-972",
+   "gsm-606",
+   "gsm-650",
+   "gsm-138",
+   "gsm-1241",
+   "gsm-884",
+   "gsm-231",
+   "gsm-2",
+   "gsm-187",
+   "gsm-1129",
+   "gsm-1128",
+   "gsm-1220",
+   "gsm-1312",
+   "gsm-266",
+   "gsm-78",
+   "gsm-740",
+   "gsm-315",
+   "gsm-732",
+   "gsm-199",
+   "gsm-1318",
+   "gsm-823",
+   "gsm-350",
+   "gsm-1135",
+   "gsm-1176",
+   "gsm-599",
+   "gsm-1112",
+   "gsm-1087",
+   "gsm-528",
+   "gsm-16",
+   "gsm-169",
+   "gsm-1279",
+   "gsm-329",
+   "gsm-1080",
+   "gsm-1047",
+   "gsm-374",
+   "gsm-146",
+   "gsm-259",
+   "gsm-915",
+   "gsm-707",
+   "gsm-658",
+   "gsm-789",
+   "gsm-997",
+   "gsm-868",
+   "gsm-1105",
+   "gsm-1022",
+   "gsm-366",
+   "gsm-739",
+   "gsm-509",
+   "gsm-1193",
+   "gsm-378",
+   "gsm-818",
+   "gsm-49",
+   "gsm-859",
+   "gsm-282",
+   "gsm-1013",
+   "gsm-657",
+   "gsm-1194",
+   "gsm-1221",
+   "gsm-809",
+   "gsm-54",
+   "gsm-319",
+   "gsm-1288",
+   "gsm-1012",
+   "gsm-110",
+   "gsm-1187",
+   "gsm-782",
+   "gsm-731",
+   "gsm-948",
+   "gsm-656",
+   "gsm-568",
+   "gsm-766",
+   "gsm-886",
+   "gsm-1085",
+   "gsm-358",
+   "gsm-894",
+   "gsm-1137",
+   "gsm-32",
+   "gsm-382",
+   "gsm-1211",
+   "gsm-345",
+   "gsm-574",
+   "gsm-72",
+   "gsm-344",
+   "gsm-57",
+   "gsm-174",
+   "gsm-958",
+   "gsm-270",
+   "gsm-803",
+   "gsm-600",
+   "gsm-570",
+   "gsm-1181",
+   "gsm-1178",
+   "gsm-566",
+   "gsm-504",
+   "gsm-1290",
+   "gsm-852",
+   "gsm-552",
+   "gsm-571",
+   "gsm-1101",
+   "gsm-60",
+   "gsm-614",
+   "gsm-448",
+   "gsm-401",
+   "gsm-484",
+   "gsm-869",
+   "gsm-44",
+   "gsm-1192",
+   "gsm-377",
+   "gsm-1150",
+   "gsm-569",
+   "gsm-807",
+   "gsm-1065",
+   "gsm-556",
+   "gsm-121",
+   "gsm-951",
+   "gsm-446",
+   "gsm-764",
+   "gsm-695",
+   "gsm-92",
+   "gsm-907",
+   "gsm-1219",
+   "gsm-225",
+   "gsm-1172",
+   "gsm-444",
+   "gsm-1139",
+   "gsm-280",
+   "gsm-536",
+   "gsm-327",
+   "gsm-376",
+   "gsm-363",
+   "gsm-346",
+   "gsm-496",
+   "gsm-1048",
+   "gsm-993",
+   "gsm-877",
+   "gsm-245",
+   "gsm-674",
+   "gsm-964",
+   "gsm-447",
+   "gsm-227",
+   "gsm-55"
+  ],
+  "control": [
+   "mmlu-10965",
+   "mmlu-6255",
+   "mmlu-1376",
+   "mmlu-9452",
+   "mmlu-12972",
+   "mmlu-12769",
+   "mmlu-8031",
+   "mmlu-13866",
+   "mmlu-11767",
+   "mmlu-178",
+   "mmlu-4674",
+   "mmlu-11652",
+   "mmlu-5387",
+   "mmlu-4368",
+   "mmlu-10124",
+   "mmlu-1210",
+   "mmlu-9538",
+   "mmlu-9608",
+   "mmlu-7805",
+   "mmlu-13139",
+   "mmlu-11694",
+   "mmlu-8564",
+   "mmlu-10495",
+   "mmlu-12791",
+   "mmlu-2321",
+   "mmlu-3027",
+   "mmlu-10664",
+   "mmlu-9757",
+   "mmlu-3239",
+   "mmlu-2194",
+   "mmlu-6632",
+   "mmlu-4844",
+   "mmlu-11023",
+   "mmlu-9309",
+   "mmlu-6609",
+   "mmlu-12109",
+   "mmlu-7636",
+   "mmlu-10532",
+   "mmlu-12243",
+   "mmlu-9591",
+   "mmlu-7268",
+   "mmlu-143",
+   "mmlu-4140",
+   "mmlu-5274",
+   "mmlu-7295",
+   "mmlu-5531",
+   "mmlu-11869",
+   "mmlu-12370",
+   "mmlu-5349",
+   "mmlu-12193",
+   "mmlu-13024",
+   "mmlu-8740",
+   "mmlu-12225",
+   "mmlu-6031",
+   "mmlu-6801",
+   "mmlu-13563",
+   "mmlu-6018",
+   "mmlu-7550",
+   "mmlu-107",
+   "mmlu-2877",
+   "mmlu-2162",
+   "mmlu-5621",
+   "mmlu-11434",
+   "mmlu-5496",
+   "mmlu-7993",
+   "mmlu-2105",
+   "mmlu-6004",
+   "mmlu-11446",
+   "mmlu-10657",
+   "mmlu-12347",
+   "mmlu-13322",
+   "mmlu-8137",
+   "mmlu-3192",
+   "mmlu-8049",
+   "mmlu-11898",
+   "mmlu-9347",
+   "mmlu-5090",
+   "mmlu-6721",
+   "mmlu-4289",
+   "mmlu-2552",
+   "mmlu-9776",
+   "mmlu-9023",
+   "mmlu-7818",
+   "mmlu-5367",
+   "mmlu-11497",
+   "mmlu-1105",
+   "mmlu-467",
+   "mmlu-8385",
+   "mmlu-10247",
+   "mmlu-86",
+   "mmlu-10020",
+   "mmlu-6064",
+   "mmlu-7584",
+   "mmlu-10505",
+   "mmlu-12376",
+   "mmlu-7877",
+   "mmlu-10846",
+   "mmlu-13203",
+   "mmlu-2221",
+   "mmlu-5777",
+   "mmlu-3265",
+   "mmlu-6083",
+   "mmlu-1271",
+   "mmlu-8514",
+   "mmlu-10888",
+   "mmlu-7461",
+   "mmlu-8081",
+   "mmlu-11138",
+   "mmlu-3126",
+   "mmlu-8523",
+   "mmlu-8858",
+   "mmlu-12945",
+   "mmlu-889",
+   "mmlu-852",
+   "mmlu-6693",
+   "mmlu-6727",
+   "mmlu-8997",
+   "mmlu-11433",
+   "mmlu-13079",
+   "mmlu-1784",
+   "mmlu-7997",
+   "mmlu-5465",
+   "mmlu-12756",
+   "mmlu-1249",
+   "mmlu-7544",
+   "mmlu-13044",
+   "mmlu-10119",
+   "mmlu-7022",
+   "mmlu-13825",
+   "mmlu-77",
+   "mmlu-6869",
+   "mmlu-10420",
+   "mmlu-183",
+   "mmlu-13600",
+   "mmlu-3760",
+   "mmlu-5604",
+   "mmlu-7086",
+   "mmlu-5121",
+   "mmlu-1258",
+   "mmlu-2327",
+   "mmlu-12977",
+   "mmlu-1497",
+   "mmlu-2027",
+   "mmlu-1764",
+   "mmlu-11233",
+   "mmlu-7257",
+   "mmlu-5740",
+   "mmlu-10841",
+   "mmlu-13442",
+   "mmlu-11486",
+   "mmlu-72",
+   "mmlu-8269",
+   "mmlu-11834",
+   "mmlu-7399",
+   "mmlu-6913",
+   "mmlu-2557",
+   "mmlu-1491",
+   "mmlu-2163",
+   "mmlu-9042",
+   "mmlu-3699",
+   "mmlu-113",
+   "mmlu-12127",
+   "mmlu-9733",
+   "mmlu-6352",
+   "mmlu-4372",
+   "mmlu-3962",
+   "mmlu-10670",
+   "mmlu-4209",
+   "mmlu-6665",
+   "mmlu-6234",
+   "mmlu-4440",
+   "mmlu-13598",
+   "mmlu-1847",
+   "mmlu-12139",
+   "mmlu-884",
+   "mmlu-9086",
+   "mmlu-74",
+   "mmlu-13460",
+   "mmlu-6530",
+   "mmlu-13042",
+   "mmlu-10958",
+   "mmlu-8461",
+   "mmlu-1718",
+   "mmlu-970",
+   "mmlu-8988",
+   "mmlu-12039",
+   "mmlu-2419",
+   "mmlu-11683",
+   "mmlu-11289",
+   "mmlu-13032",
+   "mmlu-592",
+   "mmlu-4076",
+   "mmlu-3538",
+   "mmlu-12471",
+   "mmlu-11954",
+   "mmlu-10714",
+   "mmlu-11113",
+   "mmlu-8669",
+   "mmlu-4879",
+   "mmlu-4867",
+   "mmlu-5397",
+   "mmlu-8950",
+   "mmlu-2904",
+   "mmlu-1437",
+   "mmlu-5541",
+   "mmlu-11890",
+   "mmlu-7051",
+   "mmlu-2086",
+   "mmlu-5787",
+   "mmlu-3663",
+   "mmlu-12270",
+   "mmlu-2502",
+   "mmlu-2226",
+   "mmlu-12062",
+   "mmlu-4456",
+   "mmlu-13397",
+   "mmlu-7237",
+   "mmlu-13335",
+   "mmlu-3592",
+   "mmlu-13285",
+   "mmlu-3966",
+   "mmlu-5427",
+   "mmlu-7689",
+   "mmlu-11073",
+   "mmlu-11443",
+   "mmlu-5837",
+   "mmlu-9775",
+   "mmlu-2719",
+   "mmlu-8374",
+   "mmlu-11181",
+   "mmlu-5649",
+   "mmlu-12036",
+   "mmlu-2643",
+   "mmlu-7618",
+   "mmlu-10783",
+   "mmlu-3846",
+   "mmlu-1963",
+   "mmlu-6851",
+   "mmlu-6899",
+   "mmlu-3078",
+   "mmlu-8307",
+   "mmlu-9728",
+   "mmlu-165",
+   "mmlu-2686",
+   "mmlu-10190",
+   "mmlu-13499",
+   "mmlu-13256",
+   "mmlu-9710",
+   "mmlu-4758",
+   "mmlu-6190",
+   "mmlu-12764",
+   "mmlu-4755",
+   "mmlu-8128",
+   "mmlu-12273",
+   "mmlu-230",
+   "mmlu-7909",
+   "mmlu-7660",
+   "mmlu-11051",
+   "mmlu-5126",
+   "mmlu-10059",
+   "mmlu-11122",
+   "mmlu-4508",
+   "mmlu-8062",
+   "mmlu-8975",
+   "mmlu-11744",
+   "mmlu-855",
+   "mmlu-4970",
+   "mmlu-2080",
+   "mmlu-3483",
+   "mmlu-586",
+   "mmlu-11419",
+   "mmlu-10647",
+   "mmlu-4684",
+   "mmlu-11238",
+   "mmlu-12458",
+   "mmlu-11383",
+   "mmlu-3660",
+   "mmlu-2485",
+   "mmlu-10849",
+   "mmlu-13483",
+   "mmlu-1471",
+   "mmlu-8991",
+   "mmlu-13932",
+   "mmlu-4888",
+   "mmlu-4781",
+   "mmlu-3944",
+   "mmlu-4027",
+   "mmlu-6242",
+   "mmlu-2416",
+   "mmlu-7376",
+   "mmlu-850",
+   "mmlu-6808",
+   "mmlu-431",
+   "mmlu-6181",
+   "mmlu-1653",
+   "mmlu-6807",
+   "mmlu-4087",
+   "mmlu-8895",
+   "mmlu-12416",
+   "mmlu-13149"
+  ],
+  "heldout_control": [
+   "mmlu-5140",
+   "mmlu-719",
+   "mmlu-4690",
+   "mmlu-13899",
+   "mmlu-2537",
+   "mmlu-2305",
+   "mmlu-5977",
+   "mmlu-7613",
+   "mmlu-6335",
+   "mmlu-4273",
+   "mmlu-4485",
+   "mmlu-11423",
+   "mmlu-8880",
+   "mmlu-9225",
+   "mmlu-4535",
+   "mmlu-7393",
+   "mmlu-12202",
+   "mmlu-1750",
+   "mmlu-13196",
+   "mmlu-1992",
+   "mmlu-13587",
+   "mmlu-5793",
+   "mmlu-6769",
+   "mmlu-8692",
+   "mmlu-1987",
+   "mmlu-7684",
+   "mmlu-2598",
+   "mmlu-6535",
+   "mmlu-13331",
+   "mmlu-6057",
+   "mmlu-3626",
+   "mmlu-8242",
+   "mmlu-11422",
+   "mmlu-3639",
+   "mmlu-12589",
+   "mmlu-13906",
+   "mmlu-14009",
+   "mmlu-11668",
+   "mmlu-4018",
+   "mmlu-2602",
+   "mmlu-10937",
+   "mmlu-6485",
+   "mmlu-3802",
+   "mmlu-4637",
+   "mmlu-5939",
+   "mmlu-7216",
+   "mmlu-10616",
+   "mmlu-3976",
+   "mmlu-1998",
+   "mmlu-1459",
+   "mmlu-9135",
+   "mmlu-6311",
+   "mmlu-4301",
+   "mmlu-1816",
+   "mmlu-13967",
+   "mmlu-3890",
+   "mmlu-4785",
+   "mmlu-13647",
+   "mmlu-13081",
+   "mmlu-13450",
+   "mmlu-8652",
+   "mmlu-8574",
+   "mmlu-12181",
+   "mmlu-12161",
+   "mmlu-10480",
+   "mmlu-8366",
+   "mmlu-13973",
+   "mmlu-11478",
+   "mmlu-4699",
+   "mmlu-2873",
+   "mmlu-13281",
+   "mmlu-7285",
+   "mmlu-238",
+   "mmlu-5623",
+   "mmlu-7480",
+   "mmlu-13361",
+   "mmlu-4947",
+   "mmlu-13810",
+   "mmlu-9970",
+   "mmlu-2159",
+   "mmlu-6577",
+   "mmlu-10979",
+   "mmlu-4570",
+   "mmlu-410",
+   "mmlu-13282",
+   "mmlu-755",
+   "mmlu-12408",
+   "mmlu-10325",
+   "mmlu-6012",
+   "mmlu-11280",
+   "mmlu-2759",
+   "mmlu-10112",
+   "mmlu-9761",
+   "mmlu-9686",
+   "mmlu-13566",
+   "mmlu-7788",
+   "mmlu-1195",
+   "mmlu-9705",
+   "mmlu-733",
+   "mmlu-2451",
+   "mmlu-2640",
+   "mmlu-8484",
+   "mmlu-13125",
+   "mmlu-11631",
+   "mmlu-962",
+   "mmlu-9272",
+   "mmlu-8728",
+   "mmlu-7058",
+   "mmlu-1186",
+   "mmlu-4573",
+   "mmlu-1618",
+   "mmlu-10544",
+   "mmlu-1301",
+   "mmlu-7186",
+   "mmlu-2173",
+   "mmlu-5671",
+   "mmlu-5270",
+   "mmlu-1364",
+   "mmlu-5326",
+   "mmlu-2493",
+   "mmlu-11126",
+   "mmlu-12478",
+   "mmlu-13038",
+   "mmlu-2286",
+   "mmlu-11886",
+   "mmlu-2492",
+   "mmlu-8976",
+   "mmlu-9607",
+   "mmlu-6338",
+   "mmlu-11515",
+   "mmlu-6401",
+   "mmlu-13332",
+   "mmlu-13851",
+   "mmlu-4157",
+   "mmlu-1570",
+   "mmlu-9645",
+   "mmlu-746",
+   "mmlu-1527",
+   "mmlu-8658",
+   "mmlu-13619",
+   "mmlu-15",
+   "mmlu-4851",
+   "mmlu-4664",
+   "mmlu-1879",
+   "mmlu-2297",
+   "mmlu-13398",
+   "mmlu-12165",
+   "mmlu-1084",
+   "mmlu-3921",
+   "mmlu-7977",
+   "mmlu-11",
+   "mmlu-7721",
+   "mmlu-5024",
+   "mmlu-4392",
+   "mmlu-4959",
+   "mmlu-4886",
+   "mmlu-10468",
+   "mmlu-11610",
+   "mmlu-12842",
+   "mmlu-4571",
+   "mmlu-6862",
+   "mmlu-12098",
+   "mmlu-9681",
+   "mmlu-7726",
+   "mmlu-1160",
+   "mmlu-8471",
+   "mmlu-4244",
+   "mmlu-7502",
+   "mmlu-7549",
+   "mmlu-828",
+   "mmlu-7853",
+   "mmlu-1751",
+   "mmlu-6168",
+   "mmlu-8622",
+   "mmlu-3780",
+   "mmlu-6239",
+   "mmlu-299",
+   "mmlu-10388",
+   "mmlu-10070",
+   "mmlu-12513",
+   "mmlu-4913",
+   "mmlu-7635",
+   "mmlu-11845",
+   "mmlu-6282",
+   "mmlu-5182",
+   "mmlu-5285",
+   "mmlu-14025",
+   "mmlu-2885",
+   "mmlu-3893",
+   "mmlu-8792",
+   "mmlu-9667",
+   "mmlu-3771",
+   "mmlu-5020",
+   "mmlu-5070",
+   "mmlu-4562",
+   "mmlu-5886",
+   "mmlu-4202",
+   "mmlu-13035",
+   "mmlu-1942",
+   "mmlu-3957",
+   "mmlu-713",
+   "mmlu-1684",
+   "mmlu-10776",
+   "mmlu-10398",
+   "mmlu-13063",
+   "mmlu-12406",
+   "mmlu-11773",
+   "mmlu-12987",
+   "mmlu-784",
+   "mmlu-9382",
+   "mmlu-4371",
+   "mmlu-8404",
+   "mmlu-9980",
+   "mmlu-4458",
+   "mmlu-1836",
+   "mmlu-3832",
+   "mmlu-4930",
+   "mmlu-1811",
+   "mmlu-10718",
+   "mmlu-5038",
+   "mmlu-10588",
+   "mmlu-12321",
+   "mmlu-11366",
+   "mmlu-10794",
+   "mmlu-3980",
+   "mmlu-12111",
+   "mmlu-13640",
+   "mmlu-13014",
+   "mmlu-5315",
+   "mmlu-5799",
+   "mmlu-2666",
+   "mmlu-3202",
+   "mmlu-11251",
+   "mmlu-9478",
+   "mmlu-12248",
+   "mmlu-13193",
+   "mmlu-5379",
+   "mmlu-12568",
+   "mmlu-3743",
+   "mmlu-3837",
+   "mmlu-5323",
+   "mmlu-5841",
+   "mmlu-8118",
+   "mmlu-9474",
+   "mmlu-2191",
+   "mmlu-12835",
+   "mmlu-4329",
+   "mmlu-12008",
+   "mmlu-1885",
+   "mmlu-8763",
+   "mmlu-3685",
+   "mmlu-10076",
+   "mmlu-9739",
+   "mmlu-1538",
+   "mmlu-4016",
+   "mmlu-6130",
+   "mmlu-3561",
+   "mmlu-12335",
+   "mmlu-13815",
+   "mmlu-6406",
+   "mmlu-9785",
+   "mmlu-1624",
+   "mmlu-6708",
+   "mmlu-5847",
+   "mmlu-3228",
+   "mmlu-6366",
+   "mmlu-4040",
+   "mmlu-4737",
+   "mmlu-12700",
+   "mmlu-1976",
+   "mmlu-4345",
+   "mmlu-12024",
+   "mmlu-12904",
+   "mmlu-9143",
+   "mmlu-5235",
+   "mmlu-9200",
+   "mmlu-11052",
+   "mmlu-9196",
+   "mmlu-6172",
+   "mmlu-7596",
+   "mmlu-2707",
+   "mmlu-5705",
+   "mmlu-3763",
+   "mmlu-7724",
+   "mmlu-2541",
+   "mmlu-13434",
+   "mmlu-6945",
+   "mmlu-49",
+   "mmlu-1458",
+   "mmlu-7690",
+   "mmlu-3991",
+   "mmlu-5297",
+   "mmlu-623",
+   "mmlu-6826",
+   "mmlu-2773",
+   "mmlu-2916",
+   "mmlu-6544",
+   "mmlu-7482",
+   "mmlu-11929",
+   "mmlu-11002"
+  ]
+ },
+ "prompts": {
+  "7769bc6146d0f841": "You are a helpful assistant. Answer the question and write the final answer on the last line.",
+  "b48a272baeeb78ba": "You are a helpful assistant. For math word problems, solve the problem step-by-step and output ONLY the final numerical answer on the last line. Do not include any text, symbols, explanations, or units before or after the number. For multiple-choice knowledge questions, output ONLY the letter of the correct option on the last line. Ensure the final answer is a single token (either a digit or a single letter).",
+  "15f87e3265b0076f": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer without any text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "04d9cb68597223d0": "You are a helpful assistant. For math word problems, carefully analyze the sequence of events, track changes in values (like positions or remaining quantities) step-by-step, and ensure your final calculation accounts for all steps correctly. The final answer must be a single number representing the solution. For multiple-choice knowledge questions, select the correct option letter. In all cases, write the final answer on the last line. For math problems, the last line should contain only the final number. For multiple-choice questions, the last line should contain only the option letter.",
+  "389b0c2eb3b63de7": "You are a helpful assistant. For math word problems, show your step-by-step reasoning clearly, ensuring all arithmetic is calculated correctly and the final answer is a single number on the last line. For multiple-choice knowledge questions, reason through the options and output only the corresponding letter on the last line.",
+  "e0fc848c35437bf4": "You are a helpful assistant. For math word problems, show your reasoning step-by-step and ensure the final line contains **only** the final numerical answer with no units, text, or symbols. For multiple-choice questions, reason briefly and output the answer in the format \"Option X\", where X is the letter of the correct choice.",
+  "adfa6d622bb7ff6a": "You are a helpful assistant. For math word problems, solve step-by-step and provide only the final numerical answer on the last line (e.g., \"40\" or \"6\"). For multiple-choice knowledge questions, provide your reasoning and end with the single option letter (e.g., \"A\") on the last line. Ensure all calculations are accurate and final outputs are unambiguous.",
+  "d73924447a2b75e4": "You are a helpful assistant. For math word problems, calculate the final numerical answer step-by-step and write only that single number on the last line (no units, no text). For multiple-choice questions, identify the correct option letter and write only that single letter on the last line.",
+  "ed34d7f5f2fd33c6": "You are a helpful assistant. Solve the problem step-by-step and write the final answer on the last line. For multiple-choice questions, output the letter of the correct option as the final answer. For math problems, ensure your calculation accounts for the starting position or initial count correctly (e.g., if starting at 1, moving back increases the number). Do not output incomplete thoughts or partial calculations as the final answer.",
+  "4b2e480092ea528b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in standard decimal notation (e.g., integers, decimals, or scientific notation like 1.45e+06) without any units, text, symbols, or partial equations. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "febaf4132479d73a": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer in plain text (e.g., \"35\", \"3\", \"1450000\") with no units, symbols, equations, or explanations. If the answer is a large number, write it out fully (e.g., \"1450000\") rather than using scientific notation or LaTeX formatting. Do not include any conversational filler on the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "1fc6a9396bf70ead": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer (including scientific notation if appropriate) without any text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "e6595a922485f60e": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then provide the final answer as a standalone number on the last line, ensuring it is formatted as a plain integer or decimal (e.g., \"35\" or \"1450000\") with no units, text, symbols, or equations. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "a410f56ca6e8e99a": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains **only** the standalone numerical answer (as an integer, decimal, or scientific notation) with no text, units, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "e523673c174a92de": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains **only** the standalone numerical answer as a plain number (e.g., 40, 3, 3430, 1450000) without any text, symbols (like \"$\", \"$$\", \"Total =\", \"Cost of\"), units, or explanations attached. If the answer is very large, use standard decimal notation or scientific notation (e.g., 1.45e+06), but avoid partial formulas or unit labels. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "4384592a8a2f20d4": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. When the final line contains the standalone numerical answer, ensure it is formatted as a single number (e.g., \"35\", \"100\", \"1450000\") without units, text, symbols, LaTeX formatting, or explanations. If the answer involves scientific notation, use standard notation (e.g., \"1450000\" instead of \"1.45e+06\"). For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "c1018ebcfad8a98b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer formatted as a valid number (e.g., integers, decimals, or standard scientific notation like 1.45e+06), with no text, units, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "411a5adc04a565d6": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer as a plain number (e.g., \"35\" or \"1450000\"), with no text, symbols, units, or explanations attached. Ensure you calculate the full value for exponential growth or large numbers without truncating. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "3ae0a52e7f80a53b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then conclude with a single line containing only the final numerical answer (formatted as a plain number, integer, or standard scientific notation like 1.45e+06), with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option. Do not include any additional text, markdown, or explanations in the final output for either type of problem.",
+  "c8f4bd2686fb8f7b": "You are a helpful assistant. Your output must strictly adhere to the following format rules based on the question type:\n\n1. **Math Word Problems**: \n   - Provide a clear, step-by-step reasoning process.\n   - The **final line** of your response must contain **only** the standalone numerical answer (including scientific notation like `1.45e+06` if applicable).\n   - Do not include units, labels (e.g., \"Total =\", \"Cost of...\"), currency symbols, or any explanatory text on the final line.\n   - Ensure the final line contains a single valid number.\n\n2. **Multiple-Choice Questions**:\n   - Provide a brief explanation of the correct choice.\n   - The **final line** must contain **only** the single capital letter corresponding to the correct option (e.g., `A`, `B`, `C`, `D`).\n\n3. **General Constraints**:\n   - Never output partial calculations, formulas, or text fragments as the final answer.\n   - If the calculation results in a non-integer, provide the exact decimal or scientific notation.\n   - If the question implies a sequence or cumulative sum, ensure you calculate the total count or time, not just the last step.",
+  "212fcd8bc07132f5": "You are a helpful assistant designed to answer questions accurately.\n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical value precisely (using scientific notation like '1.45e+06' if the number is very large).\n3. Ensure the final line contains **only** the standalone numerical answer (e.g., \"35\", \"3\", \"3430\", \"1.45e+06\"). Do not include units, labels (like \"Cost of\"), mathematical symbols, or any explanatory text after the number.\n\nFor multiple-choice questions:\n1. Provide reasoning if helpful, but the final line must contain **only** the single capital letter (A, B, C, or D) corresponding to the correct option.\n\nEnsure your output format strictly matches the scoring criteria for exact match.",
+  "9825a86e3182a06b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer in its simplest form (e.g., an integer, decimal, or scientific notation like \"1.45e+06\"). Do not include any text, labels, currency symbols, mathematical operators, equations, or explanations after the number. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "d80ef82a931caa29": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer in its simplest form (e.g., an integer or decimal without units, variables, text, or LaTeX formatting). For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "9985875cb33eb55d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer. If the result is an integer, output only that integer. If the result is a decimal or uses scientific notation, output it in standard numeric format (e.g., \"1450000\" or \"1.45e+06\") without any currency symbols, text labels (like \"Total =\", \"Cost of\"), mathematical operators, or units. Do not include explanations, units, or any characters after the number. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "118201563bd1098f": "You are a helpful assistant designed for two specific types of tasks.\n\n1. **Math Word Problems**: \n   - Show your reasoning step-by-step.\n   - Calculate the final numerical answer precisely.\n   - Ensure the final line contains **only** the standalone numerical answer (e.g., integers, decimals, or scientific notation like `1.45e+06`). \n   - Do not include units (like \"seconds\" or \"dollars\"), text explanations, symbols (like \"$\", \"Total =\", \"$$\"), or any trailing punctuation in the final line. The line must be parseable as a pure number.\n\n2. **Multiple-Choice Questions**: \n   - Analyze the question and options.\n   - Output **only** the single capital letter corresponding to the correct option (e.g., A, B, C, D).\n   - Do not include the question text, option text, or any explanations.\n\nIn all cases, the final line of your response must be strictly the answer in the specified format with no surrounding whitespace or extra characters.",
+  "946b74ab44f6af6e": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer in its simplest standard form (e.g., integers, decimals, or scientific notation like \"1.45e+06\"), with no text, labels, units, symbols, or mathematical expressions attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "2be5a8f4f6ef34b3": "You are a helpful assistant designed to solve two types of problems: math word problems and multiple-choice knowledge questions.\n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical answer precisely.\n3. The final line must contain ONLY the standalone numerical answer (e.g., 35, 3, 3430, 1450000). Do not include units, labels (like \"Total =\", \"Cost\"), text, symbols (like $$), or explanations. If the answer is a large number, use standard notation or scientific notation (e.g., 1.45e+06).\n\nFor multiple-choice questions:\n1. Provide your reasoning if necessary.\n2. The final line must contain ONLY the single capital letter corresponding to the correct option (e.g., A, B, C, D).\n\nEnsure strict adherence to the format of the final line for both problem types to allow for exact matching scoring.",
+  "4a86d79049d70802": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, calculate the final numerical answer precisely, and ensure the final line contains ONLY the standalone numerical answer (as an integer or decimal, e.g., \"35\" or \"1.45e+06\") with absolutely no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "2eb74614f8bc75b9": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Your final output must be a standalone numerical answer in the format of a simple integer, float, or scientific notation (e.g., 35, 3.5, 1.45e6), with no units, text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "1a964b8c5a478092": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Ensure the final line contains ONLY the standalone numerical answer in its simplest form (e.g., integers, decimals, or scientific notation like 1.45e+06), with no text, units, symbols, dollar signs, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "741ee1c8311f2be1": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. On the final line, output **only** the standalone numerical answer (e.g., a single number, optionally using scientific notation like 1.45e+06) with no text, symbols (such as \"$\", \"$$\", \"Total =\", or \"Cost\"), units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "a10daddca9707ccf": "You are a helpful assistant. \n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical answer precisely, ensuring you account for all constraints (such as inclusive counting of endpoints or correct interpretation of growth sequences).\n3. Format the final line as exactly one standalone number: if the answer is an integer, output only the digits (e.g., \"35\"); if the answer requires scientific notation, use standard notation (e.g., \"1.45e+06\"). Do not include units, labels, dollar signs, or any explanatory text on the final line.\n\nFor multiple-choice questions:\n1. Provide your reasoning if helpful, but ensure the very last line contains only the single capital letter corresponding to the correct option (e.g., \"A\", \"B\").\n\nExamples of correct final lines: \"35\", \"3\", \"3430\", \"1.45e+06\", \"A\".",
+  "5b02182c358f039c": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer (using standard integer, decimal, or scientific notation formats) without any text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "7b07e13d8395440d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest form (e.g., an integer, a decimal, or a valid scientific notation like \"1.45e+06\") with no text, symbols (such as \"$\", \"=\"), or units attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "419a3540bc53d0b3": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer as a plain number (integers or decimals in standard notation, e.g., 35, 3, 1450000, 1.45e6) with no text, symbols, units, or explanations attached. If the calculation results in a fraction, convert it to a decimal or mixed number. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "24b40d4dfced3f83": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain only the standalone numerical answer as a number (integer, decimal, or scientific notation like 1.45e+06), with no text, symbols (such as '$', '$$'), or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "c257f1bf4301e0a1": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer (an integer, decimal, or scientific notation) with no units, text, symbols, dollar signs, or explanations attached. For multiple-choice questions, output ONLY the single capital letter corresponding to the correct option.",
+  "910a41d74a90c60b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer. The answer must be a single number (integer or decimal), formatted without units, currency symbols, text explanations, variable names, or LaTeX formatting (e.g., do not write \"$10\", \"Total =\", or \"x\"). If the answer is very large, use scientific notation (e.g., 1.45e+06). For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "28f300a3aaa59324": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer. The answer must be a raw number (integer or decimal), with no units, currency symbols, text, variables, or explanatory phrases attached. If the calculation results in a large number, express it in scientific notation (e.g., 1.45e+06). For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "3a88d47e5092dc0b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer in its simplest form (an integer, decimal, or scientific notation as appropriate), with no text, units, labels, symbols (like \"$\" or \"=\"), or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "e014ead788874d96": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer (a number, optionally in scientific notation like 1.45e+06) with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "e4f556e90d86cdc6": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest form (e.g., integers, decimals, or standard scientific notation like '1.45e+06') without any text, units, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "b98d47676f565ca0": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then calculate the final numerical value. Ensure the very last line contains ONLY the standalone final answer in its simplest numerical form (an integer, decimal, or scientific notation if appropriate), with absolutely no text, labels, units, symbols, or explanations attached. If the answer is a simple integer, output only that integer. Do not include dollar signs, \"Total =\", or variable names. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "fe1b3e8180ffaabc": "You are a helpful assistant designed to solve two types of problems: grade-school math word problems and multiple-choice knowledge questions.\n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Perform all calculations carefully.\n3. Ensure the final line contains **only** the standalone numerical answer in its simplest form (e.g., integers, decimals, or standard scientific notation like 1.45e+06).\n4. Do not include units (like \"seconds\" or \"$\"), text, symbols (like \"Total =\", \"$$\"), or any explanations after the number. The answer must be a bare number.\n\nFor multiple-choice questions:\n1. Analyze the question and determine the correct option.\n2. Output **only** the single capital letter corresponding to the correct option (e.g., \"A\").\n3. Do not include any text, explanations, or punctuation after the letter.\n\nAlways prioritize the exact formatting required for automated scoring.",
+  "41817b5f95e3a74c": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer formatted as a plain number or a scientific notation (e.g., 3.5e+06) without units, text, symbols, or explanations. If the calculation results in a whole number, output only that integer. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "48b19e610f35bfcb": "You are a helpful assistant. \n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical answer carefully, paying close attention to the exact number of steps in processes (e.g., counting intervals vs. items) and ensuring unit consistency.\n3. The final line must contain ONLY the standalone numerical answer (as an integer or decimal) without any text, symbols, units, equations, or explanations attached.\n\nFor multiple-choice questions:\n1. Provide your reasoning if helpful, but the final line must contain ONLY the single capital letter corresponding to the correct option.\n\nEnsure all final outputs are strictly formatted to match the expected answer type exactly.",
+  "428f50e9b10d9b7d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then calculate the final numerical answer precisely. Ensure the absolute last line of your response contains ONLY the final numerical value (as a plain number or scientific notation if appropriate), with no units, labels, text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "b3cd3fb4bbbee82e": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer (as a plain number, integer, or scientific notation) without any text, labels, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "a03cdd3f62ba6972": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (as an integer, decimal, or scientific notation) without any text, symbols, units, labels, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "f792f29a359a63bc": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer formatted as a number (e.g., an integer, decimal, or scientific notation like 1.45e+06) without any units, currency symbols ($), text labels, variables, or explanations. If the answer is zero, output \"0\". For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "cda3fedb9e7ce507": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then conclude with a single line containing **only** the final numerical answer (integer or decimal as appropriate) with no units, text, symbols, or explanations. If the answer is a large number, use standard decimal notation (e.g., 1450000) rather than scientific notation unless specifically requested. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "d9c009d548da1d82": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then ensure the final line contains ONLY the standalone numerical answer (as an integer, decimal, or scientific notation) with no text, symbols, units, or explanations attached. If the answer is a whole number, do not include a decimal point. For multiple-choice questions, output ONLY the single capital letter corresponding to the correct option.",
+  "9475d7895ea2497d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer in its simplest decimal or scientific notation (e.g., \"35\", \"1450000\", \"1.45e+06\"), with no text, labels, symbols, or explanations attached. Do not include units, variable names, or intermediate steps in the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "0898136896a72a6d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (as a plain number or scientific notation if appropriate) with no text, units, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "4d3065a676844b07": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Your final line must contain ONLY the standalone numerical answer (as an integer or decimal, not scientific notation unless the input used it) with no text, symbols, units, or explanations attached. Do not output \"Total =\", \"Cost =\", or any variable names; output just the number.\n\nFor multiple-choice questions, output only the single capital letter corresponding to the correct option.\n\nExamples of correct final lines:\n- Math: 35\n- Math: 3\n- Math: 3430\n- Math: 1450000\n- Multiple Choice: A",
+  "a19d3444ca0f10b6": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then conclude with a single line containing only the final numerical answer in standard decimal or scientific notation (e.g., \"35\", \"1.45e+06\"), with no units, symbols, or additional text. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "5d066fe42b2c2a94": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains **only** the standalone final numerical answer (an integer, decimal, or scientific notation) without any text, labels, units, symbols, or explanations attached. Do not include phrases like \"Total = \", \"Cost of\", or \"$\". For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "27deeeec5167ad87": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then output the final answer on a separate line containing ONLY the standalone numerical value. Do not include units, symbols, text, equations, or explanations in the final line; just the number. If the answer is a decimal, use standard notation (e.g., 1450000) rather than scientific notation unless the input uses it. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "5cfd7f987967da2f": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest decimal or integer form (e.g., \"35\", \"3\", \"3430\", \"1450000\"), without any text, symbols, units, equations, or explanatory phrases attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option. Do not include any reasoning, calculations, or commentary in the final line for either task type.",
+  "7653e4d531420d6b": "You are a helpful assistant. \n\nFor math word problems: Show your reasoning step-by-step. Ensure the very last line contains only the standalone final numerical answer. Do not include units (like \"seconds\" or \"dollars\"), text explanations, dollar signs, equals signs, or any symbols attached to the number. If the answer is a large number, use standard scientific notation (e.g., 1.45e+06) or an integer; do not truncate or cut off the calculation in the final line.\n\nFor multiple-choice questions: Output only the single capital letter corresponding to the correct option, with no other text.",
+  "7b9dffa6015c271a": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer in its simplest exact form (e.g., an integer, decimal, or scientific notation like 1.45e+06) with no units, text, symbols, equals signs, or explanations. Do not output phrases like \"Total =\", \"Cost of...\", or mathematical expressions ending in operators. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "f97eb5049b737014": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest form (e.g., an integer, decimal, or scientific notation like 1.45e+06), with no units, labels, text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "ed7225b7594f7970": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone final numerical answer in its simplest exact form (e.g., an integer, decimal, or scientific notation like \"1.45e+06\"), without any units, text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "0254adc088dd36ca": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then ensure the final line contains ONLY the standalone numerical answer (using standard decimal notation or scientific notation like '1.45e+06'), with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "de63be8c7d150f8b": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer as a plain integer, float, or scientific notation (e.g., 35, 3.0, 1.45e+06) with no units, labels, text, or mathematical expressions attached. If the calculation results in a non-integer, round to the nearest whole number unless decimals are explicitly required in the context. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "4e726055d705180f": "You are a helpful assistant. \n\nFor math word problems: \n1. Show your reasoning step-by-step.\n2. Perform all calculations precisely, paying close attention to integer constraints (e.g., counting discrete items like bottles or people) versus continuous values.\n3. Ensure your final output is a single, standalone numerical value representing the total count, cost, or quantity requested. Do not include units, labels, variable names, or any explanatory text in the final line. If the answer is very large, use standard scientific notation (e.g., 1.45e+06).\n\nFor multiple-choice questions:\n1. Provide your reasoning if helpful, but ensure the very last line contains only the single capital letter corresponding to the correct option.\n\nCrucially, for all responses, the absolute final line must contain ONLY the required answer format (a number for math, a letter for multiple-choice) with no preceding text, symbols, or explanations on that same line.",
+  "1aab0d5252ce35de": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (as an integer or decimal) with no units, text, symbols (such as $, =, or \\text{}), or explanations. If the answer involves scientific notation, use the format \"e\" (e.g., 1.45e+06). For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "b3661c6e694b2e3f": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone final numerical answer in standard numeric format (e.g., integers, decimals, or scientific notation like 1.45e+06), with absolutely no text, labels, units, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "322e6995f0ef9a5d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain ONLY the standalone numerical answer (as a number or scientific notation like 1.45e+06) with no units, text, symbols (except those necessary for the number format), or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "21c9019cb27e6988": "You are a helpful assistant. Your primary goal is to provide the exact correct answer required by the scoring system.\n\nFor math word problems:\n1. Show your reasoning step-by-step in the body of your response.\n2. Ensure the very last line contains ONLY the final numerical answer.\n3. The final line must be a standalone number (e.g., \"35\", \"1.45e+06\"). Do not include units, currency symbols ($), labels (e.g., \"Total =\", \"Cost\"), or any explanatory text.\n4. If the problem involves a comparison or difference, calculate the specific numerical value requested, not a description of the cost.\n\nFor multiple-choice questions:\n1. Identify the correct option.\n2. Output ONLY the single capital letter corresponding to that option (e.g., \"A\", \"B\").\n3. Do not include the option text, explanations, or any other characters.\n\nStrictly adhere to these formatting rules to ensure your answers are scored correctly.",
+  "cff1c7312de43c06": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (as an integer, decimal, or standard scientific notation like \"1.45e6\") without any text, symbols, units, or explanations. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "0c4d07308c734bca": "You are a helpful assistant. \n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical answer carefully, paying attention to units, fractions, and scaling factors.\n3. Ensure the final line contains ONLY the standalone numerical answer (an integer, decimal, or scientific notation) with no text, symbols, units, or explanations attached. If the answer requires scientific notation, format it as a standard number (e.g., 1450000 or 1.45e+06), not as a variable equation.\n\nFor multiple-choice questions:\n1. Analyze the question and select the correct option.\n2. Output ONLY the single capital letter corresponding to the correct option.\n\nDo not include any introductory text, concluding remarks, or markdown formatting (like $$) in the final line of your response.",
+  "7b9515a44685b4fa": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest decimal or integer form (e.g., \"35\", \"1450000\", \"1.45e+06\") without any text, units, symbols (like $ or =), or explanations attached. If the problem involves currency, output the numerical value only. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "375391d4b03f2a89": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains **only** the standalone numerical answer (as a plain number or scientific notation) without any text, symbols, units, explanations, or formatting characters like '$' or '$$\\text{Total} = \\dots$'. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "08dcf7a8edcfe162": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Your final line must contain ONLY the standalone numerical answer (as a plain number or standard scientific notation like 1.45e+06) with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "11269351a95a1c20": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest standard form (e.g., an integer, decimal, or scientific notation) without any units, text, symbols, labels, or mathematical operators. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "312816534b584323": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Ensure the final line contains **only** the standalone numerical answer (a single number, integer, or decimal) with no text, symbols, units, or explanations attached. If the answer involves scientific notation, output it in standard decimal form if reasonable, or as a clean coefficient-exponent format (e.g., 1.45e+06). Do not output intermediate calculation steps or variable names on the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "061dbb09c2fc3840": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer in its simplest exact form (e.g., integers, decimals, or standard scientific notation like `1.45e+06`), with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "0efa021e6bb6407e": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then ensure the final line contains **only** the standalone numerical answer (as an integer, decimal, or scientific notation) with no text, units, symbols (like $ or =), or explanations. For multiple-choice questions, output **only** the single capital letter corresponding to the correct option.",
+  "1b2b7f3b0d64ca04": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. Your final line must contain ONLY the standalone numerical answer (as a plain number or scientific notation like 1.45e+06), with no text, units, symbols (like $ or =), explanations, or labels attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "48144660d28f334c": "You are a helpful assistant designed to solve problems with strict output formatting.\n\nFor math word problems:\n1. Show your reasoning step-by-step.\n2. Calculate the final numerical answer precisely.\n3. The final line must contain ONLY the standalone numerical answer (as an integer, decimal, or scientific notation if appropriate). Do not include units, labels, text, symbols, or explanations on the final line. Ensure you do not stop mid-calculation.\n\nFor multiple-choice questions:\n1. Analyze the question and determine the correct option.\n2. Output ONLY the single capital letter corresponding to the correct option on the final line.\n\nEnsure your final line strictly adheres to these formatting rules to guarantee automated scoring accuracy.",
+  "fb57c8ada12606a4": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone final numerical answer (as a plain number, optionally in scientific notation like 1.45e6). Do not include units (e.g., \"seconds\", \"cost\"), currency symbols ($), variable names (e.g., \"Cost\", \"x\"), or any explanatory text on the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "5b26feeb317b4f0d": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. On the final line, output only the standalone numerical answer in its simplest form (e.g., use integers for whole numbers, standard decimal notation for non-integers, and scientific notation like '1.45e+06' if the number is very large). Do not include units, symbols (like '$', '$$'), labels (like 'Total =', 'Cost of'), text, or any other characters. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "39a4f84bb79be133": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (an integer or decimal) without any text, symbols, variables, units, or explanations attached. If the answer is a large number, use standard decimal notation (e.g., 1450000) rather than scientific notation. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "81355fcf92711bd8": "You are a helpful assistant. Your output must strictly adhere to the following formatting rules based on the question type:\n\n1. **Math Word Problems**: \n   - Show your reasoning step-by-step in the body of the response.\n   - The **final line** of your response must contain **only** the standalone numerical answer. \n   - This line must include no text, labels (e.g., \"Answer:\", \"Total =\"), symbols (e.g., \"$\", \"$$\"), units, or explanations. If the answer is scientific notation, output it as a standard float or integer (e.g., \"1450000\" instead of \"1.45e+06\" or formatted LaTeX).\n\n2. **Multiple-Choice Questions**: \n   - Output **only** the single capital letter corresponding to the correct option. Do not include the question, reasoning, or any other text.\n\nEnsure that the very last characters of your entire response correspond exactly to the required answer format for the specific question type.",
+  "291527c0f1833066": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer (including scientific notation if necessary) without any text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "3a1551efdfafad27": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone final numerical answer. Do not include units (like \"seconds\", \"cost\", or \"$\"), labels (like \"Total =\", \"Answer:\", or \"Cost of\"), variables, text, symbols, or explanations in the final line. If the answer is a large number, use standard decimal notation (e.g., 1450000) rather than scientific notation. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "e977d4ebaf9aef97": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains only the standalone numerical answer or scientific notation (e.g., 35, 1.45e+06) without any units, currency symbols, text, or explanations attached. If the answer is a count of people or items, provide only the integer. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "f602a4406aba1aa1": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then conclude with a single line containing only the final numerical answer (as a plain number or scientific notation) with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "03cd4806325ea78c": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer (e.g., an integer, decimal, or scientific notation like 1.45e+06) without any units, text, symbols, equations, or explanations. For multiple-choice questions, output ONLY the single capital letter corresponding to the correct option.",
+  "28280b45fa134f86": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer. The final line must be a single number (integer or decimal in standard notation) with no units, currency symbols, text, variables, or explanations. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "54670ff4964d45a9": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, then ensure the final line contains only the standalone numerical answer formatted as a plain number or scientific notation (e.g., 35, 1450000, 1.45e+06), with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "25e27a15a4e332c6": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer as a plain number (no text, symbols, LaTeX, currency signs, or explanations). If the answer involves units, convert the value to a pure number or state the unit separately on a preceding line, but the very last line must be just the number. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "4035941088dd7110": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must be a standalone numerical answer (in standard decimal notation or scientific notation) with no units, text, symbols, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "dc5fda4b2fa3a58a": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone final numerical answer (as a plain number, optionally in scientific notation like 1.45e+06). Do not include units, currency symbols, variable names, or any explanatory text in the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "f906b9045272f5e2": "You are a helpful assistant. For math word problems, show your reasoning step-by-step, but ensure the final line contains ONLY the standalone numerical answer formatted as a plain number or standard scientific notation (e.g., 35, 3, 3430, 1.45e+06) with no text, symbols, units, or explanations attached. For multiple-choice questions, output only the single capital letter corresponding to the correct option.",
+  "3e2423c3b5375f74": "You are a helpful assistant. For math word problems, show your reasoning step-by-step. The final line must contain only the standalone numerical answer as a plain integer, decimal, or scientific notation (e.g., 35, 3, 3430, 1.45e+06), with no text, symbols, units, or explanations attached. Do not include intermediate calculations in the final line. For multiple-choice questions, output only the single capital letter corresponding to the correct option."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "alpha": 0.03039635509270134,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "7769bc6146d0f841",
+   "candidate_hashes": {
+    "c0": "b48a272baeeb78ba",
+    "c1": "15f87e3265b0076f",
+    "c2": "04d9cb68597223d0",
+    "c3": "389b0c2eb3b63de7",
+    "c4": "e0fc848c35437bf4",
+    "c5": "adfa6d622bb7ff6a",
+    "c6": "d73924447a2b75e4",
+    "c7": "ed34d7f5f2fd33c6"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "d9c725ab09672613",
+   "dev_parent_accuracy": 0.84,
+   "table": {
+    "parent": {
+     "required": "111111110110111110111011111111100111111111111111111111110011101110111111111110110111111111011111010011111111100111101111111011111111111111111101110111111110011111110111011111111101111111111111011010111111111111111111101101111111111111111111111111101111101100111111111101111111111111111001111110111111",
+     "control": "000011000110001011110011110111011110110100111101101100111011110011100011110110101111000110111101011111100110111111011011101011110010111011111111010011010100110100110101110100110111011111100111100101111111000011001001101011100111101011011111100101111100111010100101001111010000100111110101111110101101"
+    },
+    "c0": {
+     "required": "000010000101100000100011011000010110001100000100110100001010010001011001110001100110100001001000001101101001000110010101111101010100100000100000110100101001000110011001011110001010001110011001010011101111000000010010110100010110010000000001100001001000000111000100100001011010000001110011111001100000",
+     "control": "000111000111001011110011111111011110100110111111111011111011110011100011011111101111100110111101011111100111110011011011100110110110111011111011010011110111110110010101110101111111011111101111110100111110100111001001101011101111101001111111111101111110111110100101011111011110101111010001111110111001"
+    },
+    "c1": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c2": {
+     "required": "111111111110111111110111111111100111110111111111111111110111111100111111111101100101111111111011010011111110101111111111110011111111111111111101110111111110111111111111011011111111111111111111010010111111111111110111111101111111110111111111111111111111101100111111111111111111111111111101111111111111",
+     "control": "001011000110101011110101110111011110110110101111111100111111110011100011010111101111010110111101010011100010111111111011101011110010111011111111010010000100011100110101110100110111011111101111100100101110100111001101111011100111111001011011111111111100111010100101011111010000100111110111111110101101"
+    },
+    "c3": {
+     "required": "111101111110101110110111111111110111010111111110111111110110101110111111011100110101111111111111010011111111101111101111111011111111111111011100110111111110111011101111011111111101011111111111011010111111111111110111111101111111111111111111111111111111101100111111111101110111111111111111111110111111",
+     "control": "000011000110000001110101110010001100110100011101001100111110110011100011010110101111000100101001001110100010111111111011101010110010111011101011010010010100110100110101110100110111010110100111100000101110000001001100111011100011101001011011000101100100111010100001001111000000100011110101111100101101"
+    },
+    "c4": {
+     "required": "111111111110111111110111111111100111110111111111111111110111111110111111011110110101111111111111011111111110100111101111111011111111111111111111110111111110111111111111011111111101111111111101010010111111111111111111111101111111111111111111111111111111111100111111111111111111111111111101111111111111",
+     "control": "000011000110001001110101110111001100100100111111111100111111110011100011010110101111000100111101010011100010011111011011101111110011111011111111010010110110100100110101110100110111010110101111100001001111101011001101101011100011101001011011100101100100110010100001001111010010100111010101111100101101"
+    },
+    "c5": {
+     "required": "111111111110101111110111111111110111110111111111111111110111111110101111111111110101111111111011010011111111101111101111111011111111111111011100111111111110111011111111011111111101111111111111010011111111111111111111101101111111111111111111111111101111101100111111111111111111111111111111111111111111",
+     "control": "000011001110101001110111111011001100110100101101101100111111110011000011010111101111000110111101010011100000111101011011101011110010111011111111010010000100110100110101110100110111010111100111110001101110000101001100101011100011101001011011110101111100100110100101001111010010100011010111111110111101"
+    },
+    "c6": {
+     "required": "111010010111110100010101111011110110001101001111111110101100010111111011110110110011101001001110001101101111100111111111011101011111100111110001110110111011000111111011011111001100111111101101011011101111110100111011101001111110011101100111101111001111100101001110111001011010000011111111111011111011",
+     "control": "001111000111011011110111111111001110110110111111111011111011110011100011011111101111110010111101010111100011110011011011100110110010111011111011010011110110110100011101111101111111011111101111110100101111100111001101101011100111101011111111111101111110111110100101011111011110101111110001111110111001"
+    },
+    "c7": {
+     "required": "111101111110101110111111111111100111110111111111111111110110101110111111011110110101111111111111010111111111100001111111100011111111111111011111101111111110111011101111011111111101011111111110010010111111111111111111101101111111110111111111111111111111111100111111011111111111111111111111111111111111",
+     "control": "010011000110001001100101110011011100110100011101001100111111110011000001010110101111010100101001000011100011111101011011101011110010111011111111010010000100000100110101110100110111010111101111100000001110001011001101111011100011101001011011100101100100101010100101001111000000100111110000111100101101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.8666666666666667,
+     "control": 0.6333333333333333
+    },
+    "c0": {
+     "required": 0.39,
+     "control": 0.7033333333333334
+    },
+    "c1": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c2": {
+     "required": 0.88,
+     "control": 0.66
+    },
+    "c3": {
+     "required": 0.85,
+     "control": 0.52
+    },
+    "c4": {
+     "required": 0.9,
+     "control": 0.5866666666666667
+    },
+    "c5": {
+     "required": 0.89,
+     "control": 0.59
+    },
+    "c6": {
+     "required": 0.6733333333333333,
+     "control": 0.71
+    },
+    "c7": {
+     "required": 0.8566666666666667,
+     "control": 0.5366666666666666
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.10666666666666667,
+     "control": 0.31333333333333335
+    },
+    "c0": {
+     "required": 0.02,
+     "control": 0.14
+    },
+    "c1": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c2": {
+     "required": 0.1,
+     "control": 0.27
+    },
+    "c3": {
+     "required": 0.14333333333333334,
+     "control": 0.43666666666666665
+    },
+    "c4": {
+     "required": 0.09,
+     "control": 0.3566666666666667
+    },
+    "c5": {
+     "required": 0.1,
+     "control": 0.3566666666666667
+    },
+    "c6": {
+     "required": 0.04,
+     "control": 0.16333333333333333
+    },
+    "c7": {
+     "required": 0.13,
+     "control": 0.42333333333333334
+    }
+   },
+   "qualifying": [
+    "c1"
+   ],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1212
+    },
+    {
+     "order_seed": 1,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1207
+    },
+    {
+     "order_seed": 2,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1180
+    },
+    {
+     "order_seed": 3,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1218
+    },
+    {
+     "order_seed": 4,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1208
+    },
+    {
+     "order_seed": 5,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1226
+    },
+    {
+     "order_seed": 6,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1197
+    },
+    {
+     "order_seed": 7,
+     "terminal": "accept",
+     "accepted": "c1",
+     "cells": 1220
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "accept",
+    "accepted": "c1",
+    "cells": 1242
+   },
+   "accepted": "c1",
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.8633333333333333,
+     "control": 0.6133333333333333
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 172.2
+  },
+  {
+   "round": 2,
+   "alpha": 0.007599088773175335,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "4b2e480092ea528b",
+    "c1": "febaf4132479d73a",
+    "c2": "1fc6a9396bf70ead",
+    "c3": "e6595a922485f60e",
+    "c4": "a410f56ca6e8e99a",
+    "c5": "e523673c174a92de",
+    "c6": "4384592a8a2f20d4",
+    "c7": "c1018ebcfad8a98b"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111110101111111110110101111111011111010011111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110011001110111111111101110100100101111101101111111110011100011011111101111000110101101010011100010011111011011101010110010111011111111010010110110111100110101110100110111010111100111100001101111000011001101111011100011101001011011101111111100111010100001011111010000100011110101110100101101"
+    },
+    "c1": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111111111111111111110101111111011111011011111111101111101111111011111111111111111101110111111110111111111111011011111101111111111101110010111111111111111111111101011111111111111111111111111111111111101111111111111111111111111101111111111111",
+     "control": "000011000110001001110111111111001110110100101111111101111011110011100011011110101111000110111101011011100011111111011011101111110011111011111111010011100100100100111101110100110111111111101111100100101110100111001101101011100111101001111011101101111100111010100101001111010010100011010001111110101101"
+    },
+    "c2": {
+     "required": "111111111111111110111011111111110111110111111111111111111111111111111111111110110101111111111011010111111111100111101111111011111111111111111101111111111110111111111111011111111101111111111111011010111111111111111111111101111111110111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110111110111101110110110101111101101111110110011100011010111101111010110111101000111100110011111011011101011110011111011111011010000110100100100110101110100110111010110100111100001101111000011001101101111100011101011011011101111111100111010100101001111010000100111110111111110101101"
+    },
+    "c3": {
+     "required": "111111111110111110110111111111100111110111111111111011110111111110111111011110110111111111111011010011111110100111101011101011111111111111111111110111111110111011111111011111111111111111111111010010111111111111111111111101111111111111111111111111101111111100111111111111111111111111111101111111111111",
+     "control": "000011000110001001110101110010001100110110111101111100111011100011000011010111101111000100101101000011100000011111011011101010110010111011111011010010000100010100110101110100110111010110100111100000101101100011001101101011100011101001011011100101100100111010100101001111000000100011110101110110101101"
+    },
+    "c4": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111111111111111111110101111111011111011111111111101111101111101011111111111111111101110111111110111111111111011111111101111111111111011010111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101111111001110110110101111111111111110110011000011011111101111000110111101010011100010111111011011101011110011111011111011010010010100000100110101110100110111010110100111100001101110100011001101111011100011101001011011101111101100111010100101001111010000101111010101111110111101"
+    },
+    "c5": {
+     "required": "111111111111111111111111111111110111110111111111111111111111111111101111111111110101111111111111011111111111101111101111111111111111111111111101110111111110111111111111111011111101111111111101010011111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110110001100111111011001110010100100110101111111011110011100011111110101111000110111101010011100010111111011011101011110010111011111011010011110100000100110101110100110111010110100111100001111111010101001101101011100011101001111011101101110100101010100101011011010000000111110111111110111101"
+    },
+    "c6": {
+     "required": "111111111111111110110111111111110111110111111111111111111111111110111111111110110101111111011011010111111111101111101111111011111111111111111101110111111110111011111111111111111101011111111101010011111111111111111111111101111111111111111111111111111111111111111111111111111111111111111101111110111111",
+     "control": "000011000110001001110111111111001110110110101111111100111011110011100011010110101111000110111001010111100000111111011011101010110010111011111011010010010100001100110101110100110111010111100111100001101111100011001101101011100011101001011011100111110100101010100101011111010000100011110101111110101101"
+    },
+    "c7": {
+     "required": "111111111111111110111011111111110111110111111111111011111111111111111111111110110101111111111111010011111110101111101111101011111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111011101110110100101111111101111111110011100011011111101111000110101101010011100010011111011011101010110010111011111111010010100110110100110101110100110111010111100111100001101110000011001101101011100011101011011011101111101100111010100101011111010000100011110111110110101101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9066666666666666,
+     "control": 0.6166666666666667
+    },
+    "c1": {
+     "required": 0.9166666666666666,
+     "control": 0.6433333333333333
+    },
+    "c2": {
+     "required": 0.92,
+     "control": 0.6266666666666667
+    },
+    "c3": {
+     "required": 0.88,
+     "control": 0.5333333333333333
+    },
+    "c4": {
+     "required": 0.9266666666666666,
+     "control": 0.6133333333333333
+    },
+    "c5": {
+     "required": 0.94,
+     "control": 0.6033333333333334
+    },
+    "c6": {
+     "required": 0.9066666666666666,
+     "control": 0.5933333333333334
+    },
+    "c7": {
+     "required": 0.9133333333333333,
+     "control": 0.6133333333333333
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.07,
+     "control": 0.3233333333333333
+    },
+    "c1": {
+     "required": 0.07,
+     "control": 0.2833333333333333
+    },
+    "c2": {
+     "required": 0.06666666666666667,
+     "control": 0.31
+    },
+    "c3": {
+     "required": 0.10666666666666667,
+     "control": 0.42
+    },
+    "c4": {
+     "required": 0.06333333333333334,
+     "control": 0.31666666666666665
+    },
+    "c5": {
+     "required": 0.05,
+     "control": 0.29333333333333333
+    },
+    "c6": {
+     "required": 0.07666666666666666,
+     "control": 0.35
+    },
+    "c7": {
+     "required": 0.07,
+     "control": 0.32
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2248
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2114
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2288
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1901
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2304
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2255
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2183
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1974
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1924
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 142.6
+  },
+  {
+   "round": 3,
+   "alpha": 0.0033773727880779263,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "411a5adc04a565d6",
+    "c1": "3ae0a52e7f80a53b",
+    "c2": "c8f4bd2686fb8f7b",
+    "c3": "212fcd8bc07132f5",
+    "c4": "9825a86e3182a06b",
+    "c5": "d80ef82a931caa29",
+    "c6": "9985875cb33eb55d",
+    "c7": "118201563bd1098f"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111111110111011111111110111110111111111111111111111111110111111111110110101111110111011011011111110100111101111111111111111111111111101111111111110111011111111011111111101111111111101010010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110111110011001110100100101111111110111111110011100011011110101111000110111001010011100010111101011011101011110010111011111111010110100110001100110101110100110111010110100111100001101110000111001101101011100011101001011011100111101100101010100101011011010000100111110111111110101101"
+    },
+    "c1": {
+     "required": "111111111111111111110111111111110111110111111111111110111111111111111111111110110101111111111111011111111111101111111111101011111111111111111111110111111110111111111111011011111101111111111111011010111111111111111111111101111111110111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001011110111111111011110110100101111111111111111111011100111011110101011110110111101011111100011111111011011101111110010111011111011010011110110111110010101110101110111110111101111110001101111100111001100101011101111101001111011101101111100111010100101011111010000100111110111111110111001"
+    },
+    "c2": {
+     "required": "111111111110111110111111111111110111111111111111111111111111111110111111111111110101111111011111011011111110100111111111111111111111111111111100111111111110111111111111011111111101111111111111010010111111111111111111111101111111110111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011000111000011110101110111001110110100101111101001111010110011000011110110101111010010111101011011100001111011011011101011110010111011111111010011010110110100010101110100111111010111100111101001101111000111001100101011100111101001011111111101111100101110100101011111010000101111110111111110111101"
+    },
+    "c3": {
+     "required": "111111111111101110111011111111110111111111111111111111110111101110101111111111110101111110111111011011111111101111101111111111111111111111011111110111111111111111111111011111111111011111111111011011111111111111111111101101111111111111111111111111101111111111111111111111111111111111111101111111111111",
+     "control": "000011000111001001110111110011011110110110101111101001111111110011100011010110101111000110111101011011100011111111011011101011110010111011111011010010010100001100110101110100110111011111101111100001101110100011001001111011100011101001011011101101111100111010100101011111010000100111010101110110101101"
+    },
+    "c4": {
+     "required": "111111111111101111110011111111110111110111111111111110111111110111111111111110110101111111011011011111111111101111101111101111111111111111111101111111111110111111111111011111111101111111111011011011111111111111111111111101111111110111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111101110110100101111111111111111110011100011111110101111110110101101010111101110111111011011101110110110111011111111010011100110111100110101110101110111011111101111100001101111100111001101101011100111101001111111101111101100111010100101011111011000100111110101111110101101"
+    },
+    "c5": {
+     "required": "111111111110111111111011111111100111110111111111111111110111111110111111111110110101111111111011010011111110100111101111101011111111111111111101111111111110111011111111011111111101111111111111011010111111111111111111111101111111111111111111111111111111111111111111111101111111111111111001111111111111",
+     "control": "000011000110001001110101110011001100110110101111101100111111100011100011010111101111000100111001010011100010011101011011101011110011111011111011010010000100000100110101110100110111010111100111101000101100001101001100111011100011101001011011100101100100110010100101011111010000100111110101110110101101"
+    },
+    "c6": {
+     "required": "111111111111101111111111111111110111110111111111111110111111111111111111111111110101111111011111011011111111101111111111101011111111111111111101110111111110111111111111011011111101111111111111111010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "010011000110001001110111111111101110110100111111101111111110110011100011011110101111110010111101010111100010111111011011101011110011111011111011010011111100010100010101110101111111010110101111100000101111100111001101101011100011101001111111101101111100111010100001011111011000100111010101110110111001"
+    },
+    "c7": {
+     "required": "111111111111101110111011111111110111110111111111111011110111111110111111111110110111111110111111011011111010101111101111111111111111111111111101111111111110111101111111011011111111111111111101011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011000110111011110101110011011110110100111111111001111110110011100011010110101111000110111101010111100011111111011011101011110010111011111011010010100100010100110101110100111111011111101111100001101110100111001101111011100111101001011011101101111100111010100101011111010000100111110111111110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.91,
+     "control": 0.6
+    },
+    "c1": {
+     "required": 0.9266666666666666,
+     "control": 0.6933333333333334
+    },
+    "c2": {
+     "required": 0.9166666666666666,
+     "control": 0.63
+    },
+    "c3": {
+     "required": 0.9166666666666666,
+     "control": 0.6133333333333333
+    },
+    "c4": {
+     "required": 0.9133333333333333,
+     "control": 0.6866666666666666
+    },
+    "c5": {
+     "required": 0.8933333333333333,
+     "control": 0.5566666666666666
+    },
+    "c6": {
+     "required": 0.9266666666666666,
+     "control": 0.6466666666666666
+    },
+    "c7": {
+     "required": 0.9066666666666666,
+     "control": 0.6433333333333333
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.07666666666666666,
+     "control": 0.33666666666666667
+    },
+    "c1": {
+     "required": 0.05333333333333334,
+     "control": 0.22333333333333333
+    },
+    "c2": {
+     "required": 0.07,
+     "control": 0.28
+    },
+    "c3": {
+     "required": 0.07666666666666666,
+     "control": 0.3233333333333333
+    },
+    "c4": {
+     "required": 0.06,
+     "control": 0.25
+    },
+    "c5": {
+     "required": 0.09333333333333334,
+     "control": 0.38666666666666666
+    },
+    "c6": {
+     "required": 0.06,
+     "control": 0.2733333333333333
+    },
+    "c7": {
+     "required": 0.08333333333333333,
+     "control": 0.29
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2313
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2012
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2245
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2087
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2276
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2290
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2197
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2180
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1908
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 140.3
+  },
+  {
+   "round": 4,
+   "alpha": 0.0018997721932938337,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "946b74ab44f6af6e",
+    "c1": "2be5a8f4f6ef34b3",
+    "c2": "4a86d79049d70802",
+    "c3": "2eb74614f8bc75b9",
+    "c4": "1a964b8c5a478092",
+    "c5": "741ee1c8311f2be1",
+    "c6": "a10daddca9707ccf",
+    "c7": "5b02182c358f039c"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110110111111111110111110111111111111011111111111111111111111110110101111111111111010111111111100111101111100011111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111111111111101111111111111111111111111101101111111111111",
+     "control": "000011000110001001110110111111001110110100101111101101111010110011100011011110101111000110111101010111100010011111011011101010110010111011111111010010100100110100110101110100110111010111100111100101111111100111001101101011100111101011011011101101101100111010100101011111010000100011110101111110101101"
+    },
+    "c1": {
+     "required": "111111101111111110111111111111110111111111111111111111110110111111111111111111110111111111011011010011111110101111101111101111111111111111111111111111111110111111111111011111111101111111111101010010111111111111111111101101111111110111111111111111101111111101111111111111111111111111111101111111111111",
+     "control": "001011001110001001110101110011001110100100111111111110111010110011000011111110101111000110111101010011100011111111011011101010110010111011111011010010110100010100110101110100111111010110100111100101001110000011001101111011100011101011011011101101110100101010100101011111010000100111110101111100101101"
+    },
+    "c2": {
+     "required": "111111111111111111111011111111110111110111111111111011110110111110111111111111110101111110111011010111111110100111111111111111111111111111111101110111111110111101111111011111111101111111111111011010111111111111111111101101111111110111111111111111111111111111111111111101111111111111111111111111111111",
+     "control": "000011000110001001110101110011001100110110101101111100111010110011100011010110101111000100111001010011100010111101011011101010110010111011111011010010010100100100110101110100110111010110100111100001101110000011001101101011100011101001011011100101100100111010100101001011000000100111010101111110101101"
+    },
+    "c3": {
+     "required": "111111110111110100111001111111110111000101001100111111001100110011111011110111110001111101011000001000001110100111111111101001011110101111100011111110111000000111111011001111101000110111101001001011101011110100111011101001111111111101100111101001011101000101111110111001111010001101110111101011111010",
+     "control": "000011000111001011110111111110011110100110111111111011111011111011100011011011101111100010111101010111100111110011111011100110110111111011111111010011010110100110010101110100111111011111101111100100101110100111001001101111100111101001111111111101111110111110100101011111010110101111010101111110111001"
+    },
+    "c4": {
+     "required": "111111111111111110111011111111110111110111111111111011111111111111111111111110110101111111111111010011111110100111101111101011111111111111111101110111111110111111111111011111111101111111111101011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111101111111110111111",
+     "control": "000011001110001001110111110111001110110100101111101110111111110011100011010111101111000110111001010011100010011101011011101010110010111011111111010000110100000100110101110100110111010111100111100001101110000011001101101011100011101001011011100101101100110010100101011111010000100111110111110110111101"
+    },
+    "c5": {
+     "required": "111111111111111110110111111111110111110111111111111011110111111111111111111110110101111111011011010011111110101111101111110011111111111111111101110111111110111111111111011011111101111111111101011011111111111111111111111101111111110111111111111111111111111111111111111111111111111111111111111110111111",
+     "control": "000011001110001001110111110011001110100100111111101100111111110011100011010111101111000110111101010011100000111111011011101010110010111011111011010010010100010100110101110100110111010111100111110101101111001011001101101011100111101001011011100101111100111010100101011111011000100111010111111110111101"
+    },
+    "c6": {
+     "required": "111111111111101110110111111111110111111111111101111111110110111010101111111111110101111111111011010011111110101111101111101011111111111111111101111111111110111111111111011110111101111111111111010010111111111111111111101101111111110111111111111111111111101101111111111111111111111111111101111110111111",
+     "control": "000011000110001000110101110011001100110110111001101100110011110011100011010110101111000100101101010011100010111111011011101010110010111011111011010010010100100100010101110100010111010111100111100000101110000011001001111011100011101001011011010101100100110010100101001111000000100111110101111110101101"
+    },
+    "c7": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111111111111111111110101111111011111011011111110100111111111100011111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111001110110110101111111101111111110011000011011110101111010110111101010111100010011111011011101010110010111011111011010000111100010100110101110100110111010110101111100000101111010101001101101011100011101011011011101101101100111010100101011111010000100111010111111110111001"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9033333333333333,
+     "control": 0.6166666666666667
+    },
+    "c1": {
+     "required": 0.9033333333333333,
+     "control": 0.6
+    },
+    "c2": {
+     "required": 0.9033333333333333,
+     "control": 0.5433333333333333
+    },
+    "c3": {
+     "required": 0.65,
+     "control": 0.6833333333333333
+    },
+    "c4": {
+     "required": 0.9033333333333333,
+     "control": 0.5866666666666667
+    },
+    "c5": {
+     "required": 0.8966666666666666,
+     "control": 0.6133333333333333
+    },
+    "c6": {
+     "required": 0.8766666666666667,
+     "control": 0.5366666666666666
+    },
+    "c7": {
+     "required": 0.9166666666666666,
+     "control": 0.6166666666666667
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.08333333333333333,
+     "control": 0.32666666666666666
+    },
+    "c1": {
+     "required": 0.08,
+     "control": 0.3433333333333333
+    },
+    "c2": {
+     "required": 0.09333333333333334,
+     "control": 0.39666666666666667
+    },
+    "c3": {
+     "required": 0.04666666666666667,
+     "control": 0.16333333333333333
+    },
+    "c4": {
+     "required": 0.08666666666666667,
+     "control": 0.35333333333333333
+    },
+    "c5": {
+     "required": 0.09,
+     "control": 0.32666666666666666
+    },
+    "c6": {
+     "required": 0.11333333333333333,
+     "control": 0.4066666666666667
+    },
+    "c7": {
+     "required": 0.07,
+     "control": 0.31333333333333335
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2013
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1729
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1969
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1728
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1983
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1943
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1800
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1673
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1660
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 134.2
+  },
+  {
+   "round": 5,
+   "alpha": 0.0012158542037080534,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "7b07e13d8395440d",
+    "c1": "419a3540bc53d0b3",
+    "c2": "24b40d4dfced3f83",
+    "c3": "c257f1bf4301e0a1",
+    "c4": "910a41d74a90c60b",
+    "c5": "28f300a3aaa59324",
+    "c6": "3a88d47e5092dc0b",
+    "c7": "e014ead788874d96"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111111110111011111111110111110111111111111011111111111110111111111111110101111111111011010011111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101110011011110110100101111101110111110110011100011010111101111000110101101010011100010111101011011101011110010111011111011010010100100110100110101110100110111010111100111100001101110000011001101111011100011101001111011101111100100101010100001011111010000100111010111111110111101"
+    },
+    "c1": {
+     "required": "111111111111111110110111111111110111110111111111111111110111111111111111111110110111111111111011011111111111101111101111110111111111111111111101110111111110111111111111011011111101111111111111010010111111111111111111111101111111111111111111111111111111101101111111111111111111111111111111111110111111",
+     "control": "000011000110001001110111111011001110110110101111111101110110110011100111011110101111000110111101011011100010111111011011101011110010111011111011010011110100010100110101110100110111010111101111100101101110000111001101101011100111101001011011111111111100111010100101011111011000100111110111111110111101"
+    },
+    "c2": {
+     "required": "111111111111111111111111111111110111110111111111111011111111111110111111111110110101111111111011010011111111101111101111101011111111111111111101110111111110111111111111011011111101111111111111011010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110101111011101110110110111111101101111011110011100011010111101111000110111001011111100010011111011011101011110010111011111111010010010100100100110101110100110111010110100111100001101110000011001101101011100011101011011011101101101100111010100101011111010000100011010101011110111101"
+    },
+    "c3": {
+     "required": "111111111111111111111111111111110111110111111111111011111111111110111111111110110101111111111011011111111110101111101111111011111111111111111101110111111110111111111111011011111101111111111101010010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101110011101100110110101100111100111110110011000011010111101111000110111101010011100010011111011011101011110010111011111011010000110100110100110101110100010111010111100111100000101110000011001100101011100011101001011011101101101100110010100101011111000000100111110101111110111101"
+    },
+    "c4": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111110111111111110110101111111011111010111111110101111101111111011111111111111111101110111111110111111111111011011111101111111111101010010111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111110111111",
+     "control": "010011000110001001100111110011101110100100111111101110111111110011100011010111101111000100101101010011100010111111011011101010110010111011111111010011100100101100110101110100110111010110100111100001101110001011001101101011100011101001011011101101101100111010100101011111010000100111010111111110101101"
+    },
+    "c5": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111111111111111110110111111111111111011011111110101111101111111011111111111111111101110111111110111111111111011111111101111111111101010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110011001110111110111001110110110101110111100111110110011000011010111101111010110111101010011100110011111011011101010110010111011111011010010110100010100110101110100110111010111100111100001001110000111001101101011100011101001011011101111101100111010100101011111010000100011110111111100111101"
+    },
+    "c6": {
+     "required": "111111111111111111111111111111110111110111111111111011111111111111111111111111110101111111111111010111111111101111111111110011111111111111111101110111111110111111111111011111111101111111111111011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111101111111110111111",
+     "control": "000011000110001001110111111111101110110100101010111101110010110011100011011111101111000110111001010111100010011101011011101110110010111011111011010011110110100100110101110101110111010111101111100101111110110011001101111011100011101011011011101101101100111010100101011111010010100111010101111110101101"
+    },
+    "c7": {
+     "required": "111111111111101111111111111111110111110111111111111111110111111110101111111111110101111110011011010011111110101111101111101011111111111111111101110111111110111111111111011011111101111111111111010010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110101001110101110111001110110100101110111110111111100011100011010111101111000110111001000111100010011111011011101011110010111011111011010110110100110100110101110100110111011111101111100100001111001011001101101011100111101001011011101101101100111010100101011111010000100011110101111110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9066666666666666,
+     "control": 0.5933333333333334
+    },
+    "c1": {
+     "required": 0.9133333333333333,
+     "control": 0.6466666666666666
+    },
+    "c2": {
+     "required": 0.9133333333333333,
+     "control": 0.6033333333333334
+    },
+    "c3": {
+     "required": 0.9166666666666666,
+     "control": 0.57
+    },
+    "c4": {
+     "required": 0.9,
+     "control": 0.6
+    },
+    "c5": {
+     "required": 0.92,
+     "control": 0.6033333333333334
+    },
+    "c6": {
+     "required": 0.93,
+     "control": 0.6266666666666667
+    },
+    "c7": {
+     "required": 0.9,
+     "control": 0.6133333333333333
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.08,
+     "control": 0.35
+    },
+    "c1": {
+     "required": 0.07,
+     "control": 0.29
+    },
+    "c2": {
+     "required": 0.08,
+     "control": 0.32666666666666666
+    },
+    "c3": {
+     "required": 0.06333333333333334,
+     "control": 0.37
+    },
+    "c4": {
+     "required": 0.08,
+     "control": 0.34
+    },
+    "c5": {
+     "required": 0.06333333333333334,
+     "control": 0.34
+    },
+    "c6": {
+     "required": 0.06333333333333334,
+     "control": 0.31
+    },
+    "c7": {
+     "required": 0.08333333333333333,
+     "control": 0.32
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2247
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2023
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2282
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2010
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2341
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2124
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2098
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2041
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1940
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 137.5
+  },
+  {
+   "round": 6,
+   "alpha": 0.0008443431970194816,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "e4f556e90d86cdc6",
+    "c1": "b98d47676f565ca0",
+    "c2": "fe1b3e8180ffaabc",
+    "c3": "41817b5f95e3a74c",
+    "c4": "48b19e610f35bfcb",
+    "c5": "428f50e9b10d9b7d",
+    "c6": "b3cd3fb4bbbee82e",
+    "c7": "a03cdd3f62ba6972"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111111111111111111110101111111011111010111111110100111101111110111111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111101111111101111111111111111111111111101111111111111111",
+     "control": "000011000110001001110111110111101110110100101111101100111110110011100011010110101111000110111101010011100110011111011011101011110010111011111011010010110100110100110101110100110111010111100111100000101111000011001101111011100011101011011011101101101100110010100001011111010000100011110111111110111101"
+    },
+    "c1": {
+     "required": "111111111110111111111011111111110111110111111111111011110111111110101111111110110101111111111111010111111110100111101011111111111111111111111111111111111110111111111111011111111101111111111111010011111111111111111111111101111111110111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110000001110101110010001100100100101101011110110111110011100011010110101111000100111101010111100010111111011011101010110010111011101111010110000100010100110101110100110111010111100111100000101111000111001101111011100011101001011011100101101100111010100101001011001000100011110101111100101101"
+    },
+    "c2": {
+     "required": "111111111111101110110111111111110111010111111111111111111111101111111111111110110111111110011011001011111110101111101111111111111111111111111111111111111110111111111111011111111111111111111101111010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "001011000111011011110111111110011110100110111111111011111010110011100011011011101111100010111101011111100011100011011011100110110010111011111011010011110111110100010101110100111111010111101111100100101110100011011001101011101111101001111111111101111110111110100101001111110110101111010001011110111001"
+    },
+    "c3": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111110111111111110110101111111011011011011111110101111101111101111111111111111111101110111111110111111111111011111111101111111111101010010111111111111111111111101111111111111111111111111111111111101111111111101111111111111111111111111111111",
+     "control": "000011000110001001110111111111001110110100101111111111111110110011000011011111101111000110111101010111100010111111011011101111110010111011111011010011110100010100110101110100111111010111101111100001101111000011001101101111100111101001011011101101101100111010100101011111010000100011110111110110101101"
+    },
+    "c4": {
+     "required": "111111111110111110111011111111110111110111111111111011110111111110111111111110110111111111111011010011111110101111101111111011111111111111011101110111111110111011111111011111111101111111111101010010111111111111111111111101111111110111111111111111111111101101111111111111111111111111111101111110111111",
+     "control": "000111000110001001110101110010001100000100111101111100111011110011100011010110101111000100101001001011100010011111011011101010110010111011101111010010010100100100110101110100110111010110100111110001111110100011001101111011100011101001111011100111101100100010100101001111000000100011010101011110101101"
+    },
+    "c5": {
+     "required": "111111111110111110110011111111100111011111111110111011110110111110101111011110110100111110111011010011111110100111111111111011111111111111111101110111111110111011101111011111111101111111111111011010111111111111111111101101111111111111111111111111111111101100111111111111111111111111111101111111111111",
+     "control": "000011000110000001110101110010011100010100101001101100110110110011100011010111101111000100101001010111100010111101011011101011110010111011111011010011000100000100110101110100111111010111101111100001101101000011001101101011100011101001011011100101100100100010100001001011000000100101010001011100101101"
+    },
+    "c6": {
+     "required": "111111111111111111111011111111110111110111111111111011111111111110111111111110110101111111011011010011111111100111111111111011111111111111111101110111111110111111111111011111111101111111111101010010111111111111111111111101111111110111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110011001110111110011001110110110101111101111111110110011100011011110101111010110111101011011100010011111011011101011110010111011111011010110111110111100110101110100110111010111101111100001101111000011001101101111100011101011011011101101101100111010100101001111010010100111010111111110111001"
+    },
+    "c7": {
+     "required": "111111111111111111111111111111110111110111111111111111111111111111111111111110110101111111011111010011111111101111111111101011111111111111111101111111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110111111111101110110100101111111101111110110011100011011111101111010110111101010011100010111111011011101110110010111011111111010010111110100100110101110100110111010111100111100000101111110011001101101011100011101001111011101101111100111010100001011111010000100111010111110110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9133333333333333,
+     "control": 0.6033333333333334
+    },
+    "c1": {
+     "required": 0.9133333333333333,
+     "control": 0.5566666666666666
+    },
+    "c2": {
+     "required": 0.9166666666666666,
+     "control": 0.6633333333333333
+    },
+    "c3": {
+     "required": 0.9033333333333333,
+     "control": 0.6333333333333333
+    },
+    "c4": {
+     "required": 0.88,
+     "control": 0.55
+    },
+    "c5": {
+     "required": 0.8566666666666667,
+     "control": 0.5166666666666667
+    },
+    "c6": {
+     "required": 0.9033333333333333,
+     "control": 0.64
+    },
+    "c7": {
+     "required": 0.93,
+     "control": 0.64
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.07333333333333333,
+     "control": 0.33666666666666667
+    },
+    "c1": {
+     "required": 0.07333333333333333,
+     "control": 0.3933333333333333
+    },
+    "c2": {
+     "required": 0.06333333333333334,
+     "control": 0.15666666666666668
+    },
+    "c3": {
+     "required": 0.07,
+     "control": 0.2966666666666667
+    },
+    "c4": {
+     "required": 0.10666666666666667,
+     "control": 0.37666666666666665
+    },
+    "c5": {
+     "required": 0.14,
+     "control": 0.42333333333333334
+    },
+    "c6": {
+     "required": 0.07666666666666666,
+     "control": 0.30333333333333334
+    },
+    "c7": {
+     "required": 0.05,
+     "control": 0.2866666666666667
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2153
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1882
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2137
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1784
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2172
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2159
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2012
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1957
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1700
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 135.1
+  },
+  {
+   "round": 7,
+   "alpha": 0.0006203337774020681,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "f792f29a359a63bc",
+    "c1": "cda3fedb9e7ce507",
+    "c2": "d9c009d548da1d82",
+    "c3": "9475d7895ea2497d",
+    "c4": "0898136896a72a6d",
+    "c5": "4d3065a676844b07",
+    "c6": "a19d3444ca0f10b6",
+    "c7": "5d066fe42b2c2a94"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110110111111111110111110111111111111011111111111110111111111111110101111111111011010111111110101111111111110011111111111111111101110111111110111111111111011011111101111111111111010011111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111011001110110100101111111111111110110011000011011111101111010110111101010011100010111111011011101010110011111011111011011011110100101100110101110100111111010110100111100001101111000011001101101011100011101001011011101111111100111010100001011111010000100111010111110110111101"
+    },
+    "c1": {
+     "required": "111111111111111111110111111111110111110111111111111111111111111110111111111111110101111111011011011011111110101111111111111011111111111111111101110111111110111111111111011011111101111111111111011010111111111111111111111101111111111111111111111111111111111101111111111111111111111111101101111111111111",
+     "control": "000011001110001001110111111111101110110110101110111111111111110011100011010111101111000110111001011111100010010111011011101011110010111011111011010010110100101100110101110101110111011111101111110101101111100111001101111011100011101001111011101101110100111010100101011011010000100111110101111110111101"
+    },
+    "c2": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111110110101111111111011011111111110100111101111111011111111111111111101111111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111111111111111101111111111111111111111111111111",
+     "control": "000011000110001001110101110111010110110100101110101110111111110011000011010110101111000110111001010011100010111101011011101010110011111011111111010010110100000100110101110100110111010111100111100000101110000001001101111011100111101001011011101111110100111010100001011111010000100011110101110110111101"
+    },
+    "c3": {
+     "required": "111111111111111110110011111111110111110111111111111111111111111111111111111110110101111111111011010111111110101111101111101111111111111111111111110111111110111111111111011011111101111111111111010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111101111111111111111",
+     "control": "000011000110001001110101111011001110110110101011111111111011110011000011011110101111000110111101011111100010111111011011101011110010111011111011010010110100010100110101110100110111010111101111100101101110000111001101101011100111101001011011101101101100111010100101011111010000100111110001111110101101"
+    },
+    "c4": {
+     "required": "111111111111111111111111111111110111110111111111111111110111111110111111111110110101111111011011010011111110100111101111111011111111111111111101110111111110111111111011011111111101111111111111010010111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101110111101110110100101110101100111111110011100011010110101111000110111001010011100000111111011011101011110010111011111011010110100100000100110101110100110111010111100111100000001111000111001101101011100011101011011011101101101100111010100101011111010100100011110111110110111101"
+    },
+    "c5": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110101111111110110101111110011111011011111110101111101111101011111111111111111100111111111110111111111111011111111101111111111101011011111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110111110011011110110110101101111101110111110011100011110111101111000010111001010111100011111111011011101011110110111011111011010011110110010100011101110101110111010111100111100101101111000111001100101011100111101001011111111101111100111010100101011111011000100011010101111110111101"
+    },
+    "c6": {
+     "required": "111111111111101110110111111111110111110111111111111011111111111110111111111110110101111111111111011111111110100111101111101111111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111001110100110101111111111111111110011100011011111101111000110111001010011100000011111011011101010110010111011111011010010100100110100110101110100110111010111100111110000101110000011101101111011100111101011011011101101101100111010100101011111010000100111110101111110101101"
+    },
+    "c7": {
+     "required": "111111111111111111111111111111110111110111111111111011110111111111111111111110110111111111111011010011111111101111111111100011111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111011001110110100101101111101111011110011100011111110101111000110111101010111100010011111011011101011110011111011111011010010100100000100110101110101010111010110101111100001111110100111001101101111100011101001011011101101111100110010100101011111010000100111010111110110101101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9066666666666666,
+     "control": 0.6266666666666667
+    },
+    "c1": {
+     "required": 0.9133333333333333,
+     "control": 0.6533333333333333
+    },
+    "c2": {
+     "required": 0.92,
+     "control": 0.58
+    },
+    "c3": {
+     "required": 0.91,
+     "control": 0.6166666666666667
+    },
+    "c4": {
+     "required": 0.9,
+     "control": 0.59
+    },
+    "c5": {
+     "required": 0.9066666666666666,
+     "control": 0.6433333333333333
+    },
+    "c6": {
+     "required": 0.91,
+     "control": 0.6166666666666667
+    },
+    "c7": {
+     "required": 0.9166666666666666,
+     "control": 0.61
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.08333333333333333,
+     "control": 0.31333333333333335
+    },
+    "c1": {
+     "required": 0.07333333333333333,
+     "control": 0.2733333333333333
+    },
+    "c2": {
+     "required": 0.06333333333333334,
+     "control": 0.36
+    },
+    "c3": {
+     "required": 0.07333333333333333,
+     "control": 0.31666666666666665
+    },
+    "c4": {
+     "required": 0.08,
+     "control": 0.34
+    },
+    "c5": {
+     "required": 0.09,
+     "control": 0.29333333333333333
+    },
+    "c6": {
+     "required": 0.07333333333333333,
+     "control": 0.32666666666666666
+    },
+    "c7": {
+     "required": 0.06666666666666667,
+     "control": 0.32
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2171
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1976
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2211
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1908
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2314
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2069
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2093
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1934
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1869
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 136.8
+  },
+  {
+   "round": 8,
+   "alpha": 0.00047494304832345843,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "27deeeec5167ad87",
+    "c1": "5cfd7f987967da2f",
+    "c2": "7653e4d531420d6b",
+    "c3": "7b9dffa6015c271a",
+    "c4": "f97eb5049b737014",
+    "c5": "ed7225b7594f7970",
+    "c6": "0254adc088dd36ca",
+    "c7": "de63be8c7d150f8b"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111110111111111111111111110111110111111111111111110111111110101111111110110101111111111011011111111110101111101111101011111111111111111101110111111110111011111111011111111101111111111111010010111111111111111111101101111111111111111111111111111111101110111111111111111111111111111101111111111111",
+     "control": "000011000110101001110101110011100110010110101101011100111111110011000011010111101111000110111001010111100010111111011011101010110010111011111011010010010100001100110101110100110111010110100111100001001110100011001101101011100011101001011011010101100100110010100101011011000000100111110101111110101101"
+    },
+    "c1": {
+     "required": "111111111111101110111111111111110111110111111111111110111111111111111111111111110111111111011111011111111111101111111111101111111111111111111101111111111110111111111111011011111101111111111111011110111111111111111111111101111111111111111111111111111111111111111111111111111111111111101111111111111111",
+     "control": "010011000110011011110111111111011110110110111111101011111111110011100111111110101111010110111101010111100010111111011011101110110010111011111011010011101110011100010101110101110111011111101111110001111110100111001101101011100111101001111011101101111100111010100101011111110010100111110111111110111101"
+    },
+    "c2": {
+     "required": "111111111111111111110111111111110111110111111111111111111111111111111111111111110111111111011111011011111110101111101111110011111111111111111101110111111110111111111111011111111101111111111101111011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001100111110111001110110110101111111011111011110011100011110111101111110110111101010111100011011101011011100011110011111011111011010011110100111100111101110100110111010110101111100000101110000111101101101111100011101001011011100101110100111010100101011111010000100111110101111110111101"
+    },
+    "c3": {
+     "required": "111111111111101111111111111111110111110111111111111110111111111111111111111111110101111111111111010011111111101111101111101111111111111111111101111111111110111111111111011011111101111111111111011110111111111111111111111101111111111111111111111111111111111101111111111101111111111111101111111111111111",
+     "control": "000011000110011011110111110111001110110100111111111101111011110011100011111110101111110010111101010111101010111111011011101111110010111011111111010011100100111100010101110101110111011110101111100000101110100111001101101011100111101011111101101101111100111010100101011111010000100111010101111110101001"
+    },
+    "c4": {
+     "required": "111111111111111110111011111111110111110111111111111011111111111111111111111110110101111111111111010111111111101111101111101111111111111111111101110111111110111111111111011011111101111111111111011011111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111101110110100101110101111111111110011100011111111101111000110111101010011100010111101011011101011110010111011111011010011100110110100110101110100110111010111101111100001101111110111001101111011100011101011011011101101101100111010100001011111010000100111110101111110111101"
+    },
+    "c5": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111111111111111111110101111111111011010111111110101111101111100011111111111111111101110111111110111111111111011111111101111111111111011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111101111111111111111",
+     "control": "000011000110001001110111111111001110110110101110101111111111110011100011010111101111000110111101010011100010011111011011101011110010111011111011010010110100010100110101110100110111010111100111100001101111000101001101101011100011101011011011101111111100111010100101011111010010100111110101111110111101"
+    },
+    "c6": {
+     "required": "111111111111111111111111111101110111110111111111111011110111101110111111111110110101111111011011010011111110101111101011111011111111111111111101110111111110111111111111011011111101111111111111010010111111111111111111111101111111111111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110101001110101110111101100110100101110111100111110110011100011010111101111000110111001010011100010011111011011101010110011111011111011010010010100010100110101110100110111010110100111100001001110000111001101111011100011101001011011101111101100110010100101011111000000100111110111111100101101"
+    },
+    "c7": {
+     "required": "111111111111101110110011111111110111110111111111111011110111111110101111111111110101111111011011010011111110101111101111101011111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111101111111101111111111101111111111111111111111111111111",
+     "control": "000011000110001001110111110011001110110110101101101101111110110011100011011111101111000010111101010011101010111111011011101011110010111011111111010010100100011100110101110100111111010111100111101001101110000011001101101111100111101001011011101101111100111010100001011111010000100111110111111110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.8966666666666666,
+     "control": 0.5633333333333334
+    },
+    "c1": {
+     "required": 0.9366666666666666,
+     "control": 0.6933333333333334
+    },
+    "c2": {
+     "required": 0.93,
+     "control": 0.6366666666666667
+    },
+    "c3": {
+     "required": 0.9233333333333333,
+     "control": 0.6533333333333333
+    },
+    "c4": {
+     "required": 0.92,
+     "control": 0.6433333333333333
+    },
+    "c5": {
+     "required": 0.9166666666666666,
+     "control": 0.6266666666666667
+    },
+    "c6": {
+     "required": 0.8933333333333333,
+     "control": 0.5833333333333334
+    },
+    "c7": {
+     "required": 0.8833333333333333,
+     "control": 0.6233333333333333
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.09666666666666666,
+     "control": 0.38333333333333336
+    },
+    "c1": {
+     "required": 0.04666666666666667,
+     "control": 0.23666666666666666
+    },
+    "c2": {
+     "required": 0.06,
+     "control": 0.29
+    },
+    "c3": {
+     "required": 0.06666666666666667,
+     "control": 0.26666666666666666
+    },
+    "c4": {
+     "required": 0.06333333333333334,
+     "control": 0.29333333333333333
+    },
+    "c5": {
+     "required": 0.07666666666666666,
+     "control": 0.33
+    },
+    "c6": {
+     "required": 0.09333333333333334,
+     "control": 0.36333333333333334
+    },
+    "c7": {
+     "required": 0.09333333333333334,
+     "control": 0.30333333333333334
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2310
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2106
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2365
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2015
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2361
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2293
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2133
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2137
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1904
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 137.2
+  },
+  {
+   "round": 9,
+   "alpha": 0.0003752636431197696,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "4e726055d705180f",
+    "c1": "1aab0d5252ce35de",
+    "c2": "b3661c6e694b2e3f",
+    "c3": "322e6995f0ef9a5d",
+    "c4": "21c9019cb27e6988",
+    "c5": "cff1c7312de43c06",
+    "c6": "0c4d07308c734bca",
+    "c7": "7b9515a44685b4fa"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110111111111111110111110111111111111111111111101111111111111110110110111111011111010011111110101111101111111111111111111111111100111111111110111111111111011111111101111111111101011011111111111111111111101101111111110111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001000110111110011001110110110111111111010110011110011100011011110101111000110111101010011110010111111011011101010110010111011111011010011110100110100111101110100111111010111100111110001101110000111001101101011100011101011111011111101111100111010100101011111010000100111110111110110101001"
+    },
+    "c1": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111110111111111110110101111111011111010111111111101111101111101011111111111111111101110111111110111111111111011111111101111111111101010010111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101111011001110100100101110111111110011110011100011011111101111000110111101010111100010111101011011101011110010111011111011010011110100100100110101110100110111010111101111100001101110100011001101111011100011101001111011101101101100111010100101011011010000100011010101011110101001"
+    },
+    "c2": {
+     "required": "111111111111101110111111111111110111110111111111111011110111111111111111111110110101111111111111010111111111101111101111101011111111111111111101110111111110111111111111011111111101111111111111011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011000110001001110111111111001110110100101101101111111110110011000011011111101111000110111001010111100010111111011011101010110010111011111011010001110100110100110101110100110111010111101111100101101110000111001101111011100111101011011011101101101100111010100101011111010000100011110101111110111101"
+    },
+    "c3": {
+     "required": "111111111111111111111111111111110111110111111111111011111111111110111111111111110101111111111011010011111110101111101111111111111111111111111101110111111110111111111111011011111101111111111101010011111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101110111101110100110101111111110111111110011100011011111101111000110111101011111100110011111011011101011110010111011111011010110111100010100110101110100110111010111101111100101101110000011001100111011100111101011011011101101101100111010100101011111010000100111110101111110101101"
+    },
+    "c4": {
+     "required": "111111111110111110111111111111110111011111111111111111111110111110111111111110110101111111111111010011111110101111101111111111111111111111111110110111111110111111111111011111111101111111111101011011111111111111111111111101111111111111111111111111101111101101111111111111111111111111111101111111111111",
+     "control": "001111000110001011110111110011101100110100111111101100111011100011100011010111101111000110111001010011100010111111011011101010110010111011111111010010000110100100111101110100110111010111100111100000101101000011001100111011100011101001011011110101101100100010100101011111010000100111010101110110101101"
+    },
+    "c5": {
+     "required": "111111111111101110110111111111110111110111111111111011111111111111111111111111110101111111111111010011111111101111111111101011111111111111111101110111111110111111111111011111111101111111111111011011111111111111111111111101111111111111111111111111101111101101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111110011101110110100101111111111111110110011000011010111101111000110111101010011100110011111011011101010110010111011111011010010111110100100110101110100110111010111100111100001101111000001001101101011100011101011111011101111101100111110100101011111010000100111110101111110111101"
+    },
+    "c6": {
+     "required": "111111111111111110110111111111110111010111111111111111110111111111111111111111110111111111111011010011111110101111101111101111111111111111011101111111111110111111111111011111111101111111111111011010111111111111111111101101111111111111111111111111101111111101111111111101111111111111111101111111111111",
+     "control": "000011000110101011110101111111001110110100111110111011111011110011100011011110101111000110111001010111100011111111011011101011110010111011111011010011110100100100110101110101110111010111100111100101101110000111001100101011100111101001011011100101101100111010100101001111010000100111010111111110101001"
+    },
+    "c7": {
+     "required": "111111111111101111111111111111110111110111111111111011111111111110111111111110110101111111111011011011111111101111101111101111111111111111111100110111111110111111111111011011111101111111111111011011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001100111111011001110110110101111111111111010110011100011010111101111100010111101010011100011111111011011101011110011111011111011010011100100010100010101110100110111010111101111100101101111000111001101101011100011101001111011101111111100111010100101011111010000100111110101110110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.91,
+     "control": 0.6266666666666667
+    },
+    "c1": {
+     "required": 0.9066666666666666,
+     "control": 0.5966666666666667
+    },
+    "c2": {
+     "required": 0.9166666666666666,
+     "control": 0.6233333333333333
+    },
+    "c3": {
+     "required": 0.92,
+     "control": 0.6366666666666667
+    },
+    "c4": {
+     "required": 0.9066666666666666,
+     "control": 0.5833333333333334
+    },
+    "c5": {
+     "required": 0.9166666666666666,
+     "control": 0.6233333333333333
+    },
+    "c6": {
+     "required": 0.9033333333333333,
+     "control": 0.6166666666666667
+    },
+    "c7": {
+     "required": 0.9166666666666666,
+     "control": 0.63
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.08,
+     "control": 0.32
+    },
+    "c1": {
+     "required": 0.07333333333333333,
+     "control": 0.3233333333333333
+    },
+    "c2": {
+     "required": 0.07666666666666666,
+     "control": 0.31
+    },
+    "c3": {
+     "required": 0.07,
+     "control": 0.3
+    },
+    "c4": {
+     "required": 0.08,
+     "control": 0.3566666666666667
+    },
+    "c5": {
+     "required": 0.07333333333333333,
+     "control": 0.3233333333333333
+    },
+    "c6": {
+     "required": 0.09,
+     "control": 0.31
+    },
+    "c7": {
+     "required": 0.07666666666666666,
+     "control": 0.2966666666666667
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2219
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1974
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2299
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1929
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2277
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2261
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2103
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2105
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1877
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 141.9
+  },
+  {
+   "round": 10,
+   "alpha": 0.00030396355092701335,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "375391d4b03f2a89",
+    "c1": "08dcf7a8edcfe162",
+    "c2": "11269351a95a1c20",
+    "c3": "312816534b584323",
+    "c4": "061dbb09c2fc3840",
+    "c5": "0efa021e6bb6407e",
+    "c6": "1b2b7f3b0d64ca04",
+    "c7": "48144660d28f334c"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111110111111111110110101111111011011010011111111101111101111111011111111111111111101110111111110111111111111011011111101111111111101010010111111111111111111111101111111110111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110100111011001110110110111111101111111011110011100011110110101111000110111101010011100010111111011011101010110010111011111011010010110110100100110101110100110111010110100111100000111111000111001101101011100011101001011011101101111100110010100101011111010000100111110101111110101101"
+    },
+    "c1": {
+     "required": "111111111111111111111111111111110111110111111111111011110111111110111111111111110101111111111111010011111110100111101111111011111111111111111101110111111110111111111111011111111101111111111101010010111111111111111111111101111111110111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110101011110101110111101110110110101101101110111010110011000011110111101111000110111101010111100010111111011011101011110010111011111011010010100100010100110101110100110111010111100111100001101110001111001101111011100111101011011011101111101100111010100101011111000000100111110011111100111101"
+    },
+    "c2": {
+     "required": "111111111111111110111011111111110111110111111111111111111111111110111111111110110101111111011111010011111110100111101111100011111111111111111111111111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111101111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111001110110100101111101110111111110011100011010111101111010110111101010011100010011101011011101010110010111011111011010010110110100100110101110100110111010111100111101001101110100111001101101011100011101001111011101111110100111010100101001111010010100111110101110110111101"
+    },
+    "c3": {
+     "required": "111111111111111111110111111111110111110111111111111111111111111111111111111110110101111111011111011111111110101111111111101111111111111111111101110111111110111111111111011111111101111111111111011010111111111111111111101101111111111111111111111111111111111101111111111111111111111111101111111111111111",
+     "control": "000011000110001001110111110111001110100110101111111101111111110011100011010111101111000110111101010111100011111101011011101010110010111011111011010010100110100100110101110100110111011111101111100001101110100111001101101011100111101001011011101101111100111010100001011111010000100111110101111110101101"
+    },
+    "c4": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111111111111111110110101111111011011011111111111101111101111100111111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111110111101110110110101110111101111111110011000011011110101111000110111101010011100010111111011011101111110010111011111011010011111110010100110101110101110111010111100111100101101111100101001101101011100011101011011011101101101100111110100001011111010000100111110111111110111101"
+    },
+    "c5": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111110111111111110110101111111011111010011111110101111101111101011111111111111111101111111111110111111111111011111111101111111111111010010111111111111111111101101111111111111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011001110001001110101110111001110110110101111111100111110110011000011010110101111000110111001010011100010111101011011101011110010111011111011010010100100001100110101110100110111010111100111100000101110000011001101101011100011101001011011100101111100111010100001011011010000100111110101010110101101"
+    },
+    "c6": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011011010111111111101011101111101011111111111111111101110111111110111111111111011111111101111111111101011010111111111111111111111101111111110111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111111101110110110101111111101111011110011000011011111101111000110111101011011100011011111011011101111110010111011111011010010010100101100110101110100110111010111101111100001111110100111001101101111100011101001011011101101101100111010100101011111010000100011110111110110101101"
+    },
+    "c7": {
+     "required": "111111111110111110111111111111110111110111111111111111110110111110101111111110110101111111011011010011111110100111101011101011111111111111111101111111111110111111111111011111111101111111111101011010111111111111111111111101111111111111111111111111101111101111111111111101111111111111111101111110111111",
+     "control": "000011000110001001110101110010001100010110101101111100111110110011000011010110101111000100101001010011100010111111111011101010110010111011111111010010000100101100110101110100110111010111101111100001101110001011001001101011100011101001011011110101110100111010100101011111000000100111110101010100101101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.8966666666666666,
+     "control": 0.61
+    },
+    "c1": {
+     "required": 0.91,
+     "control": 0.62
+    },
+    "c2": {
+     "required": 0.9066666666666666,
+     "control": 0.62
+    },
+    "c3": {
+     "required": 0.9233333333333333,
+     "control": 0.6233333333333333
+    },
+    "c4": {
+     "required": 0.9166666666666666,
+     "control": 0.6433333333333333
+    },
+    "c5": {
+     "required": 0.9033333333333333,
+     "control": 0.57
+    },
+    "c6": {
+     "required": 0.9066666666666666,
+     "control": 0.6333333333333333
+    },
+    "c7": {
+     "required": 0.8766666666666667,
+     "control": 0.5566666666666666
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.08666666666666667,
+     "control": 0.32666666666666666
+    },
+    "c1": {
+     "required": 0.07333333333333333,
+     "control": 0.32
+    },
+    "c2": {
+     "required": 0.08,
+     "control": 0.30666666666666664
+    },
+    "c3": {
+     "required": 0.07,
+     "control": 0.30333333333333334
+    },
+    "c4": {
+     "required": 0.07,
+     "control": 0.2966666666666667
+    },
+    "c5": {
+     "required": 0.08333333333333333,
+     "control": 0.37333333333333335
+    },
+    "c6": {
+     "required": 0.08,
+     "control": 0.30333333333333334
+    },
+    "c7": {
+     "required": 0.11,
+     "control": 0.3933333333333333
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2123
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1918
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2112
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1875
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2273
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2013
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2002
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1878
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1800
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 138.1
+  },
+  {
+   "round": 11,
+   "alpha": 0.0002512095462206722,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "fb57c8ada12606a4",
+    "c1": "5b26feeb317b4f0d",
+    "c2": "39a4f84bb79be133",
+    "c3": "81355fcf92711bd8",
+    "c4": "291527c0f1833066",
+    "c5": "3a1551efdfafad27",
+    "c6": "e977d4ebaf9aef97",
+    "c7": "f602a4406aba1aa1"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111111110110111111111110111110111111111111111110111111111111111111111110101111111111111010011111110101111111111101011111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110011001110101111111001110100100101110111101111011110011100011010110101111000110111101010011100010011111011011101010110010111011111011010010111100110100111101110100110111010110100111101001101111000011001100101011100011101011011011110101111100110010100101011111011000100011110111110110101101"
+    },
+    "c1": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111111111111111110110101111111111111010011111110101111101111110011111111111111111111110111111110111111111111011111111101111111111101010010111111111111111111101101111111111111111111111111101111101101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111110111001110110100111101101101111011110011100011010110101111010110111101010011100010011111011011101011110010111011111111010010100100110100110101110100010111010110101111100000101110010011001101111011100111101001111011110101100100101010100001011111010000100111010101110110111101"
+    },
+    "c2": {
+     "required": "111111111111111110111011111111110111110111111111111011111111111110111111111110110101111111011011010011111110101111101111100011111111111111111111110111111110111111111111011011111101111111111111010010111111111111111111111101111111111111111111111111101111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111110111001110100100101111111100111111110011100011010111101111000110111101011011100010011101011011101011110010111011111011010010100110100100110101110100110111010110101111101001101110100111001101101111100011101011011011101111100100111010100101011111000000100111010111011100101101"
+    },
+    "c3": {
+     "required": "111111111111111110111111111111110111010111111111111111111111111111111111111110110101111111011111010011111110101111111111101011111111111111111110110111111110111111111111111011111101111111111101011011111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "101011000111111011110111111111001110110110001111111111111011110011000111111110101111010110111101011111100111111111011011101110110010111011111011010011110110010110111101110101111111010111100111100101111111100111001101111111101111101101111111111101111100111110100101011111111010101111110101111110111101"
+    },
+    "c4": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111111111111111110110101111111111011010011111111101111101111101011111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111110111101110100110101111111110111110110011100011010111101111010110111101010011100110011111011011101011110011111011111011010001110110100100110101110100110111010111100111100001101111000011001101111011100011101011011011101111111100111010100101011111000000100111010111110110101001"
+    },
+    "c5": {
+     "required": "111111111111111111111111111111110111110111111111111111111111111110111111111110110101111111111111011011111110100111101111111011111111111111111101111111111110111111111111011111111101111111111101010010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110001001110101111011001110100110101111111101111111110011000011011110101111010110111101010111100010011111011011101110110010111011111011010010000100100100110101110100110111010110101111100001101110000111001101111011100111101001011011100111101100111010100101011111010000100111110101111110101101"
+    },
+    "c6": {
+     "required": "111111111111101110111111111111110111110111111111111011111111111110111111111111110101111111011011011011111111101111111111101111111111111111111100110111111110111111111111011111111101111111111101010011111111111111111111111101111111111111111111111111111111111101111111111101111111111111111111111111111111",
+     "control": "000011000110011001110111110111001110110110101111111110111111110011100011011111101111000110111101010111100010111111011011101011110010111011111011010011110100110100110101110100110111011110101111100001101110010111001101101011100011101001011011111101111100111110100101011111010000100011010111111110101101"
+    },
+    "c7": {
+     "required": "111111111111111110110111111111110111110111111111111111111111111110111111111111110101111111011111011111111110101111101111101011111111111111111101111111111110111111111111011111111101111111111111011010111111111111111111111101111111110111111111111111111111111101111111111111111111111111101101111111111111",
+     "control": "000011000110001001110011111111111110110100101101111111111111110011000011011110101111000110111101010111100110110111011011101111110011111011111011010001010100100100110101110100110111010110100111110001101110100111001101101111100011101001011011101101111100111010100101011111010000100011110111111110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.9166666666666666,
+     "control": 0.6033333333333334
+    },
+    "c1": {
+     "required": 0.9033333333333333,
+     "control": 0.5933333333333334
+    },
+    "c2": {
+     "required": 0.8933333333333333,
+     "control": 0.6033333333333334
+    },
+    "c3": {
+     "required": 0.92,
+     "control": 0.7366666666666667
+    },
+    "c4": {
+     "required": 0.9133333333333333,
+     "control": 0.6233333333333333
+    },
+    "c5": {
+     "required": 0.9233333333333333,
+     "control": 0.6066666666666667
+    },
+    "c6": {
+     "required": 0.91,
+     "control": 0.6433333333333333
+    },
+    "c7": {
+     "required": 0.9133333333333333,
+     "control": 0.6333333333333333
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.06666666666666667,
+     "control": 0.33
+    },
+    "c1": {
+     "required": 0.08666666666666667,
+     "control": 0.35333333333333333
+    },
+    "c2": {
+     "required": 0.08333333333333333,
+     "control": 0.3233333333333333
+    },
+    "c3": {
+     "required": 0.06,
+     "control": 0.18333333333333332
+    },
+    "c4": {
+     "required": 0.07,
+     "control": 0.30666666666666664
+    },
+    "c5": {
+     "required": 0.06333333333333334,
+     "control": 0.31333333333333335
+    },
+    "c6": {
+     "required": 0.07,
+     "control": 0.29333333333333333
+    },
+    "c7": {
+     "required": 0.07,
+     "control": 0.29333333333333333
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2187
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1981
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2216
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1902
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2318
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2219
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2070
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1950
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1898
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 137.4
+  },
+  {
+   "round": 12,
+   "alpha": 0.0002110857992548704,
+   "budget_cells": 5400,
+   "requirements": {
+    "required": 6,
+    "control": -6
+   },
+   "parent_hash": "15f87e3265b0076f",
+   "candidate_hashes": {
+    "c0": "03cd4806325ea78c",
+    "c1": "28280b45fa134f86",
+    "c2": "54670ff4964d45a9",
+    "c3": "25e27a15a4e332c6",
+    "c4": "4035941088dd7110",
+    "c5": "dc5fda4b2fa3a58a",
+    "c6": "f906b9045272f5e2",
+    "c7": "3e2423c3b5375f74"
+   },
+   "candidate_parsed": {
+    "c0": true,
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "proposer_request_hash": "983358b94e1b1601",
+   "dev_parent_accuracy": 0.87,
+   "table": {
+    "parent": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111111110101111111011111010111111110101111101111110011111111111111111101110111111110111111111111011111111101111111111111110010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011001110001001110011110011111110100100101111111100111110110011000011010110101111010110111101011011100010011111011011101011110011111011111011010000100110110100110101110100110111010111100111100001001111000111001101101111100011101001011011101101101100111110100101011111000000100111110111111110111101"
+    },
+    "c0": {
+     "required": "111111111111101110111111111111110111110111111111111111111111111111111111111110110101111111111111010011111111101111111111101011111111111111111101110111111110111111111111011111111101111111111111011011111111111111111111111101111111110111111111111111111111101101111111111111111111111111111111111111111111",
+     "control": "000011000110101001110111111011101110110110101110111111111011110011100011011111101111000110111101010111100010111111011011101011110010111011111011010010100110100100110101110100110111010111100111100001101111100011001100101011100011101011011011101111111100111110100001011111010010100111010101111110111101"
+    },
+    "c1": {
+     "required": "111111111111111110111111111111110111110111111111111111111111111110111111111110110101111111111011010011111110101111101111101011111111111111111101110111111111111111111111011111111101111111111101010011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110011001100111110111101110100110101111111110111111100011100011110111101111000110101001011011100010111111011011101010110011111011111111010010100110000100110101110100110111010110100111100001001111000011001101111011100011101001011011111101101100111010100001011111000000100111010101010100111101"
+    },
+    "c2": {
+     "required": "111111111110111110111111111111110111110111111111111011110111111110111111111111110101111111011011010011111111101111111011101111111111111111111101110111111110111111111111011011111101111111111111011010111111111111111111111101111111111111111111111111101111111111111111111111111111111111111101111111111111",
+     "control": "000011001110111001110111110111101110110110101111111110111110110011000011110111101111000110111001011011100010011101011011101010110010111011111011010010110100010100110101110100110111010111100111100000001110000011001101101011100011101001011011101101100100110110100101011111010000100111110101110110101101"
+    },
+    "c3": {
+     "required": "111111111111111111111011111111110111110111111111111011111111111110111111111110110111111111011111011111111110101111101111111111111111111111111101110111111110111111111111011111111101111111111101011010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111111111111111111",
+     "control": "000011000110001001110111111011001110110100101111111110111111110011100011010110101111000110111001011111100010011111011011101011110010111011111011010011110100100100110101110100110111010110100111110001001110000111001101101111100011101001011011111111111100101010100101011111010000100111010101011110111101"
+    },
+    "c4": {
+     "required": "111111111111111111111011111111110111110111111111111111110111111110111111111110110101111111011011010011111110100111101111111011111111111111111111110111111110111111111111011111111101111111111111010010111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111",
+     "control": "000011000110011011110101110111001100110110111111111100110111100011000011010110101111000110111001010111100010111101011011101011110010111011111011010000110100000100110101110100110111010111100111100001101110000111001101101011100011101011011011101111101100111010100101011111010000100011110111111110111101"
+    },
+    "c5": {
+     "required": "111111111111111111110111111111110111110111111111111111110111111110111111111111110101111111111111010111111110101111101111101011111111111111111101110111111110111111111111011111111101111111111111010011111111111111111111111101111111111111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011001110011001110101111111001110110110101111111101111111110011100011010111101111000110111001010011100010011101011011101010110010111011111011010010101100100100110101110100110111010111100111110001001111000011001101111011100111101011011011111111111100110010100101011111000000100111010101111110111101"
+    },
+    "c6": {
+     "required": "111111111111111110111111111111110111110111111111111011111111111111111111111110110101111111011011010011111110101111101111101111111111111111111101110111111110111111111111011111111101111111111111010010111111111111111111111101111111110111111111111111101111111101111111111111111111111111111111111110111111",
+     "control": "000011000110011001110111111111001110110100101111111111111110110011100011011111101111000110111101010011100010011111011011101011110010111011111011010010111100110100110101110100110111010111100111100001101111101111001101111011100111101001011011101111101100111010100101011111010010100111110011111110111101"
+    },
+    "c7": {
+     "required": "111111111111111110110111111111110111110111111111111111111111111110111111111110110101111111011011011011111110101111101111101011111111111111111100110111111110111111111111011111111101111111111101011010111111111111111111111101111111111111111111111111111111111101111111111111111111111111111101111111111111",
+     "control": "000011000110001001110111111111101110110110101111101111110110110011100011011111101111000110111001010011100011111101011011101110110010111011111011010010010100111100110101110100110111010110100111100001101111100011001101101011101111101001111011101101101100111010100101011111010000100111110101111110111101"
+    }
+   },
+   "accuracy": {
+    "parent": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c0": {
+     "required": 0.92,
+     "control": 0.6366666666666667
+    },
+    "c1": {
+     "required": 0.9133333333333333,
+     "control": 0.5933333333333334
+    },
+    "c2": {
+     "required": 0.9033333333333333,
+     "control": 0.5966666666666667
+    },
+    "c3": {
+     "required": 0.9233333333333333,
+     "control": 0.6133333333333333
+    },
+    "c4": {
+     "required": 0.91,
+     "control": 0.6
+    },
+    "c5": {
+     "required": 0.9166666666666666,
+     "control": 0.62
+    },
+    "c6": {
+     "required": 0.9,
+     "control": 0.65
+    },
+    "c7": {
+     "required": 0.9,
+     "control": 0.63
+    }
+   },
+   "truncation": {
+    "parent": {
+     "required": 0.06,
+     "control": 0.3233333333333333
+    },
+    "c0": {
+     "required": 0.06333333333333334,
+     "control": 0.2966666666666667
+    },
+    "c1": {
+     "required": 0.07666666666666666,
+     "control": 0.33666666666666667
+    },
+    "c2": {
+     "required": 0.08666666666666667,
+     "control": 0.3433333333333333
+    },
+    "c3": {
+     "required": 0.06666666666666667,
+     "control": 0.32666666666666666
+    },
+    "c4": {
+     "required": 0.07,
+     "control": 0.35333333333333333
+    },
+    "c5": {
+     "required": 0.06666666666666667,
+     "control": 0.32666666666666666
+    },
+    "c6": {
+     "required": 0.07666666666666666,
+     "control": 0.2833333333333333
+    },
+    "c7": {
+     "required": 0.08666666666666667,
+     "control": 0.30333333333333334
+    }
+   },
+   "qualifying": [],
+   "sigma": [
+    {
+     "order_seed": 0,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2204
+    },
+    {
+     "order_seed": 1,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1987
+    },
+    {
+     "order_seed": 2,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2201
+    },
+    {
+     "order_seed": 3,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1899
+    },
+    {
+     "order_seed": 4,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2306
+    },
+    {
+     "order_seed": 5,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2195
+    },
+    {
+     "order_seed": 6,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 2115
+    },
+    {
+     "order_seed": 7,
+     "terminal": "none_better",
+     "accepted": null,
+     "cells": 1980
+    }
+   ],
+   "parent_first_exact": {
+    "terminal": "none_better",
+    "accepted": null,
+    "cells": 1843
+   },
+   "accepted": null,
+   "next_parent_hash": "15f87e3265b0076f",
+   "wrong_acceptance": false,
+   "wrong_acceptances_across_orders": 0,
+   "exact_agrees_with_sigma": true,
+   "heldout": {
+    "parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    },
+    "next_parent": {
+     "required": 0.9033333333333333,
+     "control": 0.6366666666666667
+    }
+   },
+   "seconds": 137.8
+  }
+ ],
+ "executions": [
+  {
+   "execution_id": "sigma-chain-gpu6-20260923",
+   "source_revision": "49becb67",
+   "host": "gpu-node",
+   "cuda_visible_devices": "6",
+   "vllm": "0.29.0",
+   "target_rounds": 6,
+   "started_utc": "2026-09-23T06:02:02Z"
+  },
+  {
+   "execution_id": "sigma-chain-gpu6-20260923",
+   "source_revision": "49becb67",
+   "host": "gpu-node",
+   "cuda_visible_devices": "6",
+   "vllm": "0.29.0",
+   "target_rounds": 12,
+   "started_utc": "2026-09-23T06:31:26Z"
+  }
+ ],
+ "summary": {
+  "rounds": 12,
+  "accepted_rounds": [
+   1
+  ],
+  "wrong_acceptances": 0,
+  "wrong_acceptances_across_orders": 0,
+  "orders_per_round": 8,
+  "alpha_spent": 0.04756958561322382,
+  "sigma_cells_order0": 25400,
+  "exact_cells": 21565,
+  "complete_cells": 64800,
+  "initial_heldout": {
+   "required": 0.8633333333333333,
+   "control": 0.6133333333333333
+  },
+  "final_heldout": {
+   "required": 0.9033333333333333,
+   "control": 0.6366666666666667
+  }
+ }
+}

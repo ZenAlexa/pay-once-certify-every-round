@@ -1,0 +1,33 @@
+[project]
+name = "pay-once-certify-every-round"
+version = "1.0.0"
+description = "BranchCert: anytime-valid verdicts for the rounds of self-improving programs (code and compact result records)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "numpy>=2.4,<3",
+  "scipy>=1.17,<2",
+  "scikit-learn>=1.7,<2",
+]
+
+[project.urls]
+Repository = "https://github.com/ZenAlexa/pay-once-certify-every-round"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["branchcert"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["branchcert", "experiments"]
