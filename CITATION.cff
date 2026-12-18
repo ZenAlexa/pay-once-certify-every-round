@@ -23,7 +23,7 @@ repository-code: "https://github.com/ZenAlexa/pay-once-certify-every-round"
 url: "https://github.com/ZenAlexa/pay-once-certify-every-round"
 date-released: 2026-12-01
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs"
   authors:
     - given-names: Ziming
@@ -36,7 +36,6 @@ preferred-citation:
       family-names: Yin
     - given-names: Xiuyu
       family-names: Li
-  journal: "arXiv preprint arXiv:2611.41181"
-  year: 2026
-  doi: "10.48550/arXiv.2611.41181"
-  url: "https://arxiv.org/abs/2611.41181"
+  collection-title: "The Fifteenth International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=HF7HXJsUGx"

@@ -13,6 +13,8 @@ dependencies = [
 ]
 
 [project.urls]
+Paper = "https://openreview.net/forum?id=HF7HXJsUGx"
+Preprint = "https://arxiv.org/abs/2611.41181"
 Repository = "https://github.com/ZenAlexa/pay-once-certify-every-round"
 
 [build-system]

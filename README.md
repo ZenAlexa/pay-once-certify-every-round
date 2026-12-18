@@ -10,13 +10,17 @@
 
 <sup>1</sup>The Hong Kong University of Science and Technology&emsp;<sup>2</sup>Monash University&emsp;<sup>3</sup>Sun Yat-sen University<br><sup>4</sup>National University of Singapore&emsp;<sup>5</sup>Renmin University of China
 
+<a href="https://openreview.net/forum?id=HF7HXJsUGx"><img src="https://img.shields.io/badge/ICLR%202027-Accepted-176B54.svg" alt="Accepted at ICLR 2027"></a>
 <a href="https://arxiv.org/abs/2611.41181"><img src="https://img.shields.io/badge/arXiv-2611.41181-b31b1b.svg?logo=arxiv&logoColor=white" alt="arXiv 2611.41181"></a>
 <a href="https://github.com/ZenAlexa/pay-once-certify-every-round/actions/workflows/reproduce.yml"><img src="https://github.com/ZenAlexa/pay-once-certify-every-round/actions/workflows/reproduce.yml/badge.svg" alt="reproduce"></a>
 <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.12-3776ab.svg?logo=python&logoColor=white" alt="Python 3.12"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-750014.svg" alt="Code license MIT"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/records-CC%20BY%204.0-ef9421.svg" alt="Records license CC BY 4.0"></a>
 
-**BranchCert decides each round of a self-improving program from part of its score table and bounds the error of both of its verdicts at any stopping time. On six recorded Qwen3.5-9B loops it decides every round after reading 19.4% of the table, with no wrong verdict.**
+[Paper PDF](https://arxiv.org/pdf/2611.41181) · [OpenReview](https://openreview.net/forum?id=HF7HXJsUGx) · [Quick start](#quick-start) · [Reproduce results](#reproducing-the-paper) · [BibTeX](#citation)
+
+**BranchCert decides whether to accept an update to a self-improving program by evaluating only part of the score table.**
+Across six recorded Qwen3.5-9B chains, BranchCert-Σ+H read 19.4% of the scores on average and matched full evaluation in all 48 rounds.
 
 </div>
 
@@ -26,6 +30,7 @@
 
 ## News
 
+- **2026-12-17** 🎉 Our paper has been accepted at **[ICLR 2027](https://openreview.net/forum?id=HF7HXJsUGx&noteId=tGjFltldc6)**!
 - **2026-12-01** Code and recorded outcomes released.
 - **2026-11-30** Paper released on arXiv: [2611.41181](https://arxiv.org/abs/2611.41181).
 
@@ -328,11 +333,12 @@ The release builds on public code, models, benchmarks and data. The certificates
 ## Citation
 
 ```bibtex
-@article{wang2026payonce,
-  title   = {Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs},
-  author  = {Wang, Ziming and Zhu, Jingmin and He, Yuheng and Yin, Qingyu and Li, Xiuyu},
-  journal = {arXiv preprint arXiv:2611.41181},
-  year    = {2026}
+@inproceedings{wang2027payonce,
+  title     = {Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs},
+  author    = {Wang, Ziming and Zhu, Jingmin and He, Yuheng and Yin, Qingyu and Li, Xiuyu},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=HF7HXJsUGx}
 }
 ```
 
